@@ -645,7 +645,8 @@
         };
         var shape = shapes[iconClass] || shapes["bi-sun"];
         iconEl.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" ' +
-            'viewBox="0 0 16 16" aria-hidden="true" fill="none" ' +
+            'width="110" height="110" viewBox="0 0 16 16" ' +
+            'preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" ' +
             'stroke="currentColor" stroke-width="1.2" ' +
             'stroke-linecap="round" stroke-linejoin="round">' +
             shape + '</svg>';
