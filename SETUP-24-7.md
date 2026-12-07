@@ -5,9 +5,9 @@ Updated 29 October 2026 for MD531ZP/A running iOS 9.3.5.
 ## Install on your Plex computer
 
 1. Back up the dashboard folder on the Plex computer.
-2. Pull the latest code with `git pull --ff-only`, then run `git lfs pull` to
-   ensure the three MP3s in audio/quran are present. Preserve any local changes
-   before pulling. The recordings themselves have not changed in this fix.
+2. Extract ipad-dashboard-fixes.zip into that folder, replacing matching files.
+   The archive contains updated code and these instructions, not the recordings.
+   Keep the existing audio/quran folder and its three MP3s.
 3. Stop the old dashboard server, then start dashboard_server.py again.
    Windows: run `py -3 dashboard_server.py` from the dashboard folder.
    macOS/Linux: run `python3 dashboard_server.py`.
@@ -18,9 +18,10 @@ Updated 29 October 2026 for MD531ZP/A running iOS 9.3.5.
    address with `/?v=20261029` appended. Tap Enable Audio & Continue.
 5. Open Settings > Audio Test, select a recording, and tap Play MP3.
 
-The existing startup_dashboard.sh contains Windows batch commands. This fix
-leaves that launcher untouched. Restart the Python process actually serving
-your iPad, whether launched manually or by your existing startup task.
+The Desktop/ipad copy on this Mac already has the changes and restored MP3s.
+The previous startup_dashboard.sh contains Windows batch commands; these
+changes leave that launcher untouched. Restart the Python process actually
+serving your iPad, whether launched manually or by your existing startup task.
 
 ## Power and screen
 
