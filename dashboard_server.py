@@ -6,6 +6,7 @@ import re
 import threading
 import time
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from urllib.error import HTTPError, URLError
@@ -369,6 +370,43 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     "error": "Could not detect location"
                 })
 
+            return
+
+        # -----------------------------------------------------
+        # DAILY HADITH
+        # -----------------------------------------------------
+        if path == "/api/daily-hadith":
+            try:
+                with open(
+                    os.path.join(DASHBOARD_DIR, "data", "daily-hadith.json"),
+                    "r",
+                    encoding="utf-8"
+                ) as pool_file:
+                    pool = json.load(pool_file)
+
+                requested_date = params.get("date", [""])[0]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", requested_date):
+                    today = datetime.strptime(requested_date, "%Y-%m-%d").date()
+                else:
+                    timezone_name = (
+                        DEFAULT_LOCATION.get("timezone") or "Asia/Dubai"
+                    )
+                    try:
+                        today = datetime.now(ZoneInfo(timezone_name)).date()
+                    except Exception:
+                        today = datetime.utcnow().date()
+
+                # Use a leap-year reference so each month/day keeps the same
+                # entry every year, with a dedicated slot for February 29.
+                day_index = datetime(
+                    2000, today.month, today.day
+                ).timetuple().tm_yday - 1
+                hadith = dict(pool["hadiths"][day_index])
+                hadith["date"] = today.isoformat()
+                self.send_json(200, hadith)
+            except (OSError, ValueError, KeyError, IndexError, TypeError) as error:
+                log_upstream(("daily-hadith",), "local pool error: %s" % error)
+                self.send_json(500, {"error": "Daily Hadith unavailable"})
             return
 
         # -----------------------------------------------------

@@ -26,6 +26,16 @@ The intended schedule uses UAE local time (GST, UTC+4).
 
 Actual playback depends on the host server, network availability, and iPadOS/Safari background behaviour.
 
+## Daily Hadith
+
+The dashboard uses a local pool of 366 short English narrations from Sahih
+al-Bukhari in `data/daily-hadith.json`. Entries are shuffled once in the data
+file and assigned by month and day; February 29 has its own entry. This keeps
+the same narration on the same calendar date each year and does not require an
+upstream request when the dashboard starts. Each entry links to its Bukhari
+reference on Sunnah.com. The source collection is the `eng-bukhari` edition
+from [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api).
+
 ## Project Structure
 
 ```text

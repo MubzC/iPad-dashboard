@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="theme-color" content="#111820">
     <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.min.css?v=1">
-    <link rel="stylesheet" href="css/dashboard.css?v=3">
+    <link rel="stylesheet" href="css/dashboard.css?v=8">
     <title>Dashboard</title>
 </head>
 
@@ -55,6 +55,7 @@
                     <div class="hijri-english" id="hijri-english">Loading Hijri date...</div>
                     <div class="hijri-arabic" id="hijri-arabic" lang="ar" dir="rtl">...</div>
                 </div>
+
             </div>
 
             <div class="time-bottom">
@@ -71,6 +72,39 @@
                     <span class="page-indicators">
                         <span class="dot selected">●</span>
                         <span class="dot">●</span>
+                        <span class="dot">●</span>
+                        <span class="dot">●</span>
+                    </span>
+                </span>
+            </div>
+        </section>
+
+        <!-- DAILY HADITH PAGE -->
+
+        <section class="page" id="daily-hadith-page">
+            <div class="hadith-page-heading">
+                <div class="hadith-eyebrow">HADITH OF THE DAY</div>
+                <h1 class="hadith-title" id="hadith-title">A Promise of Paradise</h1>
+                <a class="hadith-source" id="hadith-source"
+                    href="https://sunnah.com/bukhari:1"
+                    target="_blank" rel="noopener noreferrer">Sahih al-Bukhari 1</a>
+            </div>
+            <section class="hadith-reading" id="hadith-reading" aria-labelledby="hadith-title">
+                <div class="hadith-text" id="hadith-quote">
+                    The reward of deeds depends upon the intentions, and every person will get the reward according to what he intended.
+                </div>
+            </section>
+
+            <div class="footer">
+                <span class="footer-left">HADITH</span>
+                <button type="button" class="settings-button">
+                    <i class="bi bi-gear-fill"></i> SETTINGS
+                </button>
+                <span class="footer-right">LEFT: BACK &nbsp; RIGHT: NEXT
+                    <span class="page-indicators">
+                        <span class="dot">●</span>
+                        <span class="dot">●</span>
+                        <span class="dot selected">●</span>
                         <span class="dot">●</span>
                     </span>
                 </span>
@@ -135,12 +169,13 @@
                         <span class="dot">●</span>
                         <span class="dot selected">●</span>
                         <span class="dot">●</span>
+                        <span class="dot">●</span>
                     </span>
                 </span>
             </div>
         </section>
 
-        <!-- PAGE 3: SALAH -->
+        <!-- PAGE 4: SALAH -->
 
         <section class="page" id="prayer-page">
             <div class="topline">
@@ -219,6 +254,7 @@
                 </button>
                 <span class="footer-right">LEFT: BACK &nbsp; RIGHT: NEXT
                     <span class="page-indicators">
+                        <span class="dot">●</span>
                         <span class="dot">●</span>
                         <span class="dot">●</span>
                         <span class="dot selected">●</span>
@@ -374,7 +410,7 @@
 
     </div>
 
-    <script src="js/dashboard.js?v=10"></script>
+    <script src="js/dashboard.js?v=17"></script>
     <script src="js/settings.js?v=2"></script>
     <script src="js/audio.js?v=2"></script>
 

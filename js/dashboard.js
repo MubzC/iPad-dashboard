@@ -9,14 +9,18 @@
         prayerRefreshInterval: 3600000
     };
     var currentPage = 0;
+    var hadithAutoScrollStartsAt = 0;
+    var hadithAutoScrollPauseUntil = 0;
     var pages = [
         document.getElementById("time-page"),
         document.getElementById("weather-page"),
+        document.getElementById("daily-hadith-page"),
         document.getElementById("prayer-page")
     ];
     var lastTouchTime = 0;
     var touchStartX = 0;
     var touchStartY = 0;
+    var lastHadithDate = "";
     var lastPrayerDate = "";
     var lastWeatherFetch = 0;
     var lastPrayerFetch = 0;
@@ -123,12 +127,72 @@
         };
         xhr.send(null);
     }
+    function loadDailyHadith() {
+        var now = new Date();
+        var month = now.getMonth() + 1;
+        var day = now.getDate();
+        var date = now.getFullYear() + "-" +
+            (month < 10 ? "0" : "") + month + "-" +
+            (day < 10 ? "0" : "") + day;
+        if (date === lastHadithDate) {
+            return;
+        }
+        requestJSONOnce(
+            "/api/daily-hadith?date=" + encodeURIComponent(date),
+            function (error, data) {
+                if (error || !data || !data.hadith) {
+                    return;
+                }
+                lastHadithDate = date;
+                byId("hadith-title").textContent =
+                    data.title || data.section || "Daily Hadith";
+                renderHadithText(data.hadith);
+                var source = byId("hadith-source");
+                source.textContent = data.source || "Sahih al-Bukhari";
+                if (data.source_url) {
+                    source.href = data.source_url;
+                }
+            }
+        );
+    }
+    function renderHadithText(text) {
+        var quote = byId("hadith-quote");
+        var paragraphs = String(text || "")
+            .replace(/([.!?][\"'”)]?)\s+(?=[A-Z])/g, "$1\n\n")
+            .split(/\n{2,}/);
+        quote.innerHTML = "";
+        for (var i = 0; i < paragraphs.length; i++) {
+            var paragraph = document.createElement("p");
+            var parts = paragraphs[i].split("ﷺ");
+            for (var j = 0; j < parts.length; j++) {
+                if (parts[j]) {
+                    paragraph.appendChild(
+                        document.createTextNode(parts[j])
+                    );
+                }
+                if (j < parts.length - 1) {
+                    var salawat = document.createElement("span");
+                    salawat.className = "hadith-salawat";
+                    salawat.appendChild(document.createTextNode("ﷺ"));
+                    paragraph.appendChild(salawat);
+                }
+            }
+            if (paragraph.childNodes.length) {
+                quote.appendChild(paragraph);
+            }
+        }
+    }
     /* PAGE NAVIGATION */
     function showPage(index) {
         currentPage = (index + pages.length) % pages.length;
         for (var i = 0; i < pages.length; i++) {
             pages[i].className =
                 i === currentPage ? "page active" : "page";
+        }
+        if (pages[currentPage].id === "daily-hadith-page") {
+            byId("hadith-reading").scrollTop = 0;
+            hadithAutoScrollStartsAt = Date.now() + 2500;
+            hadithAutoScrollPauseUntil = 0;
         }
     }
     function advancePage() {
@@ -184,6 +248,27 @@
     app.addEventListener("touchstart", handleTouchStart, false);
     app.addEventListener("touchend", handleTouchEnd, false);
     app.addEventListener("click", handleClick, false);
+    var hadithReading = byId("hadith-reading");
+    if (hadithReading) {
+        var pauseHadithAutoScroll = function () {
+            hadithAutoScrollPauseUntil = Date.now() + 12000;
+        };
+        hadithReading.addEventListener(
+            "touchstart", pauseHadithAutoScroll, false
+        );
+        hadithReading.addEventListener(
+            "wheel", pauseHadithAutoScroll, false
+        );
+    }
+    var hadithSource = byId("hadith-source");
+    if (hadithSource) {
+        hadithSource.addEventListener("click", function (event) {
+            event.stopPropagation();
+        }, false);
+        hadithSource.addEventListener("touchend", function (event) {
+            event.stopPropagation();
+        }, false);
+    }
     /* CLOCK */
     function updateClock() {
         if (document.hidden) { return; }
@@ -194,9 +279,10 @@
         if (displayHours === 0) {
             displayHours = 12;
         }
-        byId("clock-time").innerHTML =
-            displayHours + ":" + pad(minutes);
-        byId("ampm").innerHTML = hours >= 12 ? "PM" : "AM";
+        var displayTime = displayHours + ":" + pad(minutes);
+        var ampm = hours >= 12 ? "PM" : "AM";
+        byId("clock-time").innerHTML = displayTime;
+        byId("ampm").innerHTML = ampm;
         var days = [
             "Sunday", "Monday", "Tuesday", "Wednesday",
             "Thursday", "Friday", "Saturday"
@@ -206,11 +292,12 @@
             "May", "June", "July", "August",
             "September", "October", "November", "December"
         ];
-        byId("gregorian-date").innerHTML =
+        var dateText =
             days[now.getDay()] + ", " +
             now.getDate() + " " +
             months[now.getMonth()] + " " +
             now.getFullYear();
+        byId("gregorian-date").innerHTML = dateText;
         if (now.getSeconds() === 0) {
             checkPrayerDate();
         }
@@ -771,6 +858,7 @@
     function start() {
         updateClock();
         updateTheme();
+        loadDailyHadith();
         // Align updates to the minute without repainting every second.
         window.setTimeout(function () {
             updateClock();
@@ -781,21 +869,49 @@
                 updateClock();
                 updatePrayerHighlights();
                 updateTheme();
+                loadDailyHadith();
                 checkPrayerDate();
             }
         }, false);
         window.setInterval(function () {
             updatePrayerHighlights();
             updateTheme();
+            loadDailyHadith();
             checkPrayerDate();
         }, CONFIG.highlightAndThemeInterval);
         window.setInterval(function () {
             if (document.hidden) { return; }
-            if (!window.isSettingsModalOpen ||
-                !window.isSettingsModalOpen()) {
-                advancePage();
+            if (window.isSettingsModalOpen &&
+                window.isSettingsModalOpen()) {
+                return;
             }
+            if (currentPage === 2) {
+                var reading = byId("hadith-reading");
+                if (reading &&
+                    reading.scrollTop + reading.clientHeight <
+                    reading.scrollHeight - 2) {
+                    return;
+                }
+            }
+            advancePage();
         }, CONFIG.rotationInterval);
+        window.setInterval(function () {
+            if (document.hidden || currentPage !== 2 ||
+                Date.now() < hadithAutoScrollStartsAt ||
+                Date.now() < hadithAutoScrollPauseUntil ||
+                (window.isSettingsModalOpen &&
+                    window.isSettingsModalOpen())) {
+                return;
+            }
+            var reading = byId("hadith-reading");
+            var maxScroll = reading.scrollHeight - reading.clientHeight;
+            if (maxScroll > reading.scrollTop) {
+                reading.scrollTop = Math.min(
+                    maxScroll,
+                    reading.scrollTop + 1
+                );
+            }
+        }, 70);
         loadLocation(function (error) {
             if (error) {
                 byId("weather-condition").innerHTML =

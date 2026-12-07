@@ -1,0 +1,2576 @@
+{
+  "metadata": {
+    "collection": "Sahih al-Bukhari",
+    "source_dataset": "fawazahmed0/hadith-api, eng-bukhari, version 1",
+    "source_dataset_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari.min.json",
+    "title_note": "Short editorial topic headings; the linked reference is the source text.",
+    "selection": "Short everyday moral teachings and instructive stories on character, kindness, generosity, patience, family, courtesy, and remembrance. Group-comparison and contentious legal reports, dog/picture themes, graphic or intimate content, and editorial fragments are excluded.",
+    "max_characters": 500,
+    "max_words": 85,
+    "order": "fixed shuffled order; assigned by month/day in a leap-year calendar"
+  },
+  "hadiths": [
+    {
+      "title": "Stories and Signs",
+      "hadith": "Allah's Messenger (ﷺ) said, \"A place in Paradise equal to the size of a lash is better than the whole world and whatever is in it",
+      "source": "Sahih al-Bukhari 3250",
+      "source_url": "https://sunnah.com/bukhari:3250",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "I saw Allah's Messenger (ﷺ) reciting Surat-al-Fath on his she-camel on the day of the Conquest of Mecca",
+      "source": "Sahih al-Bukhari 5034",
+      "source_url": "https://sunnah.com/bukhari:5034",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "I asked Aisha \"What about His Statement:-- \"Then he (Gabriel) approached And came closer, And was at a distance Of but two bow-lengths Or (even) nearer?\" (53.8-9) She replied, \"It was Gabriel who used to come to the Prophet (ﷺ) in the figure of a man, but on that occasion, he came in his actual and real figure and (he was so huge) that he covered the whole horizon",
+      "source": "Sahih al-Bukhari 3235",
+      "source_url": "https://sunnah.com/bukhari:3235",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "I asked Anas bin Malik about the recitation of the Prophet. He said, \"He used to pray long (certain sounds) very much",
+      "source": "Sahih al-Bukhari 5045",
+      "source_url": "https://sunnah.com/bukhari:5045",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Once I gave a horse (for riding) in Allah's Cause. Later I saw it being sold. I asked Allah's Messenger (ﷺ) (whether I could buy it). He said, \"Don't buy it, for you should not get back what you have given in charity",
+      "source": "Sahih al-Bukhari 2636",
+      "source_url": "https://sunnah.com/bukhari:2636",
+      "section": "Gifts"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "I came to the Prophet (ﷺ) in order to consult him regarding my father's debt. When I knocked on the door, he asked, \"Who is that?\" I replied, \"I\" He said, \"I, I?\" He repeated it as if he disliked it",
+      "source": "Sahih al-Bukhari 6250",
+      "source_url": "https://sunnah.com/bukhari:6250",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "A Gentle Smile",
+      "hadith": "The Prophet (ﷺ) did not screen himself from me (had never prevented me from entering upon him) since I embraced Islam, and whenever he saw me, he would receive me with a smile. Once I told him that I could not sit firm on horses. He stroked me on the chest with his hand, and said, \"O Allah! Make him firm and make him a guiding and a rightly guided man",
+      "source": "Sahih al-Bukhari 6090",
+      "source_url": "https://sunnah.com/bukhari:6090",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "Anas said \"You people do (bad) deeds (commit sins) which seem in your eyes as tiny (minute) than hair while we used to consider those (very deeds) during the life-time of the Prophet (ﷺ) as destructive sins",
+      "source": "Sahih al-Bukhari 6492",
+      "source_url": "https://sunnah.com/bukhari:6492",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Faith and Belief",
+      "hadith": "Allah's Messenger (ﷺ) said, \"You will be rewarded for whatever you spend for Allah's sake even if it were a morsel which you put in your wife's mouth",
+      "source": "Sahih al-Bukhari 56",
+      "source_url": "https://sunnah.com/bukhari:56",
+      "section": "Belief"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "A drink (of milk and water) was brought to Allah's Messenger (ﷺ) while a boy was sitting on his right side and old men were sitting on his left side. He asked the boy, \"Will you allow me to give it to these (people)?\" The boy said, \"No, by Allah, I will not allow anyone to take my right from you.\" Then the Prophet put the bowl in the boy's hand",
+      "source": "Sahih al-Bukhari 2605",
+      "source_url": "https://sunnah.com/bukhari:2605",
+      "section": "Gifts"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Some meat was brought to the Prophet (ﷺ) and it was said that the meat had been given in charity to Barirah. He said, \"It was Sadaqa for Barirah but a gift for us",
+      "source": "Sahih al-Bukhari 2577",
+      "source_url": "https://sunnah.com/bukhari:2577",
+      "section": "Gifts"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Once the Prophet (ﷺ) went to 'Aisha and asked her whether she had something (to eat). She said that she had nothing except the mutton which Um 'Atiyya had sent to (Barirah) in charity. The Prophet (ﷺ) said that it had reached its destination (i.e. it is no longer an object of charity)",
+      "source": "Sahih al-Bukhari 2579",
+      "source_url": "https://sunnah.com/bukhari:2579",
+      "section": "Gifts"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying.\" By Allah! I ask for forgiveness from Allah and turn to Him in repentance more than seventy times a day",
+      "source": "Sahih al-Bukhari 6307",
+      "source_url": "https://sunnah.com/bukhari:6307",
+      "section": "Invocations"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) saw a man driving a Badana (a camel for sacrifice) and said (to him). \"Ride it.\" The man said, \"It is a Badana.\" The Prophet (ﷺ) said, \"Ride on it.\" The man said, \"It is a Badana.\" The Prophet (ﷺ) said, Ride on it, woe to you",
+      "source": "Sahih al-Bukhari 6159",
+      "source_url": "https://sunnah.com/bukhari:6159",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "The Prophet (ﷺ) sent an army under the command of Usama bin Zaid. When some people criticized his leadership, the Prophet (ﷺ) said, \"If you are criticizing Usama's leadership, you used to criticize his father's leadership before. By Allah! He was worthy of leadership and was one of the dearest persons to me, and (now) this (i.e. Usama) is one of the dearest to me after him (i.e. Zaid)",
+      "source": "Sahih al-Bukhari 3730",
+      "source_url": "https://sunnah.com/bukhari:3730",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "I was one of (the first) seven (who had embraced Islam) with Allah's Messenger (ﷺ) and we had nothing to eat then, except the leaves of the Habala or Hubula tree, so that our stool used to be similar to that of sheep. Now the tribe of Bani Asad wants to teach me Islam; I would be a loser and all my efforts would be in vain (if I learn Islam anew from them)",
+      "source": "Sahih al-Bukhari 5412",
+      "source_url": "https://sunnah.com/bukhari:5412",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "We were with the Prophet (ﷺ) and fresh dates of a palm tree were brought to him. On that he said, \"Amongst the trees, there is a tree which resembles a Muslim.\" I wanted to say that it was the datepalm tree but as I was the youngest of all (of them) I kept quiet. And then the Prophet (ﷺ) said, \"It is the date-palm tree",
+      "source": "Sahih al-Bukhari 72",
+      "source_url": "https://sunnah.com/bukhari:72",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "Ka'b bin 'Ujra met me and said, \"Shall I give you a present? Once the Prophet (ﷺ) came to us and we said, 'O Allah's Messenger (ﷺ) ! We know how to greet you; but how to send 'Salat' upon you? He said, 'Say: Allahumma Salli ala Muhammadin wa 'ala 'Ali Muhammadin, kama sal-laita 'ala all Ibrahima innaka Hamidun Majid. Allahumma barik 'ala Muhammadin wa 'ala all Muhammadin, kama barakta 'ala all Ibrahima, innaka Hamidun Majid",
+      "source": "Sahih al-Bukhari 6357",
+      "source_url": "https://sunnah.com/bukhari:6357",
+      "section": "Invocations"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Verily, one of the worst lies is to claim falsely to be the son of someone other than one's real father, or to claim to have had a dream one has not had, or to attribute to me what I have not said",
+      "source": "Sahih al-Bukhari 3509",
+      "source_url": "https://sunnah.com/bukhari:3509",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Hind bint 'Utba came and said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser so is it sinful of me to feed our children from his property?\" Allah's Messenger (ﷺ) said, \"No except if you take for your needs what is just and reasonable",
+      "source": "Sahih al-Bukhari 5359",
+      "source_url": "https://sunnah.com/bukhari:5359",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Allah's Messenger (ﷺ) visited a household among the Ansars, and he took a meal with them. When he intended to leave, he asked for a place in that house for him, to pray so a mat sprinkled with water was put and he offered prayer over it, and invoked for Allah's Blessing upon them (his hosts)",
+      "source": "Sahih al-Bukhari 6080",
+      "source_url": "https://sunnah.com/bukhari:6080",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "At the time of Ibn Az-Zubair, we were struck with famine, and he provided us with dates for our food. 'Abdullah bin 'Umar used to pass by us while we were eating, and say, \"Do not eat two dates together at a time, for the Prophet (ﷺ) forbade the taking of two dates together at a time (in a gathering).\" Ibn 'Umar used to add, \"Unless one takes the permission of one's companions",
+      "source": "Sahih al-Bukhari 5446",
+      "source_url": "https://sunnah.com/bukhari:5446",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "Whenever Allah's Messenger (ﷺ) returned from a Ghazwa or Hajj or 'Umra, he used to say, \"Allahu Akbar,\" three times; whenever he went up a high place, he used to say, \"La ilaha illal-lahu wahdahu la sharika lahu, lahu-l-mulk wa lahu-l-hamd, wa huwa'ala kulli Shai 'in qadir. Ayibuna ta'ibuna 'abiduna lirabbina hamidun. Sadaqa-l-lahu wa'dahu, wa nasara'Abdahu wa hazama-l-ahzaba wahdahu",
+      "source": "Sahih al-Bukhari 6385",
+      "source_url": "https://sunnah.com/bukhari:6385",
+      "section": "Invocations"
+    },
+    {
+      "title": "Making Peace",
+      "hadith": "That she heard Allah's Messenger (ﷺ) saying, \"He who makes peace between the people by inventing good information or saying good things, is not a liar",
+      "source": "Sahih al-Bukhari 2692",
+      "source_url": "https://sunnah.com/bukhari:2692",
+      "section": "Peacemaking"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "While Allah's Messenger (ﷺ) was on the pulpit, he said, \"May Allah forgive the tribe of Ghifar! And may Allah save the tribe of Aslam! The tribe of 'Usaiya have disobeyed Allah and His Apostle",
+      "source": "Sahih al-Bukhari 3513",
+      "source_url": "https://sunnah.com/bukhari:3513",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying, Allah divided Mercy into one hundred parts. He kept ninety nine parts with Him and sent down one part to the earth, and because of that, its one single part, His Creations are merciful to each other, so that even the mare lifts up its hoofs away from its baby animal, lest it should trample on it",
+      "source": "Sahih al-Bukhari 6000",
+      "source_url": "https://sunnah.com/bukhari:6000",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "I saw Allah's Messenger (ﷺ) at the 'time when the 'Asr prayer was due. Then the people were searching for water for ablution but they could not find any. Then some water was brought to Allah's Messenger (ﷺ) and he placed his hand in the pot and ordered the people to perform the ablution with the water. I saw water flowing from underneath his fingers and the people started performing the ablution till all of them did it",
+      "source": "Sahih al-Bukhari 3573",
+      "source_url": "https://sunnah.com/bukhari:3573",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "Once the Prophet (ﷺ) wrote a letter or had an idea of writing a letter. The Prophet (ﷺ) was told that they (rulers) would not read letters unless they were sealed. So the Prophet (ﷺ) got a silver ring made with \"Muhammad Allah's Messenger (ﷺ)\" engraved on it. As if I were just observing its white glitter in the hand of the Prophet",
+      "source": "Sahih al-Bukhari 65",
+      "source_url": "https://sunnah.com/bukhari:65",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I was a boy under the care of Allah's Messenger (ﷺ) and my hand used to go around the dish while I was eating. So Allah's Messenger (ﷺ) said to me, 'O boy! Mention the Name of Allah and eat with your right hand, and eat of the dish what is nearer to you.\" Since then I have applied those instructions when eating",
+      "source": "Sahih al-Bukhari 5376",
+      "source_url": "https://sunnah.com/bukhari:5376",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying, \"Who ever is pleased that he be granted more wealth and that his lease of life be pro longed, then he should keep good relations with his Kith and kin",
+      "source": "Sahih al-Bukhari 5985",
+      "source_url": "https://sunnah.com/bukhari:5985",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "The Prophet (ﷺ) said, \"It is not lawful for a Muslim to desert (not to speak to) his brother Muslim for more than three days while meeting, one turns his face to one side and the other turns his face to the other side. Lo! The better of the two is the one who starts greeting the other",
+      "source": "Sahih al-Bukhari 6237",
+      "source_url": "https://sunnah.com/bukhari:6237",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "The Prophet (ﷺ) said, \"Allah has made an opening in the wall of the Gog and Magog (people) like this, and he made with his hand (with the help of his fingers)",
+      "source": "Sahih al-Bukhari 3347",
+      "source_url": "https://sunnah.com/bukhari:3347",
+      "section": "Prophets"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "The Prophet (ﷺ) used to invoke Allah, saying, \"Allahumma ighfirli khati'ati wa jahli wa israfi fi 'Amri, wa ma anta a-'lamu bihi minni. Allahumma ighfirli hazali wa jiddi wa khata'i wa amdi, wa kullu dhalika 'indi",
+      "source": "Sahih al-Bukhari 6399",
+      "source_url": "https://sunnah.com/bukhari:6399",
+      "section": "Invocations"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Once the Prophet (ﷺ) was on one of his journeys, and the driver of the camels started chanting (to let the camels go fast). The Prophet (ﷺ) said to him. \"(Take care) Drive slowly with the glass vessels, O Anjasha! Waihaka (May Allah be Merciful to you)",
+      "source": "Sahih al-Bukhari 6209",
+      "source_url": "https://sunnah.com/bukhari:6209",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "Abu Bakr used to say, \"Look after Muhammad (ﷺ) in (looking after) his family",
+      "source": "Sahih al-Bukhari 3751",
+      "source_url": "https://sunnah.com/bukhari:3751",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"A group of people amongst my followers will remain obedient to Allah's orders and they will not be harmed by anyone who will not help them or who will oppose them, till Allah's Order (the Last Day) comes upon them while they are still on the right path",
+      "source": "Sahih al-Bukhari 3641",
+      "source_url": "https://sunnah.com/bukhari:3641",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "My companions learned (something about) good (through asking the Prophet) while I learned (something about) evil",
+      "source": "Sahih al-Bukhari 3607",
+      "source_url": "https://sunnah.com/bukhari:3607",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "The Prophet (ﷺ) said \"None of you will have faith till he loves me more than his father, his children and all mankind",
+      "source": "Sahih al-Bukhari 15",
+      "source_url": "https://sunnah.com/bukhari:15",
+      "section": "Belief"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"A (small) place equal to an area occupied by a whip in Paradise is better than the (whole) world and whatever is in it; and an undertaking (journey) in the forenoon or in the afternoon for Allah's Cause, is better than the whole world and whatever is in it",
+      "source": "Sahih al-Bukhari 6415",
+      "source_url": "https://sunnah.com/bukhari:6415",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "I asked 'Aisha, mother of the believers, \"O mother of the believers! How were the deeds of the Prophet? Did he use to do extra deeds of worship on special days?\" She said, \"No, but his deeds were regular and constant, and who among you is able to do what the Prophet (ﷺ) was able to do (i.e. in worshipping Allah)?",
+      "source": "Sahih al-Bukhari 6466",
+      "source_url": "https://sunnah.com/bukhari:6466",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "When the Prophet (ﷺ) arrived at Medina he found that the Jews observed fast on the day of 'Ashura'. They were asked the reason for the fast. They replied, \"This is the day when Allah caused Moses and the children of Israel to have victory over Pharaoh, so we fast on this day as a sign of glorifying it.\" Allah's Messenger (ﷺ) said, \"We are closer to Moses than you.\" Then he ordered that fasting on this day should be observed",
+      "source": "Sahih al-Bukhari 3943",
+      "source_url": "https://sunnah.com/bukhari:3943",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Two Precious Blessings",
+      "hadith": "The Prophet (ﷺ) said: \"There are two blessings that many people are deceived into losing: health and free time",
+      "source": "Sahih al-Bukhari 6412",
+      "source_url": "https://sunnah.com/bukhari:6412",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I saw Allah's Messenger (ﷺ) eating fresh dates with snake cucumber",
+      "source": "Sahih al-Bukhari 5440",
+      "source_url": "https://sunnah.com/bukhari:5440",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "Allah's Messenger (ﷺ) said, \"The son of Adam (i.e. man) grows old and so also two (desires) grow old with him, i.e., love for wealth and (a wish for) a long life",
+      "source": "Sahih al-Bukhari 6421",
+      "source_url": "https://sunnah.com/bukhari:6421",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "When the Prophet (ﷺ) prostrated, he used to keep his arms so widely apart that we used to see his armpits. (The sub-narrator, Ibn Bukair said, \"The whiteness of his armpits)",
+      "source": "Sahih al-Bukhari 3564",
+      "source_url": "https://sunnah.com/bukhari:3564",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) said, \"My similitude in comparison with the other prophets is that of a man who has built a house completely and excellently except for a place of one brick. When the people enter the house, they admire its beauty and say: 'But for the place of this brick (how splendid the house will be)",
+      "source": "Sahih al-Bukhari 3534",
+      "source_url": "https://sunnah.com/bukhari:3534",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"If the son of Adam (the human being) had two valleys of money, he would wish for a third, for nothing can fill the belly of Adam's son except dust, and Allah forgives him who repents to Him",
+      "source": "Sahih al-Bukhari 6436",
+      "source_url": "https://sunnah.com/bukhari:6436",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"If a person embraces Islam sincerely, then Allah shall forgive all his past sins, and after that starts the settlement of accounts, the reward of his good deeds will be ten times to seven hundred times for each good deed and one evil deed will be recorded as it is unless Allah forgives it",
+      "source": "Sahih al-Bukhari 41",
+      "source_url": "https://sunnah.com/bukhari:41",
+      "section": "Belief"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "The Prophet (ﷺ) said, \"Cover your utensils and tie your water skins, and close your doors and keep your children close to you at night, as the Jinns spread out at such time and snatch things away. When you go to bed, put out your lights, for the mischief-doer (i.e. the rat) may drag away the wick of the candle and burn the dwellers of the house.\" Ata said, \"The devils.\" (instead of the Jinns)",
+      "source": "Sahih al-Bukhari 3316",
+      "source_url": "https://sunnah.com/bukhari:3316",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "Allah has ninety-nine Names, i.e., one hundred minus one, and whoever believes in their meanings and acts accordingly, will enter Paradise; and Allah is witr (one) and loves 'the witr' (i.e., odd numbers)",
+      "source": "Sahih al-Bukhari 6410",
+      "source_url": "https://sunnah.com/bukhari:6410",
+      "section": "Invocations"
+    },
+    {
+      "title": "Care for Those in Need",
+      "hadith": "The Prophet (ﷺ) did not do that (i.e., forbade the storage of the meat of sacrifices for three days) except (he did so) so that the rich would feed the poor. But later we used to keep even trotters to cook, fifteen days later. The family of Muhammad did not eat wheat bread with meat or soup to their satisfaction for three successive days",
+      "source": "Sahih al-Bukhari 5438",
+      "source_url": "https://sunnah.com/bukhari:5438",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Words of Kindness",
+      "hadith": "'Imran bin Husain said: The Prophet (ﷺ) said, \"Haya' (pious shyness from committing religeous indiscretions) does not bring anything except good.\" Thereupon Bashir bin Ka'b said, 'It is written in the wisdom paper: Haya' leads to solemnity; Haya' leads to tranquility (peace of mind).\" 'Imran said to him, \"I am narrating to you the saying of Allah's Messenger (ﷺ) and you are speaking about your paper (wisdom book)?",
+      "source": "Sahih al-Bukhari 6117",
+      "source_url": "https://sunnah.com/bukhari:6117",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Care for an Orphan",
+      "hadith": "The Prophet (ﷺ) said, \"I and the person who looks after an orphan and provides for him, will be in Paradise like this,\" putting his index and middle fingers together",
+      "source": "Sahih al-Bukhari 6005",
+      "source_url": "https://sunnah.com/bukhari:6005",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Allah's Messenger (ﷺ) said, \"What a good Maniha (the she-camel which has recently given birth and which gives profuse milk) is, and (what a good Maniha) (the sheep which gives profuse milk, a bowl in the morning and another in the evening) is!\" Narrated Malik: Maniha is a good deed of charity",
+      "source": "Sahih al-Bukhari 2629",
+      "source_url": "https://sunnah.com/bukhari:2629",
+      "section": "Gifts"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A boy was born for a man among us, and the man named him Al-Qasim. We said to him, \"We will not call you Abu-l-Qasim, nor will we respect you for that.\" The Prophet (ﷺ) was informed about that, and he said, \"Name your son 'Abdur-Rahman",
+      "source": "Sahih al-Bukhari 6186",
+      "source_url": "https://sunnah.com/bukhari:6186",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "Allah's Messenger (ﷺ) asked Gabriel, \"Why don't you visit us more often than you do?\" Then the following Holy Verse was revealed (in this respect):-- \"And we (angels) descend not but by the order of your Lord. To Him belongs what is before us and what is behind us, and what is between those two and your Lord was never forgetful",
+      "source": "Sahih al-Bukhari 3218",
+      "source_url": "https://sunnah.com/bukhari:3218",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said: \"Whoever establishes prayers during the nights of Ramadan faithfully out of sincere faith and hoping to attain Allah's rewards (not for showing off), all his past sins will be forgiven",
+      "source": "Sahih al-Bukhari 37",
+      "source_url": "https://sunnah.com/bukhari:37",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "I got a son and I took him to the Prophet (ﷺ) who named him Ibrahim, and put in his mouth the juice of a date fruit (which be himself had chewed?, and invoked for Allah's blessing upon him, and then gave him back to me. He was the eldest son of Abu Musa)",
+      "source": "Sahih al-Bukhari 6198",
+      "source_url": "https://sunnah.com/bukhari:6198",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "The Prophet (ﷺ) said, \"I shall accept the invitation even if I were invited to a meal of a sheep's trotter, and I shall accept the gift even if it were an arm or a trotter of a sheep",
+      "source": "Sahih al-Bukhari 2568",
+      "source_url": "https://sunnah.com/bukhari:2568",
+      "section": "Gifts"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "Once the Prophet (ﷺ) distributed dates among his companions and gave each one seven dates. He gave me seven dates too, one of which was dry and hard, but none of the other dates was more liked by me than that one, for it prolonged my chewing it",
+      "source": "Sahih al-Bukhari 5411",
+      "source_url": "https://sunnah.com/bukhari:5411",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "It was said to the Prophet; , \"A man may love some people but he cannot catch up with their good deeds?\" The Prophet (ﷺ) said, \"Everyone will be with those whom he loves",
+      "source": "Sahih al-Bukhari 6170",
+      "source_url": "https://sunnah.com/bukhari:6170",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "I saw Talha's paralyzed hand with which he had protected the Prophet (from an arrow)",
+      "source": "Sahih al-Bukhari 3724",
+      "source_url": "https://sunnah.com/bukhari:3724",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "Whenever Allah's Messenger (ﷺ) paid a visit to a patient, or a patient was brought to him, he used to invoke Allah, saying, \"Take away the disease, O the Lord of the people! Cure him as You are the One Who cures. There is no cure but Yours, a cure that leaves no disease",
+      "source": "Sahih al-Bukhari 5675",
+      "source_url": "https://sunnah.com/bukhari:5675",
+      "section": "Patients"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "The Prophet (ﷺ) said, \"If I were to take a Khalil, I would have taken Abu Bakr, but he is my brother and my companion (in Islam)",
+      "source": "Sahih al-Bukhari 3656",
+      "source_url": "https://sunnah.com/bukhari:3656",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "I saw Allah's Messenger (ﷺ) cutting part of the shoulder of mutton with a knife. He ate of it and then was called for prayer whereupon he got up and put down the knife and offered the prayer without performing new ablution",
+      "source": "Sahih al-Bukhari 5422",
+      "source_url": "https://sunnah.com/bukhari:5422",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Hassan bin Thabit asked the permission of Allah's Messenger (ﷺ) to lampoon the pagans (in verse). Allah's Apostle said, \"What about my fore-fathers (ancestry)?' Hassan said (to the Prophet) \"I will take you out of them as a hair is taken out of dough.\" Narrated Hisham bin 'Urwa that his father said, \"I called Hassan with bad names in front of 'Aisha.\" She said, \"Don't call him with bad names because he used to defend Allah's Messenger (ﷺ) (against the pagans)",
+      "source": "Sahih al-Bukhari 6150",
+      "source_url": "https://sunnah.com/bukhari:6150",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "I visited the Prophet (ﷺ) during his ailments and he was suffering from a high fever. I said, \"You have a high fever. Is it because you will have a double reward for it?\" He said, \"Yes, for no Muslim is afflicted with any harm but that Allah will remove his sins as the leaves of a tree fall down",
+      "source": "Sahih al-Bukhari 5647",
+      "source_url": "https://sunnah.com/bukhari:5647",
+      "section": "Patients"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I saw the Prophet (ﷺ) being served with soup and containing gourd and cured meat, and I saw him picking and eating the pieces of gourd",
+      "source": "Sahih al-Bukhari 5437",
+      "source_url": "https://sunnah.com/bukhari:5437",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "While the Prophet (ﷺ) was in the market, a man called (somebody), \"O Abu-l-Qasim!' The Prophet (ﷺ) turned to him and said \"Name yourselves after me but do not call yourselves by my Kuniya",
+      "source": "Sahih al-Bukhari 3537",
+      "source_url": "https://sunnah.com/bukhari:3537",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "When the Ka'ba was rebuilt, the Prophet (ﷺ) and 'Abbas went to carry stones. 'Abbas said to the Prophet (ﷺ) \"(Take off and) put your waist sheet over your neck so that the stones may not hurt you.\" (But as soon as he took off his waist sheet) he fell unconscious on the ground with both his eyes towards the sky. When he came to his senses, he said, \"My waist sheet! My waist sheet!\" Then he tied his waist sheet (round his waist)",
+      "source": "Sahih al-Bukhari 3829",
+      "source_url": "https://sunnah.com/bukhari:3829",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "That he heard a man reciting a Quranic Verse which he had heard the Prophet (ﷺ) reciting in a different way. So he took that man to the Prophet (and told him the story). The Prophet (ﷺ) said, \"Both of you are reciting in a correct way, so carry on reciting.\" The Prophet (ﷺ) further added, \"The nations which were before you were destroyed (by Allah) because they differed",
+      "source": "Sahih al-Bukhari 5062",
+      "source_url": "https://sunnah.com/bukhari:5062",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "I have never heard the Prophet (ﷺ) saying about anybody walking on the earth that he is from the people of Paradise except 'Abdullah bin Salam. The following Verse was revealed concerning him: \"And a witness from the children of Israel testifies that this Qur'an is true",
+      "source": "Sahih al-Bukhari 3812",
+      "source_url": "https://sunnah.com/bukhari:3812",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "Allah's Messenger (ﷺ) said, \"It is not lawful for a man to desert his brother Muslim for more than three nights. (It is unlawful for them that) when they meet, one of them turns his face away from the other, and the other turns his face from the former, and the better of the two will be the one who greets the other first",
+      "source": "Sahih al-Bukhari 6077",
+      "source_url": "https://sunnah.com/bukhari:6077",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "The Prophet (ﷺ) took out a bone with meat on it from a cooking pot and ate of it, and then offered the prayer without performing ablution anew",
+      "source": "Sahih al-Bukhari 5405",
+      "source_url": "https://sunnah.com/bukhari:5405",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Allah's Messenger (ﷺ) said to me, \"The most beloved fasting to Allah was the fasting of (the Prophet) David who used to fast on alternate days. And the most beloved prayer to Allah was the prayer of David who used to sleep for (the first) half of the night and pray for 1/3 of it and (again) sleep for a sixth of it",
+      "source": "Sahih al-Bukhari 3420",
+      "source_url": "https://sunnah.com/bukhari:3420",
+      "section": "Prophets"
+    },
+    {
+      "title": "Words of Kindness",
+      "hadith": "The Prophet (ﷺ) said, \"Whoever does not give up false statements (i.e. telling lies), and evil deeds, and speaking bad words to others, Allah is not in need of his (fasting) leaving his food and drink",
+      "source": "Sahih al-Bukhari 6057",
+      "source_url": "https://sunnah.com/bukhari:6057",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "I heard Sa'id bin Zaid saying to the people, \"If you but saw me and 'Umar's sister tied and forced by 'Umar to leave Islam while he was not yet a Muslim. And if the mountain of Uhud could move from its place for the evil which you people have done to 'Uthman, it would have the right to do that",
+      "source": "Sahih al-Bukhari 3867",
+      "source_url": "https://sunnah.com/bukhari:3867",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) said, \"The hour will not be established unless a man from the tribe of Qahtan appears, driving the people with his stick (ruling them with violence and oppression)",
+      "source": "Sahih al-Bukhari 3517",
+      "source_url": "https://sunnah.com/bukhari:3517",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A man among us begot a boy whom he named Al-Qasim. The people said, \"We will not call him (i.e., the father) by that Kuniya (Abu-l-Qasim) till we ask the Prophet (ﷺ) about it. The Prophet (ﷺ) said. \"Name yourselves by my name, but do not call (yourselves) by my Kuniya",
+      "source": "Sahih al-Bukhari 6187",
+      "source_url": "https://sunnah.com/bukhari:6187",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "The Power of Supplication",
+      "hadith": "I saw As-Sa'ib bin Yazid when he was ninety-four years old, quite strong and of straight figure. He said, \"I know that I enjoyed my hearing and seeing powers only because of the invocation of Allah's Apostle . My aunt took me to him and said, 'O Allah's Messenger (ﷺ)! My nephew is sick; will you invoke Allah for him?' So he invoked (Allah) for me",
+      "source": "Sahih al-Bukhari 3540",
+      "source_url": "https://sunnah.com/bukhari:3540",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "I learnt, 'Glorify the Name of your Lord the Most High' (Surat al-A'la) No 87, before the Prophet (ﷺ) came (to Medina)",
+      "source": "Sahih al-Bukhari 4995",
+      "source_url": "https://sunnah.com/bukhari:4995",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "Allah's Messenger (ﷺ) heard a man reciting the Qur'an at night, and said, \"May Allah bestow His Mercy on him, as he has reminded me of such-and-such Verses of such-and-such Suras, which I was caused to forget",
+      "source": "Sahih al-Bukhari 5038",
+      "source_url": "https://sunnah.com/bukhari:5038",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Some men had superfluous land and they said that they would give it to others to cultivate on the condition that they would get one-third or one-fourth or one half of its yield. The Prophet (ﷺ) said, \"Whoever has land should cultivate it himself or give it to his brother or keep it uncultivated",
+      "source": "Sahih al-Bukhari 2632",
+      "source_url": "https://sunnah.com/bukhari:2632",
+      "section": "Gifts"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"A Qattat will not enter Paradise",
+      "source": "Sahih al-Bukhari 6056",
+      "source_url": "https://sunnah.com/bukhari:6056",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Guarding Our Words",
+      "hadith": "Whenever a beggar or a person in need came to the Prophet, the Prophet would say \"Help and recommend him and you will receive the reward for it, and Allah will bring about what he will through His Prophet's tongue",
+      "source": "Sahih al-Bukhari 6028",
+      "source_url": "https://sunnah.com/bukhari:6028",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "Hind bint 'Utba said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser and he does not give me what is sufficient for me and my children. Can I take of his property without his knowledge?\" The Prophet (ﷺ) said, \"Take what is sufficient for you and your children, and the amount should be just and reasonable",
+      "source": "Sahih al-Bukhari 5364",
+      "source_url": "https://sunnah.com/bukhari:5364",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "I saw the Prophet (ﷺ) reciting (Qur'an) while he was riding on his she camel or camel which was moving, carrying him. He was reciting Surat Fath or part of Surat Fath very softly and in an Attractive vibrating tone",
+      "source": "Sahih al-Bukhari 5047",
+      "source_url": "https://sunnah.com/bukhari:5047",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "The Prophet (ﷺ) said, \"May Allah bestow His Mercy on the mother of Ishmael! Had she not hastened (to fill her water-skin with water from the Zamzam well). Zamzam would have been a stream flowing on the surface of the earth.\" Ibn 'Abbas further added, \"(The Prophet) Abraham brought Ishmael and his mother (to Mecca) and she was suckling Ishmael and she had a water-skin with her",
+      "source": "Sahih al-Bukhari 3363",
+      "source_url": "https://sunnah.com/bukhari:3363",
+      "section": "Prophets"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Name yourselves after me (by my name) but do not call (yourselves) by my Kuniya (1), for I am Al-Qasim (distributor), and I distribute among you Allah's blessings.\" This narration has also come on the authority of Anas that the ! Prophet said so",
+      "source": "Sahih al-Bukhari 6196",
+      "source_url": "https://sunnah.com/bukhari:6196",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Allah's Messenger (ﷺ) kissed Al-Hasan bin 'Ali while Al-Aqra' bin H'Abis at-Tamim was sitting beside him. Al-Aqra said, \"I have ten children and I have never kissed anyone of them,\" Allah's Messenger (ﷺ) cast a look at him and said, \"Whoever is not merciful to others will not be treated mercifully",
+      "source": "Sahih al-Bukhari 5997",
+      "source_url": "https://sunnah.com/bukhari:5997",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "My mother came to me, hoping (for my favor) during the lifetime of the Prophet. I asked the Prophet, \"May I treat her kindly?\" He replied, \"Yes.\" Ibn 'Uyaina said, \"Then Allah revealed: 'Allah forbids you not with regards to those who fought not against you because of religion, and drove you not out from your homes, that you should show them kindness and deal justly with them",
+      "source": "Sahih al-Bukhari 5978",
+      "source_url": "https://sunnah.com/bukhari:5978",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "Once the Prophet (ﷺ) distributed something (among his followers. A man said, \"This distribution has not been done (with justice) seeking Allah's Countenance.\" I went to the Prophet (ﷺ) and told him (of that). He became so angry that I saw the signs of anger on his face. Then he said, \"May Allah bestow His Mercy on Moses, for he was harmed more (in a worse manner) than this; yet he endured patiently",
+      "source": "Sahih al-Bukhari 3405",
+      "source_url": "https://sunnah.com/bukhari:3405",
+      "section": "Prophets"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "A silken cloak was presented to the Prophet (ﷺ) and he used to forbid the usage of silk (by men). When the people were fascinated by the cloak. he said, \"By Allah in Whose Hands the life of Muhammad is, the handkerchiefs of Sa'd bin Mu'adh in Paradise are better than this",
+      "source": "Sahih al-Bukhari 3248",
+      "source_url": "https://sunnah.com/bukhari:3248",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "Abu-l-Qasim (the Prophet) said, \"On Friday there is a particular time. If a Muslim happens to be praying and invoking Allah for something good during that time, Allah will surely fulfill his request.\" The Prophet (ﷺ) pointed out with his hand. We thought that he wanted to illustrate how short that time was",
+      "source": "Sahih al-Bukhari 6400",
+      "source_url": "https://sunnah.com/bukhari:6400",
+      "section": "Invocations"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Once Allah's Messenger (ﷺ) came out while Bilal was accompanying him. He went towards the women thinking that they had not heard him (i.e. his sermon). So he preached them and ordered them to pay alms. (Hearing that) the women started giving alms; some donated their ear-rings, some gave their rings and Bilal was collecting them in the corner of his garment",
+      "source": "Sahih al-Bukhari 98",
+      "source_url": "https://sunnah.com/bukhari:98",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The Prophet (ﷺ) said, \" If anyone of you sneezes, he should say 'Al-Hamduli l-lah' (Praise be to Allah), and his (Muslim) brother or companion should say to him, 'Yar-hamuka-l-lah' (May Allah bestow his Mercy on you). When the latter says 'Yar-hamuka-llah\", the former should say, 'Yahdikumul-lah wa Yuslih balakum' (May Allah give you guidance and improve your condition)",
+      "source": "Sahih al-Bukhari 6224",
+      "source_url": "https://sunnah.com/bukhari:6224",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "'Abdullah used to give a religious talk to the people on every Thursday. Once a man said, \"O Aba 'Abdur-Rahman! (By Allah) I wish if you could preach us daily.\" He replied, \"The only thing which prevents me from doing so, is that I hate to bore you, and no doubt I take care of you in preaching by selecting a suitable time just as the Prophet (ﷺ) used to do with us, for fear of making us bored",
+      "source": "Sahih al-Bukhari 70",
+      "source_url": "https://sunnah.com/bukhari:70",
+      "section": "Knowledge"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "The Prophet (ﷺ) once climbed the mountain of Uhud with Abu Bakr, 'Umar and 'Uthman. The mountain shook with them. The Prophet (ﷺ) said (to the mountain), \"Be firm, O Uhud! For on you there are no more than a Prophet, a Siddiq and two martyrs",
+      "source": "Sahih al-Bukhari 3675",
+      "source_url": "https://sunnah.com/bukhari:3675",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "We were with the Prophet (ﷺ) while he was holding 'Umar bin Al-Khattab by the hand",
+      "source": "Sahih al-Bukhari 3694",
+      "source_url": "https://sunnah.com/bukhari:3694",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The Prophet (ﷺ) heard a man reciting (the Qur'an) in the mosque. He said,\" May Allah bestow His Mercy on him, as he made me remember such and-such Verse which I had missed in such-and-such Sura",
+      "source": "Sahih al-Bukhari 6335",
+      "source_url": "https://sunnah.com/bukhari:6335",
+      "section": "Invocations"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Whenever a person is murdered unjustly, there is a share from the burden of the crime on the first son of Adam for he was the first to start the tradition of murdering",
+      "source": "Sahih al-Bukhari 3335",
+      "source_url": "https://sunnah.com/bukhari:3335",
+      "section": "Prophets"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "Once an Ansari woman, accompanied by a son of hers, came to Allah's Messenger (ﷺ). Allah's Messenger (ﷺ) spoke to her and said twice, \"By Him in Whose Hand my life is, you are the most beloved people to me",
+      "source": "Sahih al-Bukhari 3786",
+      "source_url": "https://sunnah.com/bukhari:3786",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "Once the Prophet (ﷺ) brought out Al-Hasan and took him up the pulpit along with him and said, \"This son of mine is a Saiyid (i.e. chief) and I hope that Allah will help him bring about reconciliation between two Muslim groups",
+      "source": "Sahih al-Bukhari 3629",
+      "source_url": "https://sunnah.com/bukhari:3629",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said to his companions, \"Is it difficult for any of you to recite one third of the Qur'an in one night?\" This suggestion was difficult for them so they said, \"Who among us has the power to do so, O Allah's Messenger (ﷺ)?\" Allah's Apostle replied: \" Allah (the) One, the Self-Sufficient Master Whom all creatures need.' (Surat Al-Ikhlas 112.1--to the End) is equal to one third of the Qur'an",
+      "source": "Sahih al-Bukhari 5015",
+      "source_url": "https://sunnah.com/bukhari:5015",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "I visited the Prophet (ﷺ) during his illness and touched him while he was having a fever. I said to him, \"You have a high fever; is it because you will get a double reward?\" He said, \"Yes. No Muslim is afflicted with any harm, but that his sins will be annulled as the leave of a tree fall down",
+      "source": "Sahih al-Bukhari 5661",
+      "source_url": "https://sunnah.com/bukhari:5661",
+      "section": "Patients"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "The people used to look forward for the days of my ('Aisha's) turn to send gifts to Allah's Messenger (ﷺ) in order to please him",
+      "source": "Sahih al-Bukhari 2574",
+      "source_url": "https://sunnah.com/bukhari:2574",
+      "section": "Gifts"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The Prophet (ﷺ) divided something (among the Muslims) and distributed the shares (of the booty). A man said, \"This division has not been made to please Allah.\" When I informed the Prophet (ﷺ) about it, he became so furious that I noticed the signs of anger on his face and he then said, \"May Allah bestow His Mercy on Moses, for he was hurt with more than this, yet he remained patient",
+      "source": "Sahih al-Bukhari 6336",
+      "source_url": "https://sunnah.com/bukhari:6336",
+      "section": "Invocations"
+    },
+    {
+      "title": "Faith and Belief",
+      "hadith": "When the following Verse was revealed: \"It is those who believe and confuse not their belief with wrong (worshipping others besides Allah.)\" (6:83), the companions of Allah's Messenger (ﷺ) asked, \"Who is amongst us who had not done injustice (wrong)?\" Allah revealed: \"No doubt, joining others in worship with Allah is a great injustice (wrong) indeed",
+      "source": "Sahih al-Bukhari 32",
+      "source_url": "https://sunnah.com/bukhari:32",
+      "section": "Belief"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"When the Imam, during the prayer, says, \"Allah hears him who praises Him', say: 'O Allah! Our Lord! All the praises are for You/, for if the saying of anyone of you coincides with the saying of the angels, his past sins will be forgiven",
+      "source": "Sahih al-Bukhari 3228",
+      "source_url": "https://sunnah.com/bukhari:3228",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Justice and Kindness",
+      "hadith": "That there was a dispute between him and some people (about a piece of land). When he told 'Aisha about it, she said, \"O Abu Salama! Avoid taking the land unjustly, for the Prophet (ﷺ) said, 'Whoever usurps even one span of the land of somebody, his neck will be encircled with it down the seven earths",
+      "source": "Sahih al-Bukhari 2453",
+      "source_url": "https://sunnah.com/bukhari:2453",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Guarding Our Words",
+      "hadith": "Allah's Messenger (ﷺ) was neither a Fahish (one who had a bad tongue) nor a Sabbaba (one who abuses others) and he used to say while admonishing somebody, \"What is wrong with him? May dust be on his forehead",
+      "source": "Sahih al-Bukhari 6046",
+      "source_url": "https://sunnah.com/bukhari:6046",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "The people used to send gifts to the Prophet (ﷺ) on the day of my turn. Um Salama said: \"My companions (the wives of the Prophet (ﷺ) Other than Aisha) gathered and they complained about it. So I informed the Prophet about it on their behalf, but he remained silent",
+      "source": "Sahih al-Bukhari 2580",
+      "source_url": "https://sunnah.com/bukhari:2580",
+      "section": "Gifts"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Do not hate one another, nor be jealous of one another; and do not desert one another, but O Allah's worshipers! Be Brothers! And it is unlawful for a Muslim to desert his brother Muslim (and not to talk to him) for more than three nights",
+      "source": "Sahih al-Bukhari 6076",
+      "source_url": "https://sunnah.com/bukhari:6076",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "The Prophet (ﷺ) used to sell the dates of the garden of Bani An-Nadir and store for his family so much food as would cover their needs for a whole year",
+      "source": "Sahih al-Bukhari 5357",
+      "source_url": "https://sunnah.com/bukhari:5357",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "The Prophet (ﷺ) gave me a silken dress as a gift and I wore it. When I saw the signs of anger on his face, I cut it into pieces and distributed it among my wives",
+      "source": "Sahih al-Bukhari 2614",
+      "source_url": "https://sunnah.com/bukhari:2614",
+      "section": "Gifts"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "Um Salama said, \"Um Sulaim said, 'O Allah's Messenger (ﷺ)! Allah does not refrain from saying the truth! Is it obligatory for a woman to take a bath after she gets nocturnal discharge?' He said, 'Yes, if she notices the water (i.e. discharge).' Um Salama smiled and said, 'Does a woman get discharge?' Allah's Apostle said. 'Then why does a child resemble (its mother)?",
+      "source": "Sahih al-Bukhari 3328",
+      "source_url": "https://sunnah.com/bukhari:3328",
+      "section": "Prophets"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "The Prophet (ﷺ) used to invoke Allah at the time of distress, saying, \"La ilaha illal-lahu Al-'Azim, al- Halim, La ilaha illal-lahu Rabbu-s-samawati wal-ard wa Rabbu-l-arsh il-azim",
+      "source": "Sahih al-Bukhari 6345",
+      "source_url": "https://sunnah.com/bukhari:6345",
+      "section": "Invocations"
+    },
+    {
+      "title": "Justice and Kindness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"While a man was on the way, he found a thorny branch of a tree there on the way and removed it. Allah thanked him for that deed and forgave him",
+      "source": "Sahih al-Bukhari 2472",
+      "source_url": "https://sunnah.com/bukhari:2472",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "I asked Masruq, 'Who informed the Prophet (ﷺ) about the Jinns at the night when they heard the Qur'an?' He said, 'Your father 'Abdullah informed me that a tree informed the Prophet (ﷺ) about them",
+      "source": "Sahih al-Bukhari 3859",
+      "source_url": "https://sunnah.com/bukhari:3859",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Praising Allah",
+      "hadith": "The Prophet (ﷺ) heard a man praising another man and he was exaggerating in his praise. The Prophet (ﷺ) said (to him). \"You have destroyed (or cut) the back of the man",
+      "source": "Sahih al-Bukhari 6060",
+      "source_url": "https://sunnah.com/bukhari:6060",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Allah's Messenger (ﷺ) used to accept gifts and used to give something in return",
+      "source": "Sahih al-Bukhari 2585",
+      "source_url": "https://sunnah.com/bukhari:2585",
+      "section": "Gifts"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "I said, \"O Allah's Messenger (ﷺ)! I have two neighbors; which of them should I give a gift to?\" The Prophet (ﷺ) said, \"(Give) to the one whose door is nearer to you",
+      "source": "Sahih al-Bukhari 2595",
+      "source_url": "https://sunnah.com/bukhari:2595",
+      "section": "Gifts"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "A bowl of water was brought to the Prophet (ﷺ) while he was at Az-Zawra. He placed his hand in it and the water started flowing among his fingers. All the people performed ablution (with that water). Qatada asked Anas, \"How many people were you?\" Anas replied, \"Three hundred or nearly three hundred",
+      "source": "Sahih al-Bukhari 3572",
+      "source_url": "https://sunnah.com/bukhari:3572",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Remembering Allah",
+      "hadith": "While we were with Allah's Messenger (ﷺ) he said, \"While I was sleeping, I saw myself in Paradise, and suddenly I saw a woman performing ablution beside a palace. I asked, 'For whom is this palace?' They replied, 'It is for 'Umar.' Then I remembered 'Umar's Ghira (self-respect) and went away quickly.\" 'Umar wept and said, O Allah's Messenger (ﷺ)! How dare I think of my ghira (self-respect) being offended by you?",
+      "source": "Sahih al-Bukhari 3680",
+      "source_url": "https://sunnah.com/bukhari:3680",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Two persons came to me at night (in dream) (and took me along with them). We passed by a tall man who was so tall that I was not able to see his head and that person was Abraham",
+      "source": "Sahih al-Bukhari 3354",
+      "source_url": "https://sunnah.com/bukhari:3354",
+      "section": "Prophets"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "Allah's Messenger (ﷺ) stood up for the prayer and we too stood up along with him. Then a bedouin shouted while offering prayer. \"O Allah! Bestow Your Mercy on me and Muhammad only and do not bestow it on anybody else along with us.\" When the Prophet (ﷺ) had finished his prayer with Taslim, he said to the Bedouin, \"You have limited (narrowed) a very vast (thing),\" meaning Allah's Mercy",
+      "source": "Sahih al-Bukhari 6010",
+      "source_url": "https://sunnah.com/bukhari:6010",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "Gabriel came to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! This is Khadija coming to you with a dish having meat soup (or some food or drink). When she reaches you, greet her on behalf of her Lord (i.e. Allah) and on my behalf, and give her the glad tidings of having a Qasab palace in Paradise wherein there will be neither any noise nor any fatigue (trouble)",
+      "source": "Sahih al-Bukhari 3820",
+      "source_url": "https://sunnah.com/bukhari:3820",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Whenever Allah's Messenger (ﷺ) ordered the Muslims to do something, he used to order them deeds which were easy for them to do, (according to their strength and endurance). They said, \"O Allah's Messenger (ﷺ)! We are not like you. Allah has forgiven your past and future sins.\" So Allah's Apostle became angry and it was apparent on his face. He said, \"I am the most Allah fearing, and know Allah better than all of you do",
+      "source": "Sahih al-Bukhari 20",
+      "source_url": "https://sunnah.com/bukhari:20",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! What do you say about a man who loves some people but cannot catch up with their good deeds?\" Allah's Messenger (ﷺ) said, \"Everyone will be with those whom he loves",
+      "source": "Sahih al-Bukhari 6169",
+      "source_url": "https://sunnah.com/bukhari:6169",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "I saw Allah's Messenger (ﷺ) lying on his back in the mosque and putting one of his legs over the other",
+      "source": "Sahih al-Bukhari 6287",
+      "source_url": "https://sunnah.com/bukhari:6287",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Hind bint 'Utba (Abu Sufyan's wife) came and said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser. Is there any harm if I spend something from his property for our children?\" He said, there is no harm for you if you feed them from it justly and reasonably (with no extravagance)",
+      "source": "Sahih al-Bukhari 2460",
+      "source_url": "https://sunnah.com/bukhari:2460",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "The Prophet (ﷺ) said, \"The best people are those living in my generation, and then those who will follow them, and then those who will follow the latter. Then there will come some people who will bear witness before taking oaths, and take oaths before bearing witness.\" (Ibrahim, a sub-narrator said, \"They used to beat us for witnesses and covenants when we were still children)",
+      "source": "Sahih al-Bukhari 3651",
+      "source_url": "https://sunnah.com/bukhari:3651",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "The prostration in Sura-Sa'd is not amongst the compulsory prostrations, though I saw the Prophet (ﷺ) prostrating on reciting it",
+      "source": "Sahih al-Bukhari 3422",
+      "source_url": "https://sunnah.com/bukhari:3422",
+      "section": "Prophets"
+    },
+    {
+      "title": "Praising Allah",
+      "hadith": "Whenever the Prophet (ﷺ) finished his meals (or when his dining sheet was taken away), he used to say. \"Praise be to Allah Who has satisfied our needs and quenched our thirst. Your favor cannot by compensated or denied.\" Once he said, upraise be to You, O our Lord! Your favor cannot be compensated, nor can be left, nor can be dispensed with, O our Lord",
+      "source": "Sahih al-Bukhari 5459",
+      "source_url": "https://sunnah.com/bukhari:5459",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Originally, two rak'at were prescribed in every prayer. When the Prophet (ﷺ) migrated (to Medina) four rak'at were enjoined, while the journey prayer remained unchanged(i.e. two rak'at)",
+      "source": "Sahih al-Bukhari 3935",
+      "source_url": "https://sunnah.com/bukhari:3935",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "When the Prophet (ﷺ) went to bed, he would say: \"Bismika amutu wa ahya.\" and when he got up he would say:\" Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur",
+      "source": "Sahih al-Bukhari 6312",
+      "source_url": "https://sunnah.com/bukhari:6312",
+      "section": "Invocations"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "Ibn 'Abbas said, \"I have learnt all the Muhkam Suras during the life time of Allah's Messenger (ﷺ).\" I said to him, 'What is meant by the Muhkam?\" He replied, \"The Mufassal",
+      "source": "Sahih al-Bukhari 5036",
+      "source_url": "https://sunnah.com/bukhari:5036",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) used to mix with us to the extent that he would say to a younger brother of mine, 'O Aba 'Umair! What did the Nughair (a kind of bird) do?",
+      "source": "Sahih al-Bukhari 6129",
+      "source_url": "https://sunnah.com/bukhari:6129",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "We received the news of the departure of the Prophet (to Medina) while we were in Yemen. So we went on board a ship but our ship took us away to An-Najashi (the Negus) in Ethiopia. There we met Ja'far bin Abi Talib and stayed with him till we came (to Medina) by the time when the Prophet (ﷺ) had conquered Khaibar. The Prophet (ﷺ) said, \"O you people of the ship! You will have (the reward of) two migrations",
+      "source": "Sahih al-Bukhari 3876",
+      "source_url": "https://sunnah.com/bukhari:3876",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A man said to the Prophet (ﷺ) , \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry and furious.\" The man asked (the same) again and again, and the Prophet (ﷺ) said in each case, \"Do not become angry and furious",
+      "source": "Sahih al-Bukhari 6116",
+      "source_url": "https://sunnah.com/bukhari:6116",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "The Prophet (ﷺ) said, \"When a Muslim spends something on his family intending to receive Allah's reward it is regarded as Sadaqa for him",
+      "source": "Sahih al-Bukhari 5351",
+      "source_url": "https://sunnah.com/bukhari:5351",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Guarding Our Words",
+      "hadith": "The Prophet (ﷺ) said, \"A believer to another believer is like a building whose different parts enforce each other.\" The Prophet (ﷺ) then clasped his hands with the fingers interlaced. (At that time) the Prophet (ﷺ) was sitting and a man came and begged or asked for something. The Prophet (ﷺ) faced us and said, \"Help and recommend him and you will receive the reward for it, and Allah will bring about what He will through His Prophet's tongue",
+      "source": "Sahih al-Bukhari 6027",
+      "source_url": "https://sunnah.com/bukhari:6027",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Gentle Smile",
+      "hadith": "Allah's Messenger (ﷺ) has never refused to admit me since I embraced Islam, and whenever he saw me, he would smile",
+      "source": "Sahih al-Bukhari 3822",
+      "source_url": "https://sunnah.com/bukhari:3822",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said, \"Why does anyone of the people say, 'I have forgotten such-and-such Verses (of the Qur'an)?' He, in fact, is caused (by Allah) to forget",
+      "source": "Sahih al-Bukhari 5039",
+      "source_url": "https://sunnah.com/bukhari:5039",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "My father, my two maternal uncles and I were among those who took part in the 'Aqaba Pledge",
+      "source": "Sahih al-Bukhari 3891",
+      "source_url": "https://sunnah.com/bukhari:3891",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Hind (bint 'Utba) said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser. Is there any harm if I take of his property what will cover me and my children's needs?\" The Prophet (ﷺ) said, \"Take (according to your needs) in a reasonable manner",
+      "source": "Sahih al-Bukhari 5370",
+      "source_url": "https://sunnah.com/bukhari:5370",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "When 'Abdur-Rahman came to us, the Prophet (ﷺ) established a bond of brotherhood between him and Sa'd bin Ar-Rabi'. Once the Prophet (ﷺ) said, \"As you (O 'Abdur-Rahman) have married, give a wedding banquet even if with one sheep",
+      "source": "Sahih al-Bukhari 6082",
+      "source_url": "https://sunnah.com/bukhari:6082",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "A man asked the Prophet (ﷺ) \"When will the Hour be established O Allah's Messenger (ﷺ)?\" The Prophet (ﷺ) . said, \"What have you prepared for it?\" The man said, \" I haven't prepared for it much of prayers or fast or alms, but I love Allah and His Apostle.\" The Prophet (ﷺ) said, \"You will be with those whom you love",
+      "source": "Sahih al-Bukhari 6171",
+      "source_url": "https://sunnah.com/bukhari:6171",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "To the best of my knowledge, the Prophet (ﷺ) did not take his meals in a big tray at all, nor did he ever eat well-baked thin bread, nor did he ever eat at a dining table",
+      "source": "Sahih al-Bukhari 5386",
+      "source_url": "https://sunnah.com/bukhari:5386",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Zaid bin Thabit added, \"A verse from Surat Ahzab was missed by me when we copied the Qur'an and I used to hear Allah's Messenger (ﷺ) reciting it. So we searched for it and found it with Khuza'ima bin Thabit Al-Ansari. (That Verse was):'Among the Believers are men who have been true in their covenant with Allah",
+      "source": "Sahih al-Bukhari 4988",
+      "source_url": "https://sunnah.com/bukhari:4988",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "One day Allah's Messenger (ﷺ) came out (before the people) and 'Abdullah bin Hudhafa stood up and asked (him) \"Who is my father?\" The Prophet (ﷺ) replied, \"Your father is Hudhafa.\" The Prophet (ﷺ) told them repeatedly (in anger) to ask him anything they liked. 'Umar knelt down before the Prophet (ﷺ) and said thrice, \"We accept Allah as (our) Lord and Islam as (our) religion and Muhammad as (our) Prophet.\" After that the Prophet (ﷺ) became silent",
+      "source": "Sahih al-Bukhari 93",
+      "source_url": "https://sunnah.com/bukhari:93",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) said, \"There is always goodness in horses",
+      "source": "Sahih al-Bukhari 3645",
+      "source_url": "https://sunnah.com/bukhari:3645",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "The Prophet (ﷺ) said, 'Beware! Avoid sitting on the roads.\" They (the people) said, \"O Allah's Apostle! We can't help sitting (on the roads) as these are (our places) here we have talks.\" The Prophet (ﷺ) said, 'If you refuse but to sit, then pay the road its right ' They said, \"What is the right of the road, O Allah's Apostle?\" He said, 'Lowering your gaze, refraining from harming others, returning greeting, and enjoining what is good, and forbidding what is evil",
+      "source": "Sahih al-Bukhari 6229",
+      "source_url": "https://sunnah.com/bukhari:6229",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "The Prophet (ﷺ) said, \"In a dream I saw myself drawing water from a well with a bucket. Abu Bakr came and drew a bucket or two weakly. May Allah forgive him. Then 'Umar bin Al-Khattab came and the bucket turned into a very large one in his hands. I had never seen such a mighty person as he in doing such hard work till all the people drank to their satisfaction and watered their camels that knelt down there",
+      "source": "Sahih al-Bukhari 3682",
+      "source_url": "https://sunnah.com/bukhari:3682",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "A man recited Surat-al-Kahf (in his prayer) and in the house there was a (riding) animal which got frightened and started jumping. The man finished his prayer with Taslim, but behold! A mist or a cloud hovered over him. He informed the Prophet (ﷺ) of that and the Prophet (ﷺ) said, \"O so-and-so! Recite, for this (mist or cloud) was a sign of peace descending for the recitation of Qur'an",
+      "source": "Sahih al-Bukhari 3614",
+      "source_url": "https://sunnah.com/bukhari:3614",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "The Prophet (ﷺ) said, \"May Allah save the tribe of Aslam, and may Allah forgive the tribe of Ghifar",
+      "source": "Sahih al-Bukhari 3514",
+      "source_url": "https://sunnah.com/bukhari:3514",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "We used to visit Anas bin Malik while his baker was standing (and baking). Anas would say, \"Eat! I do not know that the Prophet (ﷺ) had ever seen well-baked bread till he met Allah, nor had he ever seen a roasted sheep with his own eyes",
+      "source": "Sahih al-Bukhari 5421",
+      "source_url": "https://sunnah.com/bukhari:5421",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Praising Allah",
+      "hadith": "Two men sneezed before the Prophet (ﷺ) and he said Tashmit to one of them, while he did not say Tashmit to the other. So that man said, \"O Allah's Messenger (ﷺ)! You said Tashmit to that fellow but you did not say Tashmit to me. \"The Prophet (ﷺ) said, \"That man praised Allah, but you did not praise Allah",
+      "source": "Sahih al-Bukhari 6225",
+      "source_url": "https://sunnah.com/bukhari:6225",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "Allah's Messenger (ﷺ) said, \"My similitude in comparison with the other prophets before me, is that of a man who has built a house nicely and beautifully, except for a place of one brick in a corner. The people go about it and wonder at its beauty, but say: 'Would that this brick be put in its place!' So I am that brick, and I am the last of the Prophets",
+      "source": "Sahih al-Bukhari 3535",
+      "source_url": "https://sunnah.com/bukhari:3535",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "A Jewish boy used to serve the Prophet (ﷺ) and became ill. The Prophet (ﷺ) went to pay him a visit and said to him, \"Embrace Islam,\" and he did embrace Islam. Al-Musaiyab said: When Abu Talib was on his deathbed, the Prophet (ﷺ) visited him",
+      "source": "Sahih al-Bukhari 5657",
+      "source_url": "https://sunnah.com/bukhari:5657",
+      "section": "Patients"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "I asked 'Aisha \"What did the Prophet (ﷺ) use to do at home?\" She said, \"He used to work for his family, and when he heard the Adhan (call for the prayer), he would go out",
+      "source": "Sahih al-Bukhari 5363",
+      "source_url": "https://sunnah.com/bukhari:5363",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Faith in Action",
+      "hadith": "The Prophet (ﷺ) said, \"None of you will have faith till he wishes for his (Muslim) brother what he likes for himself",
+      "source": "Sahih al-Bukhari 13",
+      "source_url": "https://sunnah.com/bukhari:13",
+      "section": "Belief"
+    },
+    {
+      "title": "Trustworthiness",
+      "hadith": "The Prophet (ﷺ) said to the people of Najran, \"I will send you the most trustworthy man.\" (Every one of) the companions of the Prophet (ﷺ) was looking forward (to be that person). He then sent Abu 'Ubaida",
+      "source": "Sahih al-Bukhari 3745",
+      "source_url": "https://sunnah.com/bukhari:3745",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "Through another group of narrators, Anas bin Malik said: \"When the Prophet (ﷺ) arrived at Medina, the eldest amongst his companions was Abu Bakr. He dyed his hair with Hinna and Katam till it became of dark red color",
+      "source": "Sahih al-Bukhari 3920",
+      "source_url": "https://sunnah.com/bukhari:3920",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "We were with Allah's Messenger (ﷺ) collecting Al-Kabath at Mar-Az-Zahran. The Prophet (ﷺ) said, \"Collect the black ones, for they are better.\" Somebody said, (O Allah's Messenger (ﷺ)!) Have you ever shepherded sheep?\" He said, \"There has been no prophet but has shepherded them",
+      "source": "Sahih al-Bukhari 5453",
+      "source_url": "https://sunnah.com/bukhari:5453",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Ibn Shubruma said, \"I wanted to see how much of the Qur'an can be enough (to recite in prayer) and I could not find a Surah containing less than three Verses, therefore I said to myself), \"One ought not to recite less than three (Quranic) Verses (in prayer)",
+      "source": "Sahih al-Bukhari 5051",
+      "source_url": "https://sunnah.com/bukhari:5051",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Modesty",
+      "hadith": "Allah's Messenger (ﷺ) said, \"The main source of disbelief is in the east. Pride and arrogance are characteristics of the owners of horses and camels, and those bedouins who are busy with their camels and pay no attention to Religion; while modesty and gentleness are the characteristics of the owners of sheep",
+      "source": "Sahih al-Bukhari 3301",
+      "source_url": "https://sunnah.com/bukhari:3301",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "The Prophet (ﷺ) said, \"Verily! 70,000 or 700,000 of my followers will enter Paradise altogether; so that the first and the last amongst them will enter at the same time, and their faces will be glittering like the bright full moon",
+      "source": "Sahih al-Bukhari 3247",
+      "source_url": "https://sunnah.com/bukhari:3247",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "When the Prophet (ﷺ) fell ill, he said, \"Order Abu Bakr to lead the people in prayer.\" 'Aisha said, \"Abu Bakr is a soft-hearted person. The Prophet (ﷺ) gave the same order again and she again gave the same reply. He again said, \"Order Abu Bakr (to lead the prayer)! You are (like) the female companions of Joseph.\" Consequently Abu Bakr led the people in prayer in the life-time of the Prophet",
+      "source": "Sahih al-Bukhari 3385",
+      "source_url": "https://sunnah.com/bukhari:3385",
+      "section": "Prophets"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "That the Prophet (ﷺ) said to him, \"Recite the Qur'an to me.\" 'Abdullah said, \"Shall I recite (the Qur'an) to you while it has been revealed to you?\" He said, \"I like to hear it from others",
+      "source": "Sahih al-Bukhari 5049",
+      "source_url": "https://sunnah.com/bukhari:5049",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "The Prophet (ﷺ) came to visit me (while I was sick) and he was riding neither a mule, nor a horse",
+      "source": "Sahih al-Bukhari 5664",
+      "source_url": "https://sunnah.com/bukhari:5664",
+      "section": "Patients"
+    },
+    {
+      "title": "Honouring a Guest",
+      "hadith": "We said, \"O Allah's Messenger (ﷺ)! You send us out and it happens that we have to stay with such people as do not entertain us. What do you think about it?\" Allah's Messenger (ﷺ) said to us, \"If you stay with some people and they entertain you as they should for a guest, accept is; but if they do not do then you should take from them the right of the guest, which they ought to give",
+      "source": "Sahih al-Bukhari 6137",
+      "source_url": "https://sunnah.com/bukhari:6137",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "The Prophet (ﷺ) never took his meals at a dining table, nor in small plates, and he never ate thin wellbaked bread. (The sub-narrator asked Qatada, \"Over what did they use to take their meals?\" Qatada said, \"On leather dining sheets)",
+      "source": "Sahih al-Bukhari 5415",
+      "source_url": "https://sunnah.com/bukhari:5415",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "The Prophet (ﷺ) said, \"If Allah loves a person, He calls Gabriel saying, 'Allah loves so and-so; O Gabriel! Love him.' Gabriel would love him and make an announcement amongst the inhabitants of the Heaven. 'Allah loves so-and-so, therefore you should love him also,' and so all the inhabitants of the Heaven would love him, and then he is granted the pleasure of the people on the earth",
+      "source": "Sahih al-Bukhari 3209",
+      "source_url": "https://sunnah.com/bukhari:3209",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying, \"The heart of an old man remains young in two respects, i.e., his love for the world (its wealth, amusements and luxuries) and his incessant hope",
+      "source": "Sahih al-Bukhari 6420",
+      "source_url": "https://sunnah.com/bukhari:6420",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The Prophet (ﷺ) said, \"From this side from the east, afflictions will appear. Rudeness and lack of mercy are characteristics of the rural bedouins who are busy with their camels and cows (and pay no attention to religion). Such are the tribes of Rabi'a and Mudar",
+      "source": "Sahih al-Bukhari 3498",
+      "source_url": "https://sunnah.com/bukhari:3498",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "The Prophet (ﷺ) said, \"Give food to the hungry, pay a visit to the sick and release (set free) the one in captivity (by paying his ransom)",
+      "source": "Sahih al-Bukhari 5373",
+      "source_url": "https://sunnah.com/bukhari:5373",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "When the mountain of Uhud came in the sight of Allah's Messenger (ﷺ) he said. \"This is a mountain that loves us and is loved by us. O Allah! Abraham made Mecca a sanctuary, and I make (the area) in between these two mountains (of Medina) a sanctuary",
+      "source": "Sahih al-Bukhari 3367",
+      "source_url": "https://sunnah.com/bukhari:3367",
+      "section": "Prophets"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) was given a gift of a few silken cloaks with gold buttons. He distributed them amongst some of his companions and put aside one of them for Makhrama. When Makhrama came, the Prophet said, \"I kept this for you.\" (Aiyub, the sub-narrator held his garment to show how the Prophet (ﷺ) showed the cloak to Makhrama who had something unfavorable about his temper",
+      "source": "Sahih al-Bukhari 6132",
+      "source_url": "https://sunnah.com/bukhari:6132",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "That the Prophet (ﷺ) used to take him and Al-Hasan, and used to say, \"O Allah! I love them, so please love them,\" or said something similar",
+      "source": "Sahih al-Bukhari 3747",
+      "source_url": "https://sunnah.com/bukhari:3747",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "I visited the Prophet (ﷺ) while he was having a high fever. I touched him an said, \"You have a very high fever\" He said, \"Yes, as much fever as two me of you may have.\" I said. \"you will have a double reward?\" He said, \"Yes No Muslim is afflicted with hurt caused by disease or some other inconvenience, but that Allah will remove his sins as a tree sheds its leaves",
+      "source": "Sahih al-Bukhari 5667",
+      "source_url": "https://sunnah.com/bukhari:5667",
+      "section": "Patients"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "We chased a rabbit at Mar-al-Zahran and the people ran after it but were exhausted. I overpowered and caught it, and gave it to Abu Talha who slaughtered it and sent its hip or two thighs to Allah's Apostle. (The narrator confirms that he sent two thighs). The Prophet (ﷺ) accepted that. (The sub-narrator asked Anas, \"Did the Prophet; eat from it?\" Anas replied, \"He ate from it)",
+      "source": "Sahih al-Bukhari 2572",
+      "source_url": "https://sunnah.com/bukhari:2572",
+      "section": "Gifts"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "that he passed by a group of people in front of whom there was a roasted sheep. They invited him but he refused to eat and said, \"Allah's Messenger (ﷺ) left this world without satisfying his hunger even with barley bread",
+      "source": "Sahih al-Bukhari 5414",
+      "source_url": "https://sunnah.com/bukhari:5414",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "The Prophet (ﷺ) forbade that a man should be made to get up from his seat so that another might sit on it, but one should make room and spread out. Ibn 'Umar disliked that a man should get up from his seat and then somebody else sit at his place",
+      "source": "Sahih al-Bukhari 6270",
+      "source_url": "https://sunnah.com/bukhari:6270",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "When the Verse:-- 'Those who believe and mix not their belief with wrong.\" was revealed, the companions of the Prophet (ﷺ) said, \"Who amongst us has not mixed his belief with wrong?\" Then Allah revealed: \"Join none in worship with Allah, Verily joining others in worship with Allah is a great wrong indeed",
+      "source": "Sahih al-Bukhari 3428",
+      "source_url": "https://sunnah.com/bukhari:3428",
+      "section": "Prophets"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "That the Prophet (ﷺ) advised a man, saying, \"If you intend to lie down (i.e. go to bed), say, 'Allahumma aslamtu nafsi ilaika wa fauwadtu 'Amri ilaika, wa wajjahtu wajhi ilaika wa alja'tu zahri ilaika, reghbatan wa rahbatan ilaika. La malja'a wa la manja minka illa ilaika. Amantu bikitabikal-ladhi anzalta; wa nabiyyikalladhi arsalta.' And if you should die then (after reciting this before going to bed) you will die on the religion of Islam",
+      "source": "Sahih al-Bukhari 6313",
+      "source_url": "https://sunnah.com/bukhari:6313",
+      "section": "Invocations"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "that she said, \"O Allah's Messenger (ﷺ)! Anas is your servant, so please invoke for Allah's blessing for him.\" The Prophet (ﷺ) said, \"O Allah! Increase his wealth and offspring and bless (for him) whatever You give him",
+      "source": "Sahih al-Bukhari 6379",
+      "source_url": "https://sunnah.com/bukhari:6379",
+      "section": "Invocations"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "Once the Prophet (ﷺ) stood on one of the high buildings (of Medina) and said, \"Do you see what I see? I see affliction pouring among your houses like raindrops",
+      "source": "Sahih al-Bukhari 3597",
+      "source_url": "https://sunnah.com/bukhari:3597",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Not to wish to be the like except of two men. A man whom Allah has given the knowledge of the Book and he recites it during the hours of the night, and a man whom Allah has given wealth, and he spends it in charity during the night and the hours of the day",
+      "source": "Sahih al-Bukhari 5025",
+      "source_url": "https://sunnah.com/bukhari:5025",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "'Aisha said that the Prophet (ﷺ) said to her \"O 'Aisha' This is Gabriel and he sends his (greetings) salutations to you.\" 'Aisha said, \"Salutations (Greetings) to him, and Allah's Mercy and Blessings be on him,\" and addressing the Prophet (ﷺ) she said, \"You see what I don't see",
+      "source": "Sahih al-Bukhari 3217",
+      "source_url": "https://sunnah.com/bukhari:3217",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Allah's Messenger (ﷺ) was the most generous of all the people, and he used to be more generous in the month of Ramadan when Gabriel used to meet him. Gabriel used to meet him every night in Ramadan to study the Holy Qur'an carefully together. Allah's Messenger (ﷺ) used to become more generous than the fast wind when he met Gabriel",
+      "source": "Sahih al-Bukhari 3220",
+      "source_url": "https://sunnah.com/bukhari:3220",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) said, \"Soon others will be preferred to you, and there will be things which you will not like.\" The companions of the Prophet (ﷺ) asked, \"O Allah's Messenger (ﷺ)! What do you order us to do (in this case)? \" He said, \"(I order you) to give the rights that are on you and to ask your rights from Allah",
+      "source": "Sahih al-Bukhari 3603",
+      "source_url": "https://sunnah.com/bukhari:3603",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "The Prophet (ﷺ) said, \"I saw Moses, Jesus and Abraham (on the night of my Ascension to the heavens). Jesus was of red complexion, curly hair and a broad chest. Moses was of brown complexion, straight hair and tall stature as if he was from the people of Az-Zutt",
+      "source": "Sahih al-Bukhari 3438",
+      "source_url": "https://sunnah.com/bukhari:3438",
+      "section": "Prophets"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "When the Prophet (ﷺ) (once) raised his head after bowing [in the Salat (prayer)] he said, \"O Allah, save Al-Walid bin Al-Walid and Salama bin Hisham and 'Aiyyash bin Abu Rabi'a and the helpless weak believers of Makkah. O Allah, be hard on the tribe of Mudar. O Allah, send on them (famine-drought) years like the (famine-drought) years of (the Prophet) Yusuf (Joseph)",
+      "source": "Sahih al-Bukhari 6200",
+      "source_url": "https://sunnah.com/bukhari:6200",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Speak Good or Remain Silent",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Whoever believes in Allah and the Last Day should talk what is good or keep quiet, and whoever believes in Allah and the Last Day should not hurt (or insult) his neighbor; and whoever believes in Allah and the Last Day, should entertain his guest generously",
+      "source": "Sahih al-Bukhari 6475",
+      "source_url": "https://sunnah.com/bukhari:6475",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "The Prophet (ﷺ) said \"Gabriel continued to recommend me about treating the neighbors Kindly and politely so much so that I thought he would order me to make them as my heirs",
+      "source": "Sahih al-Bukhari 6014",
+      "source_url": "https://sunnah.com/bukhari:6014",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "The Prophet (ﷺ) ate of the meat of a shoulder (by cutting the meat with his teeth), and then got up and offered the prayer without performing the ablution anew",
+      "source": "Sahih al-Bukhari 5404",
+      "source_url": "https://sunnah.com/bukhari:5404",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "The Power of Intention",
+      "hadith": "Allah's Messenger (ﷺ) said, \"The reward of deeds depends upon the intention and every person will get the reward according to what he has intended. So whoever emigrated for Allah and His Apostle, then his emigration was for Allah and His Apostle. And whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for",
+      "source": "Sahih al-Bukhari 54",
+      "source_url": "https://sunnah.com/bukhari:54",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "'Aisha said \"The Prophet (ﷺ) entered upon me one day and said, 'O 'Aisha! I do not think that so-and-so and so-and-so know anything of our religion which we follow",
+      "source": "Sahih al-Bukhari 6068",
+      "source_url": "https://sunnah.com/bukhari:6068",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "Allah's Messenger (ﷺ) used to love sweet edible things and honey",
+      "source": "Sahih al-Bukhari 5431",
+      "source_url": "https://sunnah.com/bukhari:5431",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "The Prophet (ﷺ) said, \"Beware! Avoid sitting on the roads (ways).\" The people said, \"There is no way out of it as these are our sitting places where we have talks.\" The Prophet (ﷺ) said, \"If you must sit there, then observe the rights of the way.\" They asked, \"What are the rights of the way?\" He said, \"They are the lowering of your gazes (on seeing what is illegal to look at), refraining from harming people, returning greetings, advocating good and forbidding evil",
+      "source": "Sahih al-Bukhari 2465",
+      "source_url": "https://sunnah.com/bukhari:2465",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "My aunt took me to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! My nephew is- ill.\" The Prophet (ﷺ) touched my head with his hand and invoked Allah to bless me. He then performed ablution and I drank of the remaining water of his ablution and then stood behind his back and saw \"Khatam An- Nubuwwa\" (The Seal of Prophethood) between his shoulders like a button of a tent",
+      "source": "Sahih al-Bukhari 5670",
+      "source_url": "https://sunnah.com/bukhari:5670",
+      "section": "Patients"
+    },
+    {
+      "title": "The Deeds Allah Loves",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Do good deeds properly, sincerely and moderately and know that your deeds will not make you enter Paradise, and that the most beloved deed to Allah is the most regular and constant even if it were little",
+      "source": "Sahih al-Bukhari 6464",
+      "source_url": "https://sunnah.com/bukhari:6464",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "The Prophet (ﷺ) once came to us and said, \"All the nations were displayed in front of me, and I saw a large multitude of people covering the horizon. Somebody said, 'This is Moses and his followers",
+      "source": "Sahih al-Bukhari 3410",
+      "source_url": "https://sunnah.com/bukhari:3410",
+      "section": "Prophets"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "We were sitting with 'Abdullah bin 'Amr who was narrating to us (Hadith): He said, \"Allah's Messenger (ﷺ) was neither a Fahish nor a Mutafahhish, and he used to say, 'The best among you are the best in character (having good manners)",
+      "source": "Sahih al-Bukhari 6035",
+      "source_url": "https://sunnah.com/bukhari:6035",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A man among us begot a boy whom he named Al-Qasim. The people said (to him), \"We will not call you Abul-l-Qasim, nor will we please you by calling you so.\" The man came to the Prophet (ﷺ) and mentioned that to him. The Prophet (ﷺ) said to him, \"Name your son 'Abdur-Rahman",
+      "source": "Sahih al-Bukhari 6189",
+      "source_url": "https://sunnah.com/bukhari:6189",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "That he heard the Prophet (ﷺ) saying, \"The person who severs the bond of kinship will not enter Paradise",
+      "source": "Sahih al-Bukhari 5984",
+      "source_url": "https://sunnah.com/bukhari:5984",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Faith and Belief",
+      "hadith": "Allah's Messenger (ﷺ) said, \"While I was sleeping I saw (in a dream) some people wearing shirts of which some were reaching up to the breasts only while others were even shorter than that. Umar bin Al-Khattab was shown wearing a shirt that he was dragging.\" The people asked, \"How did you interpret it? (What is its interpretation) O Allah's Messenger (ﷺ)?\" He (the Prophet (ﷺ) ) replied, \"It is the Religion",
+      "source": "Sahih al-Bukhari 23",
+      "source_url": "https://sunnah.com/bukhari:23",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) said, Enjoining, all that is good is a Sadaqa",
+      "source": "Sahih al-Bukhari 6021",
+      "source_url": "https://sunnah.com/bukhari:6021",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Faith and Belief",
+      "hadith": "Allah's Messenger (ﷺ) said, \"If any one of you improves (follows strictly) his Islamic religion then his good deeds will be rewarded ten times to seven hundred times for each good deed and a bad deed will be recorded as it is",
+      "source": "Sahih al-Bukhari 42",
+      "source_url": "https://sunnah.com/bukhari:42",
+      "section": "Belief"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "The Prophet (ﷺ) said, \"If the Iqama for ('Isha') prayer is proclaimed and supper is served, take your supper first",
+      "source": "Sahih al-Bukhari 5465",
+      "source_url": "https://sunnah.com/bukhari:5465",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "The Power of Supplication",
+      "hadith": "The Prophet (ﷺ) used to invoke Allah with the following invocation: 'Rabbi-ghfir-li Khati 'ati wa jahli wa israfi fi 'Amri kullihi, wa ma anta a'lamu bihi minni. Allahumma ighfirli khatayaya wa 'amdi, wa jahli wa jiddi, wa kullu dhalika'indi. Allahumma ighrifli ma qaddamtu wa ma akhartu wa ma asrartu wa ma a'lantu. Anta-l-muqaddimu wa anta-l-mu'akh-khiru, wa anta 'ala kulli shai'in qadir",
+      "source": "Sahih al-Bukhari 6398",
+      "source_url": "https://sunnah.com/bukhari:6398",
+      "section": "Invocations"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "The Prophet (ﷺ) said, \"O Bani 'Abd Manaf! Buy yourselves from Allah; O Bani 'Abdul-Muttalib! Buy yourselves from Allah; O mother of Az-Zubair bin Al-Awwam, the aunt of Allah's Messenger (ﷺ), and O Fatima bint Muhammad! Buy yourselves from Allah, for I cannot defend you before Allah. You (both) can ask me from my property as much as you like",
+      "source": "Sahih al-Bukhari 3527",
+      "source_url": "https://sunnah.com/bukhari:3527",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Messenger (ﷺ) said, \"If a man says to his brother, O Kafir (disbeliever)!' Then surely one of them is such (i.e., a Kafir)",
+      "source": "Sahih al-Bukhari 6103",
+      "source_url": "https://sunnah.com/bukhari:6103",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "The Prophet (ﷺ) said, \"May Allah forgive Lot: He wanted to have a powerful support",
+      "source": "Sahih al-Bukhari 3375",
+      "source_url": "https://sunnah.com/bukhari:3375",
+      "section": "Prophets"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "A bedouin said, \"O Allah's Messenger (ﷺ)! Inform me about the emigration.\" The Prophet (ﷺ) said, \"Waihaka (May Allah be merciful to you)! The question of emigration is a difficult one. Have you got some camels?\" The bedouin said, \"Yes.\" The Prophet (ﷺ) said, \"Do you pay their Zakat?\" He said, \"Yes.\" The Prophet said, \"Go on doing like this from beyond the seas, for Allah will not let your deeds go in vain",
+      "source": "Sahih al-Bukhari 6165",
+      "source_url": "https://sunnah.com/bukhari:6165",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Guarding Our Words",
+      "hadith": "The Prophet (ﷺ) said, \"There are two expressions which are very easy for the tongue to say, but they are very heavy in the balance and are very dear to The Beneficent (Allah), and they are, 'Subhan Allah Al- 'Azim and 'Subhan Allah wa bihamdihi",
+      "source": "Sahih al-Bukhari 6406",
+      "source_url": "https://sunnah.com/bukhari:6406",
+      "section": "Invocations"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "that he saw the Prophet (ﷺ) holding a shoulder piece of mutton in his hand and cutting part of it with a knife. Then he was called for the prayer whereupon he put down the shoulder piece and the knife with which he was cutting it, and then stood for prayer without performing ablution again",
+      "source": "Sahih al-Bukhari 5408",
+      "source_url": "https://sunnah.com/bukhari:5408",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Making Peace",
+      "hadith": "Once the people of Quba fought with each other till they threw stones on each other. When Allah's Apostle was informed about it, he said, \"Let us go to bring about a reconciliation between them",
+      "source": "Sahih al-Bukhari 2693",
+      "source_url": "https://sunnah.com/bukhari:2693",
+      "section": "Peacemaking"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "We went out with Allah's Messenger (ﷺ) to Khaibar, and when we reached As-Sahba', the Prophet (ﷺ) asked for food, and he was offered nothing but Sawiq. We ate, and then Allah's Messenger (ﷺ) stood up for the prayer. He rinsed his mouth with water, and we too, rinsed our mouths",
+      "source": "Sahih al-Bukhari 5454",
+      "source_url": "https://sunnah.com/bukhari:5454",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "that his father said; \"When Allah's Messenger (ﷺ) mentioned what he mentioned about (the hanging of) the Izar (waist sheet), Abu Bakr said, \"O Allah's Messenger (ﷺ)! My Izar slackens on one side (without my intention).\" The Prophet (ﷺ) said, \"You are not among those (who, out of pride) drag their Izars behind them",
+      "source": "Sahih al-Bukhari 6062",
+      "source_url": "https://sunnah.com/bukhari:6062",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) remained in Mecca for ten years, during which the Qur'an used to be revealed to him; and he stayed in Medina for ten years",
+      "source": "Sahih al-Bukhari 4979",
+      "source_url": "https://sunnah.com/bukhari:4979",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Praising Allah",
+      "hadith": "Whenever the Prophet (ﷺ) intended to go to bed, he would recite: \"Bismika Allahumma amutu wa ahya (With Your name, O Allah, I die and I live).\" And when he woke up from his sleep, he would say: \"Al-hamdu lil-lahil-ladhi ahyana ba'da ma amatana; wa ilaihi an-nushur (All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection",
+      "source": "Sahih al-Bukhari 6324",
+      "source_url": "https://sunnah.com/bukhari:6324",
+      "section": "Invocations"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Whoever observes fasts during the month of Ramadan out of sincere faith, and hoping to attain Allah's rewards, then all his past sins will be forgiven",
+      "source": "Sahih al-Bukhari 38",
+      "source_url": "https://sunnah.com/bukhari:38",
+      "section": "Belief"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "I asked Anas, \"Was it a custom of the companions of the Prophet (ﷺ) to shake hands with one another?\" He said, \"Yes",
+      "source": "Sahih al-Bukhari 6263",
+      "source_url": "https://sunnah.com/bukhari:6263",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Care for Those in Need",
+      "hadith": "Ibn 'Umar never used to take his meal unless a poor man was called to eat with him. One day I brought a poor man to eat with him, the man ate too much, whereupon Ibn 'Umar said, \"O Nafi'! Don't let this man enter my house, for I heard the Prophet (ﷺ) saying, \"A believer eats in one intestine (is satisfied with a little food), and a kafir (unbeliever) eats in seven intestines (eats much food)",
+      "source": "Sahih al-Bukhari 5393",
+      "source_url": "https://sunnah.com/bukhari:5393",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "I asked 'Aisha what did the Prophet (ﷺ) use to do at home. She replied. \"He used to keep himself busy serving his family and when it was time for the prayer, he would get up for prayer",
+      "source": "Sahih al-Bukhari 6039",
+      "source_url": "https://sunnah.com/bukhari:6039",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Allah's Messenger (ﷺ) distributed some cloaks but did not give anything thereof to Makhrama. Makhrama said (to me), \"O son! accompany me to Allah's Messenger (ﷺ).\" When I went with him, he said, \"Call him to me.\" I called him (i.e. the Prophet (ﷺ) ) for my father. He came out wearing one of those cloaks and said, \"We kept this (cloak) for you, (Makhrama).\" Makhrama looked at the cloak and said, \"Makhrama is pleased,\" (or the Prophet (ﷺ) said), \"Is Makhrama pleased?",
+      "source": "Sahih al-Bukhari 2599",
+      "source_url": "https://sunnah.com/bukhari:2599",
+      "section": "Gifts"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said, \"Recite (and study) the Qur'an as long as you agree about its interpretation, but when you have any difference of opinion (as regards its interpretation and meaning) then you should stop reciting it (for the time being)",
+      "source": "Sahih al-Bukhari 5061",
+      "source_url": "https://sunnah.com/bukhari:5061",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "The Prophet (ﷺ) said, \"When night falls, then keep your children close to you, for the devils spread out then. An hour later you can let them free; and close the gates of your house (at night), and mention Allah's Name thereupon, and cover your utensils, and mention Allah's Name thereupon, (and if you don't have something to cover your utensil) you may put across it something (e.g. a piece of wood etc)",
+      "source": "Sahih al-Bukhari 3280",
+      "source_url": "https://sunnah.com/bukhari:3280",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "That the Prophet (ﷺ) said to him' \"O Abu Musa! You have been given one of the mazamir (sweet melodious voices) of the family of David",
+      "source": "Sahih al-Bukhari 5048",
+      "source_url": "https://sunnah.com/bukhari:5048",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "Allah's Messenger (ﷺ) said, \"O 'Aisha! This is Gabriel sending his greetings to you.\" I said, \"Peace, and Allah's Mercy be on him (Gabriel). You see what we do not see.\" (She was addressing Allah's Apostle)",
+      "source": "Sahih al-Bukhari 6249",
+      "source_url": "https://sunnah.com/bukhari:6249",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Ibn 'Abbas said: Um Hufaid, Ibn 'Abbas's aunt sent some dried yogurt (butter free), ghee (butter) and a mastigar to the Prophet (ﷺ) as a gift. The Prophet (ﷺ) ate the dried yogurt and butter but left the mastigar because he disliked it. Ibn 'Abbas said, \"The mastigar was eaten at the table of Allah's Messenger (ﷺ) and if it had been illegal to eat, it could not have been eaten at the table of Allah's Messenger (ﷺ)",
+      "source": "Sahih al-Bukhari 2575",
+      "source_url": "https://sunnah.com/bukhari:2575",
+      "section": "Gifts"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "A man heard another man reciting (Surat-Al-Ikhlas) 'Say He is Allah, (the) One.' (112. 1) repeatedly. The next morning he came to Allah's Messenger (ﷺ) and informed him about it as if he thought that it was not enough to recite. On that Allah's Messenger (ﷺ) said, \"By Him in Whose Hand my life is, this Surah is equal to one-third of the Qur'an",
+      "source": "Sahih al-Bukhari 5013",
+      "source_url": "https://sunnah.com/bukhari:5013",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Faith in Action",
+      "hadith": "The Prophet (ﷺ) passed by a man who was admonishing his brother regarding Haya' (pious shyness from committing religeous indiscretions) and was saying, \"You are very shy, and I am afraid that might harm you.\" On that, Allah's Messenger (ﷺ) said, \"Leave him, for Haya' is (a part) of Faith",
+      "source": "Sahih al-Bukhari 6118",
+      "source_url": "https://sunnah.com/bukhari:6118",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness to Animals",
+      "hadith": "that his grandfather. 'Abdullah bin Hisham used to take him from the market or to the market (the narrator is in doubt) and used to buy grain and when Ibn Az-Zubair and Ibn 'Umar met him, they would say to him, \"Let us be your partners (in trading) as the Prophet (ﷺ) invoked for Allah's blessing upon you.\" He would then take them as partners and he would Sometimes gain a whole load carried by an animal which he would send home",
+      "source": "Sahih al-Bukhari 6353",
+      "source_url": "https://sunnah.com/bukhari:6353",
+      "section": "Invocations"
+    },
+    {
+      "title": "Sharing Good News",
+      "hadith": "The Prophet (ﷺ) said, \"Do good deeds properly, sincerely and moderately, and receive good news because one's good deeds will not make him enter Paradise.\" They asked, \"Even you, O Allah's Messenger (ﷺ)?\" He said, \"Even I, unless and until Allah bestows His pardon and Mercy on me",
+      "source": "Sahih al-Bukhari 6467",
+      "source_url": "https://sunnah.com/bukhari:6467",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Once the Prophet (ﷺ) went to the house of Fatima but did not enter it. 'Ali came and she told him about that. When 'Ali asked the Prophet (ﷺ) about it, he said, \"I saw a (multicolored) decorated curtain on her door. I am not interested in worldly things.\" 'Ali went to Fatima and told her about it. Fatima said, \"I am ready to dispense with it in the way he suggests.\" The Prophet (ﷺ) ordered her to send it to such-andsuch needy people",
+      "source": "Sahih al-Bukhari 2613",
+      "source_url": "https://sunnah.com/bukhari:2613",
+      "section": "Gifts"
+    },
+    {
+      "title": "Making Peace",
+      "hadith": "'Abdullah bin Abu Hadrad Al-Aslami owed Ka'b bin Malik some money. One day the latter met the former and demanded his right, and their voices grew very loud. The Prophet (ﷺ) passed by them and said, \"O Ka'b,\" beckoning with his hand as if intending to say, \"Deduct half the debts.\" So, Ka'b took half what the other owed him and remitted the other half",
+      "source": "Sahih al-Bukhari 2706",
+      "source_url": "https://sunnah.com/bukhari:2706",
+      "section": "Peacemaking"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "My aunt took me to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! My nephew is sick.\"' The Prophet (ﷺ) passed his hands over my head and blessed me. Then he performed ablution and I drank the remaining water, and standing behind him, I saw the seal in between his shoulders",
+      "source": "Sahih al-Bukhari 3541",
+      "source_url": "https://sunnah.com/bukhari:3541",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "It was said to Anas \"What did you hear the Prophet (ﷺ) saying about garlic?\" Anas replied, \"Whoever has eaten (garlic) should not approach our mosque",
+      "source": "Sahih al-Bukhari 5451",
+      "source_url": "https://sunnah.com/bukhari:5451",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying, \"If the son of Adam had money equal to a valley, then he will wish for another similar to it, for nothing can satisfy the eye of Adam's son except dust. And Allah forgives him who repents to Him.\" Ibn 'Abbas said: I do not know whether this saying was quoted from the Qur'an or not. 'Ata' said, \"I heard Ibn Az-Zubair saying this narration while he was on the pulpit",
+      "source": "Sahih al-Bukhari 6437",
+      "source_url": "https://sunnah.com/bukhari:6437",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "The Prophet (ﷺ) said, \"O Muslim women! None of you should look down upon the gift sent by her female neighbor even if it were the trotters of the sheep (fleshless part of legs)",
+      "source": "Sahih al-Bukhari 2566",
+      "source_url": "https://sunnah.com/bukhari:2566",
+      "section": "Gifts"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "That the Prophet (ﷺ) used to take him (i.e. Usama) and Al-Hasan (in his lap) and say: \"O Allah! Love them, as I love them",
+      "source": "Sahih al-Bukhari 3735",
+      "source_url": "https://sunnah.com/bukhari:3735",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "We used to have a midday nap and take our meals after the Jumua (prayer)",
+      "source": "Sahih al-Bukhari 6279",
+      "source_url": "https://sunnah.com/bukhari:6279",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "I heard the Prophet (ﷺ) while referring to the person who had cut the legs of the she-camel (of the Prophet Salih (ﷺ)), saying, \"The man who was appointed for doing this job, was a man of honor and power in his nation like Abu Zam'a",
+      "source": "Sahih al-Bukhari 3377",
+      "source_url": "https://sunnah.com/bukhari:3377",
+      "section": "Prophets"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "The people of Mecca asked Allah's Messenger (ﷺ) to show them a miracle. So he showed them the moon split in two halves between which they saw the Hira' mountain",
+      "source": "Sahih al-Bukhari 3868",
+      "source_url": "https://sunnah.com/bukhari:3868",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Among the nations before you there used to be people who were inspired (though they were not prophets). And if there is any of such persons amongst my followers, it is 'Umar.\" Narrated Abu Huraira: The Prophet (ﷺ) said, \"Among the nation of Bani Israel who lived before you, there were men who used to be inspired with guidance though they were not prophets, and if there is any of such persons amongst my followers, it is 'Umar",
+      "source": "Sahih al-Bukhari 3689",
+      "source_url": "https://sunnah.com/bukhari:3689",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "The Prophet (ﷺ) said, \"Whoever believes in Allah and the Last Day, should not hurt his neighbor and whoever believes in Allah and the Last Day, should serve his guest generously and whoever believes in Allah and the Last Day, should speak what is good or keep silent",
+      "source": "Sahih al-Bukhari 6136",
+      "source_url": "https://sunnah.com/bukhari:6136",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"Who ever spends a couple (of objects) in Allah's cause, will be called by the Gatekeepers of Paradise who will say, \"O so-and-so, come on!\" Abu Bakr said, \"Such a person will never perish or be miserable' The Prophet (ﷺ) said, \"I hope you will be among such person",
+      "source": "Sahih al-Bukhari 3216",
+      "source_url": "https://sunnah.com/bukhari:3216",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Whenever somebody brought alms to the Prophet (ﷺ) the used to say, \"Allahumma Salli 'Alaihi (O Allah! Send Your Salat (Grace and Honor) on him).\" Once when my father brought his alms to him, he said, \"O Allah! Send Your Salat (Grace and Honor) on the family of Abi 'Aufa",
+      "source": "Sahih al-Bukhari 6359",
+      "source_url": "https://sunnah.com/bukhari:6359",
+      "section": "Invocations"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "Once the Prophet (ﷺ) embraced me and said, \"O Allah! Bestow on him the knowledge of the Book (Qur'an)",
+      "source": "Sahih al-Bukhari 75",
+      "source_url": "https://sunnah.com/bukhari:75",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Messenger (ﷺ) said, \"You see the believers as regards their being merciful among themselves and showing love among themselves and being kind, resembling one body, so that, if any part of the body is not well then the whole body shares the sleeplessness (insomnia) and fever with it",
+      "source": "Sahih al-Bukhari 6011",
+      "source_url": "https://sunnah.com/bukhari:6011",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "A bedouin came to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! Who is the best of mankind!\" The Prophet said, \"A man who strives for Allah's Cause with his life and property, and also a man who lives (all alone) in a mountain path among the mountain paths to worship his Lord and save the people from his evil",
+      "source": "Sahih al-Bukhari 6494",
+      "source_url": "https://sunnah.com/bukhari:6494",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) was of moderate height having broad shoulders (long) hair reaching his ear-lobes. Once I saw him in a red cloak and I had never seen a more handsome man than him",
+      "source": "Sahih al-Bukhari 3551",
+      "source_url": "https://sunnah.com/bukhari:3551",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "The Prophet (ﷺ) used to love to start doing things from the right side whenever possible, in performing ablution, putting on his shoes, and combing his hair. (Al-Ash'ath said: The Prophet (ﷺ) used to do so in all his affairs",
+      "source": "Sahih al-Bukhari 5380",
+      "source_url": "https://sunnah.com/bukhari:5380",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "'Abdullah said, \"I learnt An-Naza'ir which the Prophet (ﷺ) used to recite in pairs in each rak'a.\" Then 'Abdullah got up and Alqama accompanied him to his house, and when Alqama came out, we asked him (about those Suras). He said, \"They are twenty Suras that start from the beginning of Al- Mufassal, according to the arrangement done be Ibn Mas'ud, and end with the Suras starting with Ha Mim, e.g. Ha Mim (the Smoke). and \"About what they question one another?",
+      "source": "Sahih al-Bukhari 4996",
+      "source_url": "https://sunnah.com/bukhari:4996",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Whoever establishes the prayers on the night of Qadr out of sincere faith and hoping to attain Allah's rewards (not to show off) then all his past sins will be forgiven",
+      "source": "Sahih al-Bukhari 35",
+      "source_url": "https://sunnah.com/bukhari:35",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) said, \"If Allah loves a person, He calls Gabriel saying: 'Allah loves so and so; O Gabriel, love him.' Gabriel would love him, and then Gabriel would make an announcement among the residents of the Heaven, 'Allah loves so-and-so, therefore, you should love him also.' So, all the residents of the Heavens would love him and then he is granted the pleasure of the people of the earth",
+      "source": "Sahih al-Bukhari 6040",
+      "source_url": "https://sunnah.com/bukhari:6040",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "The Value of Truth",
+      "hadith": "I went to 'Uthman. After reciting Tashah-hud, he said,. \"Then after no doubt, Allah sent Muhammad with the Truth, and I was amongst those who responded to the Call of Allah and His Prophet and believed in the message of Muhammad. Then I took part in the two migrations. I became the son-in-law of Allah's Messenger (ﷺ) and gave the pledge of allegiance to him By Allah, I never disobeyed him, nor did I deceive him till Allah took him unto Him",
+      "source": "Sahih al-Bukhari 3927",
+      "source_url": "https://sunnah.com/bukhari:3927",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "The Prophet (ﷺ) said, \"O Allah! Make us love Medina as You made us love Mecca, or more, and transfer the fever that is in it, to Al-Juhfa. O Allah! Bless our Mudd and our Sam' (kinds of measures)",
+      "source": "Sahih al-Bukhari 6372",
+      "source_url": "https://sunnah.com/bukhari:6372",
+      "section": "Invocations"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Allah's Messenger (ﷺ) used to offer his prayer (while standing) in the midst of the bed, and I used to lie in front of him between him and the Qibla It I had any necessity for getting up and I used to dislike to get up and face him (while he was in prayer), but I would gradually slip away from the bed",
+      "source": "Sahih al-Bukhari 6276",
+      "source_url": "https://sunnah.com/bukhari:6276",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "The Prophet (ﷺ) said, \"A man should not make another man get up from his (the latter's) seat (in a gathering) in order to sit there",
+      "source": "Sahih al-Bukhari 6269",
+      "source_url": "https://sunnah.com/bukhari:6269",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "When I came from Ethiopia (to Medina), I was a young girl. Allah's Messenger (ﷺ) made me wear a sheet having marks on it. Allah's Messenger (ﷺ) was rubbing those marks with his hands saying, \"Sanah! Sanah!\" (i.e. good, good)",
+      "source": "Sahih al-Bukhari 3874",
+      "source_url": "https://sunnah.com/bukhari:3874",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Never was the Prophet (ﷺ) asked for a thing to be given for which his answer was 'no",
+      "source": "Sahih al-Bukhari 6034",
+      "source_url": "https://sunnah.com/bukhari:6034",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "The Prophet (ﷺ) said, \"Feed the hungry, visit the sick, and set free the captives",
+      "source": "Sahih al-Bukhari 5649",
+      "source_url": "https://sunnah.com/bukhari:5649",
+      "section": "Patients"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) was the most generous of all the people, and he used to become more generous in Ramadan when Gabriel met him. Gabriel used to meet him every night during Ramadan to revise the Qur'an with him. Allah's Messenger (ﷺ) then used to be more generous than the fast wind",
+      "source": "Sahih al-Bukhari 3554",
+      "source_url": "https://sunnah.com/bukhari:3554",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Trustworthiness",
+      "hadith": "Allah's Messenger (ﷺ) said, 'The best of my followers are those living in my generation (i.e. my contemporaries). and then those who will follow the latter\" 'Imran added, \"I do not remember whether he mentioned two or three generations after his generation, then the Prophet (ﷺ) added, 'There will come after you, people who will bear witness without being asked to do so, and will be treacherous and untrustworthy, and they will vow and never fulfill their vows, and fatness will appear among them",
+      "source": "Sahih al-Bukhari 3650",
+      "source_url": "https://sunnah.com/bukhari:3650",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) said, \"The most awful (meanest) name in Allah's sight.\" Sufyan said more than once, \"The most awful (meanest) name in Allah's sight is (that of) a man calling himself king of kings.\" Sufyan said, \"Somebody else (i.e. other than Abu Az-Zinad, a sub-narrator) says: What is meant by 'The king of kings' is 'Shahan Shah",
+      "source": "Sahih al-Bukhari 6206",
+      "source_url": "https://sunnah.com/bukhari:6206",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Honesty",
+      "hadith": "Allah's Messenger (ﷺ) said, \"When honesty is lost, then wait for the Hour.\" It was asked, \"How will honesty be lost, O Allah's Messenger (ﷺ)?\" He said, \"When authority is given to those who do not deserve it, then wait for the Hour",
+      "source": "Sahih al-Bukhari 6496",
+      "source_url": "https://sunnah.com/bukhari:6496",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "While we were sitting with the Prophet, fresh dates were brought to him. The Prophet (ﷺ) said, \"There is a tree among the trees which is as blessed as a Muslim\" I thought that it was the date palm tree and intended to say, \"It is the date-palm tree, O Allah's Messenger (ﷺ)!\" but I looked behind to see that I was the tenth and youngest of ten men present there, so I kept quiet' Then the Prophet (ﷺ) said, \"It is the datepalm tree",
+      "source": "Sahih al-Bukhari 5444",
+      "source_url": "https://sunnah.com/bukhari:5444",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Messenger (ﷺ) saw a man driving a Badana (a camel for sacrifice) and said to him, \"Ride on it.\" The man said, \"O Allah's Messenger (ﷺ)! It is a Badana.\" The Prophet (ﷺ) said, \"Ride on it, woe to you!\" on the second or third time",
+      "source": "Sahih al-Bukhari 6160",
+      "source_url": "https://sunnah.com/bukhari:6160",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "Allah's Apostle said, Gabriel kept on recommending me about treating the neighbors in a kind and polite manner, so much so that I thought that he would order (me) to make them (my) heirs",
+      "source": "Sahih al-Bukhari 6015",
+      "source_url": "https://sunnah.com/bukhari:6015",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "The Prophet (ﷺ) said, If supper is served and the Iqama for (Isha) prayer is proclaimed, start with you supper first",
+      "source": "Sahih al-Bukhari 5463",
+      "source_url": "https://sunnah.com/bukhari:5463",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Kindness to Parents",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Shall I inform you of the biggest of the great sins?\" They said, \"Yes, O Allah's Apostle!\" He said, \"To join partners in worship with Allah, and to be undutiful to one's parents",
+      "source": "Sahih al-Bukhari 6273",
+      "source_url": "https://sunnah.com/bukhari:6273",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Lessons from the Prophets",
+      "hadith": "Allah's Messenger (ﷺ) said, \"It was said to Bani Israel, Enter the gate (of the town) with humility (prostrating yourselves) and saying: \"Repentance\", but they changed the word and entered the town crawling on their buttocks and saying: \"A wheat grain in the hair",
+      "source": "Sahih al-Bukhari 3403",
+      "source_url": "https://sunnah.com/bukhari:3403",
+      "section": "Prophets"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "'Abdullah bin 'Amr mentioned 'Abdullah bin Masud and said, \"I shall ever love that man, for I heard the Prophet (ﷺ) saying, 'Take (learn) the Qur'an from four: 'Abdullah bin Masud, Salim, Mu'adh and Ubai bin Ka'b",
+      "source": "Sahih al-Bukhari 4999",
+      "source_url": "https://sunnah.com/bukhari:4999",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "That the Prophet (ﷺ) came to her in a state of fear saying, \"None has the right to be worshiped but Allah! Woe to the Arabs because of evil that has come near. Today a hole has been made in the wall of Gog and Magog as large as this.\" pointing with two of his fingers making a circle. Zainab said, \"I said, 'O Allah's Messenger (ﷺ)! Shall we be destroyed though amongst us there are pious people? ' He said, 'Yes, if evil increases",
+      "source": "Sahih al-Bukhari 3598",
+      "source_url": "https://sunnah.com/bukhari:3598",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Allah's Messenger (ﷺ) said, \"The example of the person who knows the Qur'an by heart is like the owner of tied camels. If he keeps them tied, he will control them, but if he releases them, they will run away",
+      "source": "Sahih al-Bukhari 5031",
+      "source_url": "https://sunnah.com/bukhari:5031",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Patience and Care",
+      "hadith": "Allah's Messenger (ﷺ) said, \"If Allah wants to do good to somebody, He afflicts him with trials",
+      "source": "Sahih al-Bukhari 5645",
+      "source_url": "https://sunnah.com/bukhari:5645",
+      "section": "Patients"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "When the Prophet (ﷺ) went to bed at night, he would put his hand under his cheek and then say, \"Allahumma bismika amutu wa ahya,\" and when he got up, he would say, \"Al-Hamdu lil-lahi al-ladhi ahyana ba'da ma amatana, wa ilaihi an-nushur",
+      "source": "Sahih al-Bukhari 6314",
+      "source_url": "https://sunnah.com/bukhari:6314",
+      "section": "Invocations"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "'Abdullah said, \"The best talk is Allah's Book (Qur'an), and the best guidance is the guidance of Muhammad",
+      "source": "Sahih al-Bukhari 6098",
+      "source_url": "https://sunnah.com/bukhari:6098",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "When Allah's Messenger (ﷺ) was in his fatal illness, he started visiting his wives and saying, \"Where will I be tomorrow?\" He was anxious to be in 'Aisha's home. 'Aisha said, \"So when it was my day, the Prophet became silent (no longer asked the question)",
+      "source": "Sahih al-Bukhari 3774",
+      "source_url": "https://sunnah.com/bukhari:3774",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "Allah's Apostle said, \"When you intend going to bed at night, put out the lights, close the doors, tie the mouths of the water skins, and cover your food and drinks.\" Hamrnam said, \"I think he (the other narrator) added, 'even with piece of wood across the utensil",
+      "source": "Sahih al-Bukhari 6296",
+      "source_url": "https://sunnah.com/bukhari:6296",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Honouring a Guest",
+      "hadith": "We said to the Prophet, \"You send us out and it happens that we have to stay with people who do not entertain us. What do you think about it? He said to us, \"If you stay with some people and they entertain you as they should for a guest, accept their hospitality, but if they don't, take the right of the guest from them",
+      "source": "Sahih al-Bukhari 2461",
+      "source_url": "https://sunnah.com/bukhari:2461",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "The Prophet (ﷺ) said, \"Al-Wasil is not the one who recompenses the good done to him by his relatives, but Al-Wasil is the one who keeps good relations with those relatives who had severed the bond of kinship with him",
+      "source": "Sahih al-Bukhari 5991",
+      "source_url": "https://sunnah.com/bukhari:5991",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Ubayy said (referring to the hadith above), \"We considered this as a saying from the Qur'an till the Surah (beginning with):\"The mutual rivalry (for piling up of worldly things) diverts you' (102:1) was revealed",
+      "source": "Sahih al-Bukhari 6440",
+      "source_url": "https://sunnah.com/bukhari:6440",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Allah does not listen to a prophet as He listens to a prophet who recites the Qur'an in a pleasant tone.\" The companion of the sub-narrator (Abu Salama) said, \"It means, reciting it aloud",
+      "source": "Sahih al-Bukhari 5023",
+      "source_url": "https://sunnah.com/bukhari:5023",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) sent a Sariya (an army detachment) consisting of men called Al-Qurra', and all of them were martyred. I had never seen the Prophet (ﷺ) so sad over anything as he was over them. So he said Qunut (invocation in the prayer) for one month in the Fajr prayer, invoking for Allah's wrath upon the tribe of 'Usaiya, and he used to say, \"The people of 'Usaiya have disobeyed Allah and His Apostle",
+      "source": "Sahih al-Bukhari 6394",
+      "source_url": "https://sunnah.com/bukhari:6394",
+      "section": "Invocations"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "(the wife of the Prophet) The Prophet (ﷺ) said, \"The word 'Ar-Rahm' (womb) derives its name from 'Ar- Rahman' (i.e. Allah). So whosoever keeps good relations with it (womb i.e. Kith and kin), Allah will keep good relations with him, and whosoever will sever it (i.e. severs his bonds of Kith and kin) Allah too will sever His relations with him",
+      "source": "Sahih al-Bukhari 5989",
+      "source_url": "https://sunnah.com/bukhari:5989",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "The Prophet (ﷺ) said, \"Do you think that the tribes of Juhaina, Muzaina, Aslam and Ghifar are better than the tribes of Bani Tamim, Bani Asad, Bani 'Abdullah bin Ghatafan and Bani Amir bin Sasaa?\" A man said, \"They were unsuccessful and losers.\" The Prophet (ﷺ) added, \"(Yes), they are better than the tribes of Bani Tamim, Bani Asad, Bani 'Abdullah bin Ghatafan and Bani Amir bin Sasaa",
+      "source": "Sahih al-Bukhari 3515",
+      "source_url": "https://sunnah.com/bukhari:3515",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "The Prophet (ﷺ) said, \"If the wife gives of her husband's property (something in charity) without his permission, he will get half the reward",
+      "source": "Sahih al-Bukhari 5360",
+      "source_url": "https://sunnah.com/bukhari:5360",
+      "section": "Supporting the Family"
+    },
+    {
+      "title": "Loyal Friendship",
+      "hadith": "Allah's Messenger (ﷺ) mentioned a person from Bani Israel who took a piece of wood, made a hole in it, and put therein one thousand Dinar and letter from him to his friend. The Prophet (ﷺ) said, \"(That man) cut a piece of wood and put the money inside it and wrote a letter from such and such a person to such and such a person",
+      "source": "Sahih al-Bukhari 6261",
+      "source_url": "https://sunnah.com/bukhari:6261",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "I saw the Prophet, and Al-Hasan resembled him",
+      "source": "Sahih al-Bukhari 3543",
+      "source_url": "https://sunnah.com/bukhari:3543",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "There was a state of fear in Medina. Allah's Messenger (ﷺ) rode a horse belonging to Abu Talha (in order to see the matter). The Prophet (ﷺ) said, \"We could not see anything, and we found that horse like a sea (fast in speed)",
+      "source": "Sahih al-Bukhari 6212",
+      "source_url": "https://sunnah.com/bukhari:6212",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "The moon was split ( into two pieces ) while we were with the Prophet (ﷺ) in Mina. He said, \"Be witnesses.\" Then a Piece of the moon went towards the mountain",
+      "source": "Sahih al-Bukhari 3869",
+      "source_url": "https://sunnah.com/bukhari:3869",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "The Prophet (ﷺ) said, \"Paradise has eight gates, and one of them is called Ar-Raiyan through which none will enter but those who observe fasting",
+      "source": "Sahih al-Bukhari 3257",
+      "source_url": "https://sunnah.com/bukhari:3257",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Once Ibn Umar was taking his supper while he was listening to the recitation of (Quran by) the Imam (in the Isha prayer)",
+      "source": "Sahih al-Bukhari 5464",
+      "source_url": "https://sunnah.com/bukhari:5464",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "The Prophet (ﷺ) said, \"Do not wish to be like anyone except in two cases. (The first is) A person, whom Allah has given wealth and he spends it righteously; (the second is) the one whom Allah has given wisdom (the Holy Qur'an) and he acts according to it and teaches it to others.\" (Fath-al-Bari page 177 Vol)",
+      "source": "Sahih al-Bukhari 73",
+      "source_url": "https://sunnah.com/bukhari:73",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "Who was the son of Um Salama, the wife of the Prophet: Once I ate a meal with Allah's Messenger (ﷺ) and I was eating from all sides of the dish. So Allah's Messenger (ﷺ) said to me, \"Eat of the dish what is nearer to you",
+      "source": "Sahih al-Bukhari 5377",
+      "source_url": "https://sunnah.com/bukhari:5377",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The people asked, \"O Allah's Messenger (ﷺ)! How shall we (ask Allah to) send blessings on you?\" Allah's Apostle replied, \"Say: O Allah! Send Your Mercy on Muhammad and on his wives and on his offspring, as You sent Your Mercy on Abraham's family; and send Your Blessings on Muhammad and on his offspring, as You sent Your Blessings on Abraham's family, for You are the Most Praiseworthy, the Most Glorious",
+      "source": "Sahih al-Bukhari 3369",
+      "source_url": "https://sunnah.com/bukhari:3369",
+      "section": "Prophets"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "Anas bin Malik said, \"The head of Al-Husain was brought to 'Ubaidullah bin Ziyad and was put in a tray, and then Ibn Ziyad started playing with a stick at the nose and mouth of Al-Husain's head and saying something about his handsome features.\" Anas then said (to him), \"Al-Husain resembled the Prophet more than the others did.\" Anas added, \"His (i.e. Al-Husain's) hair was dyed with Wasma (i.e. a kind of plant used as a dye)",
+      "source": "Sahih al-Bukhari 3748",
+      "source_url": "https://sunnah.com/bukhari:3748",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "Whenever a man brought his alms to the Prophet, the Prophet (ﷺ) would say, \"O Allah! Bestow Your Blessing upon the family of so-and-so.\" When my father came to him (with his alms), he said, \"O Allah! Bestow Your Blessings upon the family of Abi 'Aufa",
+      "source": "Sahih al-Bukhari 6332",
+      "source_url": "https://sunnah.com/bukhari:6332",
+      "section": "Invocations"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "Ibn 'Abbas said:\"In the pre-Islamic period of ignorance I heard my father saying, \"Provide us with Kasan Dihaqa",
+      "source": "Sahih al-Bukhari 3840",
+      "source_url": "https://sunnah.com/bukhari:3840",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "'Umar said, Ubai was the best of us in the recitation (of the Qur'an) yet we leave some of what he recites.' Ubai says, 'PI have taken it from the mouth of Allah's Messenger (ﷺ) and will not leave for anything whatever.\" But Allah said \"None of Our Revelations do We abrogate or cause to be forgotten but We substitute something better or similar",
+      "source": "Sahih al-Bukhari 5005",
+      "source_url": "https://sunnah.com/bukhari:5005",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "A person asked Allah's Messenger (ﷺ), \"What (sort of) deeds in or (what qualities of) Islam are good?\" He replied, \"To feed (the poor) and greet those whom you know and those whom you don't know",
+      "source": "Sahih al-Bukhari 28",
+      "source_url": "https://sunnah.com/bukhari:28",
+      "section": "Belief"
+    },
+    {
+      "title": "Words of Supplication",
+      "hadith": "at-Tufail bin 'Amr came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! The tribe of Daus has disobeyed (Allah and His Apostle) and refused (to embrace Islam), therefore, invoke Allah's wrath for them.\" The people thought that the Prophet (ﷺ) would invoke Allah's wrath for them, but he said, \"O Allah! Guide the tribe Of Daus and let them come to us",
+      "source": "Sahih al-Bukhari 6397",
+      "source_url": "https://sunnah.com/bukhari:6397",
+      "section": "Invocations"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "that he asked Jabir bin 'Abdullah about performing ablution after taking a cooked meal. He replied, \"It is not essential,\" and added, \"We never used to get such kind of food during the lifetime of the Prophet except rarely; and if at all we got such a dish, we did not have any handkerchiefs to wipe our hands with except the palms of our hands, our forearms and our feet. We would perform the prayer thereafter with-out performing new ablution",
+      "source": "Sahih al-Bukhari 5457",
+      "source_url": "https://sunnah.com/bukhari:5457",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Mercy and Compassion",
+      "hadith": "The Prophet (ﷺ) heard a man reciting the Qur'an in the mosque and said, \"May Allah bestow His Mercy on him, as he has reminded me of such-and-such Verses of such a Surah",
+      "source": "Sahih al-Bukhari 5037",
+      "source_url": "https://sunnah.com/bukhari:5037",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "The Iqama for the prayer was announced while a man was talking to Allah's Messenger (ﷺ) privately. He continued talking in that way till the Prophet's companions slept, and afterwards the Prophet (ﷺ) got up and offered the prayer with them",
+      "source": "Sahih al-Bukhari 6292",
+      "source_url": "https://sunnah.com/bukhari:6292",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"If Adam's son had a valley full of gold, he would like to have two valleys, for nothing fills his mouth except dust. And Allah forgives him who repents to Him",
+      "source": "Sahih al-Bukhari 6439",
+      "source_url": "https://sunnah.com/bukhari:6439",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "The Prophet (ﷺ) said: There is a tree in Paradise (so huge) that a fast (or a trained) rider may travel: for one hundred years without being able to cross it",
+      "source": "Sahih al-Bukhari 6553",
+      "source_url": "https://sunnah.com/bukhari:6553",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "A man used to eat much, but when he embraced Islam, he started eating less. That was mentioned to the Prophet (ﷺ) who then said, \"A believer eats in one intestine (is satisfied with a little food) and a Kafir eats in seven intestines (eats much)",
+      "source": "Sahih al-Bukhari 5397",
+      "source_url": "https://sunnah.com/bukhari:5397",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "The Prophet (ﷺ) confided to me a secret which I did not disclose to anybody after him. And Um Sulaim asked me (about that secret) but I did not tell her",
+      "source": "Sahih al-Bukhari 6289",
+      "source_url": "https://sunnah.com/bukhari:6289",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I saw the Prophet (ﷺ) eating fresh dates with snake cucumbers",
+      "source": "Sahih al-Bukhari 5447",
+      "source_url": "https://sunnah.com/bukhari:5447",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Generosity",
+      "hadith": "Once the people of Medina were frightened, so the Prophet (ﷺ) borrowed a horse from Abu Talha called Al-Mandub, and rode it. When he came back he said, \"We have not seen anything (to be afraid of), but the horse was very fast (having an energy as inexhaustible as the water of the sea)",
+      "source": "Sahih al-Bukhari 2627",
+      "source_url": "https://sunnah.com/bukhari:2627",
+      "section": "Gifts"
+    },
+    {
+      "title": "Justice and Kindness",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Help your brother, whether he is an oppressor or he is an oppressed one",
+      "source": "Sahih al-Bukhari 2443",
+      "source_url": "https://sunnah.com/bukhari:2443",
+      "section": "Oppressions"
+    },
+    {
+      "title": "Spreading Greetings",
+      "hadith": "Whenever the Prophet (ﷺ) spoke a sentence (said a thing), he used to repeat it thrice so that the people could understand it properly from him and whenever he asked permission to enter, (he knocked the door) thrice with greeting",
+      "source": "Sahih al-Bukhari 95",
+      "source_url": "https://sunnah.com/bukhari:95",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "My brother, Qatada bin An-Nau'man said, \"A man performed the night prayer late at night in the lifetime of the Prophet (ﷺ) and he read: 'Say: He is Allah, (the) One,' (112.1) and read nothing besides that. The next morning a man went to the Prophet (ﷺ) ,~ and told him about that . (The Prophet (ﷺ) replied the same as (in Hadith 532) above",
+      "source": "Sahih al-Bukhari 5014",
+      "source_url": "https://sunnah.com/bukhari:5014",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "Somebody said to Ibn 'Abbas, \"Can you speak to the chief of the believers Mu'awiyah, as he does not pray except one rak'a as witr?\" Ibn 'Abbas replied, \"He is a Faqih (i.e. a learned man who can give religious verdicts)",
+      "source": "Sahih al-Bukhari 3765",
+      "source_url": "https://sunnah.com/bukhari:3765",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "I heard Allah's Messenger (ﷺ) saying, \"While I was sleeping, the people were presented to me (in a dream). They were wearing shirts, some of which were merely covering their (chests). and some were a bit longer. 'Umar was presented before me and his shirt was so long that he was dragging it.\" They asked, \"How have you interpreted it, O Allah's Messenger (ﷺ)?\" He said, \"Religion",
+      "source": "Sahih al-Bukhari 3691",
+      "source_url": "https://sunnah.com/bukhari:3691",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "Ibn Az-Zubair said to me, \"Aisha used to tell you secretly a number of things. What did she tell you about the Ka'ba?\" I replied, \"She told me that once the Prophet (ﷺ) said, 'O 'Aisha! Had not your people been still close to the pre-Islamic period of ignorance (infidelity)! I would have dismantled the Ka'ba and would have made two doors in it; one for entrance and the other for exit.\" Later on Ibn Az-Zubair did the same",
+      "source": "Sahih al-Bukhari 126",
+      "source_url": "https://sunnah.com/bukhari:126",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "I asked Anas, \"Did the Prophet (ﷺ) use to dye (his) hair?\" He said, \"No, for there were only a few white hairs on his temples",
+      "source": "Sahih al-Bukhari 3550",
+      "source_url": "https://sunnah.com/bukhari:3550",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Learning and Teaching",
+      "hadith": "We asked Hudhaifa to tell us of a person resembling (to some extent) the Prophet (ﷺ) in good appearance and straight forward behavior so that we may learn from him (good manners and acceptable conduct). Hudhaifa replied, \"I do not know anybody resembling the Prophet (to some extent) in appearance and conduct more than Ibn Um 'Abd",
+      "source": "Sahih al-Bukhari 3762",
+      "source_url": "https://sunnah.com/bukhari:3762",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "The Prophet (ﷺ) said: None is more patient than Allah against the harmful saying. He hears from the people they ascribe children to Him, yet He gives them health and (supplies them with) provision",
+      "source": "Sahih al-Bukhari 6099",
+      "source_url": "https://sunnah.com/bukhari:6099",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "'Uthman bin 'Affan went (to the Prophet) and said, \"O Allah's Messenger (ﷺ)! You gave property to Bani Al-Muttalib and did not give us, although we and they are of the same degree of relationship to you.\" The Prophet (ﷺ) said, \"Only Bani Hashim and Bani Al Muttalib are one thing (as regards family status)",
+      "source": "Sahih al-Bukhari 3502",
+      "source_url": "https://sunnah.com/bukhari:3502",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Giving with Sincerity",
+      "hadith": "The Prophet (ﷺ) said, \"If a man spends on his family (with the intention of having a reward from Allah) sincerely for Allah's sake then it is a (kind of) alms-giving in reward for him",
+      "source": "Sahih al-Bukhari 55",
+      "source_url": "https://sunnah.com/bukhari:55",
+      "section": "Belief"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said, \"It is a bad thing that some of you say, 'I have forgotten such-and-such verse of the Qur'an,' for indeed, he has been caused (by Allah) to forget it. So you must keep on reciting the Qur'an because it escapes from the hearts of men faster than camel do",
+      "source": "Sahih al-Bukhari 5032",
+      "source_url": "https://sunnah.com/bukhari:5032",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Justice and Kindness",
+      "hadith": "We were in Medina with some of the Iraqi people, and we were struck with famine and Ibn Az-Zubair used to give us dates. Ibn 'Umar used to pass by and say, \"The Prophet (ﷺ) forbade us to eat two dates at a time, unless one takes the permission of one's companions",
+      "source": "Sahih al-Bukhari 2455",
+      "source_url": "https://sunnah.com/bukhari:2455",
+      "section": "Oppressions"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Seventy thousand or seven hundred thousand of my followers will enter Paradise. (Abu Hazim, the sub-narrator, is not sure as to which of the two numbers is correct.) They will be holding on to each other, the first will not entering the last one does, their faces like the moon on a full moon night",
+      "source": "Sahih al-Bukhari 6554",
+      "source_url": "https://sunnah.com/bukhari:6554",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "A silken cloth was given as a present to the Prophet (ﷺ) . His companions started touching it and admiring its softness. The Prophet (ﷺ) said, \"Are you admiring its softness? The handkerchiefs of Sa'd bin Mu'adh (in Paradise) are better and softer than it",
+      "source": "Sahih al-Bukhari 3802",
+      "source_url": "https://sunnah.com/bukhari:3802",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Muawiya said (to the people), \"You offer a prayer which we, who were the companions of the Prophet (ﷺ) never saw the Prophet (ﷺ) offering, and he forbade its offering,\" i.e. the two rak'at after the compulsory 'Asr prayer",
+      "source": "Sahih al-Bukhari 3766",
+      "source_url": "https://sunnah.com/bukhari:3766",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "The Gift of Forgiveness",
+      "hadith": "The Prophet (ﷺ) said, \"As long as any-one of you is waiting for the prayer, he is considered to be praying actually, and the angels say, 'O Allah! Be merciful to him and forgive him', (and go on saying so) unless he leaves his place of praying or passes wind (i.e. breaks his ablution)",
+      "source": "Sahih al-Bukhari 3229",
+      "source_url": "https://sunnah.com/bukhari:3229",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "A Good Example",
+      "hadith": "Aisha said, \"A Qaif (i.e. one skilled in recognizing the lineage of a person through Physiognomy and through examining the body parts of an infant) came to me while the Prophet (ﷺ) was present, and Usama bin Zaid and Zaid bin Haritha were Lying asleep. The Qa'if said. These feet (of Usama and his father) are of persons belonging to the same lineage.' \" The Prophet (ﷺ) was pleased with that saying which won his admiration, and he told 'Aisha of it",
+      "source": "Sahih al-Bukhari 3731",
+      "source_url": "https://sunnah.com/bukhari:3731",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "A man was reciting Surat Al-Kahf and his horse was tied with two ropes beside him. A cloud came down and spread over that man, and it kept on coming closer and closer to him till his horse started jumping (as if afraid of something). When it was morning, the man came to the Prophet, and told him of that experience. The Prophet (ﷺ) said, \"That was As-Sakina (tranquility) which descended because of (the recitation of) the Qur'an",
+      "source": "Sahih al-Bukhari 5011",
+      "source_url": "https://sunnah.com/bukhari:5011",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Courtesy and Respect",
+      "hadith": "We were in the company of the Prophet (ﷺ) and he was holding the hand of 'Umar bin Al-Khattab",
+      "source": "Sahih al-Bukhari 6264",
+      "source_url": "https://sunnah.com/bukhari:6264",
+      "section": "Asking Permission"
+    },
+    {
+      "title": "Modesty",
+      "hadith": "The Prophet (ﷺ) said, \"Faith (Belief) consists of more than sixty branches (i.e. parts). And Haya (This term \"Haya\" covers a large number of concepts which are to be taken together; amongst them are self respect, modesty, bashfulness, and scruple, etc.) is a part of faith",
+      "source": "Sahih al-Bukhari 9",
+      "source_url": "https://sunnah.com/bukhari:9",
+      "section": "Belief"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "Allah's Messenger (ﷺ) said to me, \"Recite the whole Qur'an in one month's time.\" I said, \"But I have power (to do more than that).\" Allah's Messenger (ﷺ) said, \"Then finish the recitation of the Qur'an in seven days, and do not finish it in less than this period",
+      "source": "Sahih al-Bukhari 5054",
+      "source_url": "https://sunnah.com/bukhari:5054",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "That Allah's Messenger (ﷺ) came to her in a happy mood with his features glittering with joy, and said, \"Have you not heard what the Qaif has said about Zaid and Us-ama? He saw their feet and remarked. These belong to each other.\" (i.e. They are father and son)",
+      "source": "Sahih al-Bukhari 3555",
+      "source_url": "https://sunnah.com/bukhari:3555",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Stories and Signs",
+      "hadith": "The Prophet (ﷺ) said \"There is a tree in Paradise (which is so big and huge that) a rider could travel in its shade for a hundred years. And if you wish, you can recite:--'In shade long extended..' (56. 30) and a place in Paradise equal to an arrow bow of one of you, is better than (the whole earth) on which the sun rises and sets",
+      "source": "Sahih al-Bukhari 3253",
+      "source_url": "https://sunnah.com/bukhari:3253",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said, \"Commit yourself to the Qur'an, for by Him in whose Hand is my soul, it is surely more prone to break away than a camel in its bind",
+      "source": "Sahih al-Bukhari 5033",
+      "source_url": "https://sunnah.com/bukhari:5033",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Good Manners",
+      "hadith": "Allah's Apostle said, \"Whoever loves that he be granted more wealth and that his lease of life be prolonged then he should keep good relations with his Kith and kin",
+      "source": "Sahih al-Bukhari 5986",
+      "source_url": "https://sunnah.com/bukhari:5986",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "Allah's Messenger (ﷺ) said, \"Seventy thousand people of my followers will enter Paradise without accounts, and they are those who do not practice Ar-Ruqya and do not see an evil omen in things, and put their trust in their Lord",
+      "source": "Sahih al-Bukhari 6472",
+      "source_url": "https://sunnah.com/bukhari:6472",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "A Promise of Paradise",
+      "hadith": "I was informed that the Prophet (ﷺ) had said to Mu'adh, \"Whosoever will meet Allah without associating anything in worship with Him will go to Paradise.\" Mu'adh asked the Prophet, \"Should I not inform the people of this good news?\" The Prophet (ﷺ) replied, \"No, I am afraid, lest they should depend upon it (absolutely)",
+      "source": "Sahih al-Bukhari 129",
+      "source_url": "https://sunnah.com/bukhari:129",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Honouring Mothers",
+      "hadith": "My brother and I came from Yemen, and for some time we continued to consider 'Abdullah bin Mas'ud as one of the members of the family of the Prophet (ﷺ) because we used to see him and his mother going in the house of the Prophet (ﷺ) very often",
+      "source": "Sahih al-Bukhari 3763",
+      "source_url": "https://sunnah.com/bukhari:3763",
+      "section": "Companions of the Prophet"
+    },
+    {
+      "title": "The Beauty of Patience",
+      "hadith": "Allah's Messenger (ﷺ) said, \"The invocation of anyone of you is granted (by Allah) if he does not show impatience (by saying, \"I invoked Allah but my request has not been granted)",
+      "source": "Sahih al-Bukhari 6340",
+      "source_url": "https://sunnah.com/bukhari:6340",
+      "section": "Invocations"
+    },
+    {
+      "title": "The Power of Supplication",
+      "hadith": "The Verse: 'Neither say your prayer aloud, nor say it in a low tone.' (17.110) was revealed as regards invocation",
+      "source": "Sahih al-Bukhari 6327",
+      "source_url": "https://sunnah.com/bukhari:6327",
+      "section": "Invocations"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "The Prophet (ﷺ) in his fatal illness, called his daughter Fatima and told her a secret because of which she started weeping. Then he called her and told her another secret, and she started laughing. When I asked her about that, she replied, The Prophet (ﷺ) told me that he would die in his fatal illness, and so I wept, but then he secretly told me that from amongst his family, I would be the first to join him, and so I laughed",
+      "source": "Sahih al-Bukhari 3626",
+      "source_url": "https://sunnah.com/bukhari:3626",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Seeking Knowledge",
+      "hadith": "Allah's Messenger (ﷺ) said, \"While I was sleeping, I saw that a cup full of milk was brought to me and I drank my fill till I noticed (the milk) its wetness coming out of my nails. Then I gave the remaining milk to 'Umar Ibn Al-Khattab\" The companions of the Prophet (ﷺ) asked, \"What have you interpreted (about this dream), O Allah's Messenger (ﷺ)?\" He replied, \"(It is religious) knowledge",
+      "source": "Sahih al-Bukhari 82",
+      "source_url": "https://sunnah.com/bukhari:82",
+      "section": "Knowledge"
+    },
+    {
+      "title": "Remembering Allah",
+      "hadith": "When I was a boy of five, I remember, the Prophet (ﷺ) took water from a bucket (used for getting water out of a well) with his mouth and threw it on my face",
+      "source": "Sahih al-Bukhari 77",
+      "source_url": "https://sunnah.com/bukhari:77",
+      "section": "Knowledge"
+    },
+    {
+      "title": "The Power of Intention",
+      "hadith": "I heard the Prophet (ﷺ) saying, \"The reward of deeds depends on the intentions, so whoever emigrated for the worldly benefits or to marry a woman, his emigration was for that for which he emigrated, but whoever emigrated for the Sake of Allah and His Apostle, his emigration is for Allah and His Apostle",
+      "source": "Sahih al-Bukhari 3898",
+      "source_url": "https://sunnah.com/bukhari:3898",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Allah's Messenger (ﷺ) passed by some people from the tribe of Aslam practicing archery. He said, \"O children of Ishmael! Throw (arrows), for your father was an archer. I am on the side of Bani so-and-so,\" meaning one of the two teams. The other team stopped throwing, whereupon the Prophet (ﷺ) said, \"What has happened to them?\" They replied, \"How shall we throw while you are with Bani so-and-so?\" He said, \"Throw for I am with all of you",
+      "source": "Sahih al-Bukhari 3507",
+      "source_url": "https://sunnah.com/bukhari:3507",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I went along with the Prophet (ﷺ) to the house of a young tailor of his. The tailor presented a dish of Tharid to the Prophet (ﷺ) and resumed his work. The Prophet (ﷺ) started picking the pieces of gourd and I too, started picking them and putting it before him. Since then I have always loved (to eat) gourd",
+      "source": "Sahih al-Bukhari 5420",
+      "source_url": "https://sunnah.com/bukhari:5420",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "When 'Umar embraced Islam, all The (disbelieving) people gathered around his home and said, \"'Umar has embraced Islam.\" At that time I was still a boy and was on the roof of my house. There came a man wearing a cloak of Dibaj (i.e. a kind of silk), and said, \"'Umar has embraced Islam. Nobody can harm him for I am his protector.\" I then saw the people going away from 'Umar and asked who the man was, and they said, \"Al-'As bin Wail",
+      "source": "Sahih al-Bukhari 3865",
+      "source_url": "https://sunnah.com/bukhari:3865",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Kindness to Children",
+      "hadith": "Allah's Messenger (ﷺ) said, \"By Him in Whose Hands my life is, none of you will have faith till he loves me more than his father and his children",
+      "source": "Sahih al-Bukhari 14",
+      "source_url": "https://sunnah.com/bukhari:14",
+      "section": "Belief"
+    },
+    {
+      "title": "Sharing Food",
+      "hadith": "I saw Allah's Messenger (ﷺ) eating fresh dates with snake cucumbers",
+      "source": "Sahih al-Bukhari 5449",
+      "source_url": "https://sunnah.com/bukhari:5449",
+      "section": "Food, Meals"
+    },
+    {
+      "title": "Caring for Family",
+      "hadith": "The Prophet (ﷺ) said, \"A tent (in Paradise) is like a hollow pearl which is thirty miles in height and on every corner of the tent the believer will have a family that cannot be seen by the others.\" (Narrated Abu 'Imran in another narration, \"The tent is sixty miles in height)",
+      "source": "Sahih al-Bukhari 3243",
+      "source_url": "https://sunnah.com/bukhari:3243",
+      "section": "Beginning of Creation"
+    },
+    {
+      "title": "Kindness to Neighbours",
+      "hadith": "The Prophet (ﷺ) said, \"By Allah, he does not believe! By Allah, he does not believe! By Allah, he does not believe!\" It was said, \"Who is that, O Allah's Messenger (ﷺ)?\" He said, \"That person whose neighbor does not feel safe from his evil",
+      "source": "Sahih al-Bukhari 6016",
+      "source_url": "https://sunnah.com/bukhari:6016",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Learning from the Qur’an",
+      "hadith": "The Prophet (ﷺ) said to me, \"Recite Qur'an to me.\" I said to him. \"Shall I recite (it) to you while it has been revealed to you?\" He said, \"I like to hear it from another person",
+      "source": "Sahih al-Bukhari 5056",
+      "source_url": "https://sunnah.com/bukhari:5056",
+      "section": "Virtues of the Qur'an"
+    },
+    {
+      "title": "Trust in the Cave",
+      "hadith": "That he heard Allah's Messenger (ﷺ) saying. \"Then there was a pause in the revelation of the Divine Inspiration to me. Then while I was walking all of a sudden I heard a voice from the sky, and I raised my sight towards the sky and saw the same angel who had visited me in the cave of Hira,' sitting on a chair between the sky and the earth",
+      "source": "Sahih al-Bukhari 6214",
+      "source_url": "https://sunnah.com/bukhari:6214",
+      "section": "Good Manners and Form (Al-Adab)"
+    },
+    {
+      "title": "Making Peace",
+      "hadith": "Allah's Messenger (ﷺ) said, \"There is a Sadaqa to be given for every joint of the human body; and for every day on which the sun rises there is a reward of a Sadaqa (i.e. charitable gift) for the one who establishes justice among people",
+      "source": "Sahih al-Bukhari 2707",
+      "source_url": "https://sunnah.com/bukhari:2707",
+      "section": "Peacemaking"
+    },
+    {
+      "title": "Kindness and Community",
+      "hadith": "I asked 'Abdullah bin Abi 'Aufa, \"Did the Prophet (ﷺ) give glad tidings to Khadija?\" He said, \"Yes, of a palace of Qasab (in Paradise) where there will be neither any noise nor any fatigue",
+      "source": "Sahih al-Bukhari 3819",
+      "source_url": "https://sunnah.com/bukhari:3819",
+      "section": "Merits of the Helpers in Madinah (Ansaar)"
+    },
+    {
+      "title": "Guarding Our Words",
+      "hadith": "Some people asked Allah's Messenger (ﷺ), \"Whose Islam is the best? i.e. (Who is a very good Muslim)?\" He replied, \"One who avoids harming the Muslims with his tongue and hands",
+      "source": "Sahih al-Bukhari 11",
+      "source_url": "https://sunnah.com/bukhari:11",
+      "section": "Belief"
+    },
+    {
+      "title": "Good Character",
+      "hadith": "Once two men from the companions of Allah's Messenger (ﷺ) went out of the house of the Prophet (ﷺ) on a very dark night. They were accompanied by two things that resembled two lamps lighting the way in front of them, and when they parted, each of them was accompanied by one of those two things (lamps) till they reached their homes",
+      "source": "Sahih al-Bukhari 3639",
+      "source_url": "https://sunnah.com/bukhari:3639",
+      "section": "Virtues and Merits of the Prophet (pbuh) and his Companions"
+    },
+    {
+      "title": "A Gentle Reminder",
+      "hadith": "I came to Khabbab while he was building a wall, and he (Khabbab) said, \"Our companions who have left this world, did not enjoy anything of their reward therein, while we have collected after them, much wealth that we cannot spend but on earth (i.e., on building)",
+      "source": "Sahih al-Bukhari 6431",
+      "source_url": "https://sunnah.com/bukhari:6431",
+      "section": "To make the Heart Tender (Ar-Riqaq)"
+    },
+    {
+      "title": "Steadfast Prayer",
+      "hadith": "Once the Prophet (ﷺ) offered the 'Asr prayer and then he walked quickly and entered his house",
+      "source": "Sahih al-Bukhari 6275",
+      "source_url": "https://sunnah.com/bukhari:6275",
+      "section": "Asking Permission"
+    }
+  ]
+}
