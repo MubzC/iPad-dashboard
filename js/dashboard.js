@@ -579,20 +579,6 @@
         };
         return map[code] || ["Current conditions", "clear"];
     }
-    function weatherCategoryFromText(text) {
-        var value = String(text || "").toLowerCase();
-        if (/thunder|storm/.test(value)) { return "storm"; }
-        if (/snow|sleet|ice|blizzard/.test(value)) { return "snow"; }
-        if (/drizzle/.test(value)) { return "drizzle"; }
-        if (/shower/.test(value)) { return "shower"; }
-        if (/rain/.test(value)) { return "rain"; }
-        if (/fog|mist/.test(value)) { return "fog"; }
-        if (/overcast|cloudy/.test(value)) {
-            return /partly|mostly/.test(value) ? "partly" : "cloud";
-        }
-        if (/clear|sunny/.test(value)) { return "clear"; }
-        return "clear";
-    }
     function updateWeatherSymbol() {
         var iconEl = byId("weather-icon");
         if (!iconEl) {
@@ -608,9 +594,7 @@
                 ? current.weather_code
                 : current.weathercode;
             var description = weatherDescription(code);
-            var category = current.condition_text
-                ? weatherCategoryFromText(current.condition_text)
-                : (description ? description[1] : "");
+            var category = description ? description[1] : "";
             switch (category) {
                 case "clear":
                     iconClass = isDaytime ? "bi-sun" : "bi-moon-stars";

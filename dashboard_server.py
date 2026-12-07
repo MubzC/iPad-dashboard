@@ -411,6 +411,28 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 days = (data.get("forecast") or {}).get("forecastday") or []
                 first_day = days[0] if days else {}
                 astro = first_day.get("astro") or {}
+                api_code = condition.get("code")
+                # The dashboard's established icon table uses WMO codes;
+                # WeatherAPI has its own condition-code namespace. Normalize
+                # the equivalent broad conditions so the old icon selection
+                # keeps working with the new provider.
+                wmo_code = {
+                    1000: 0, 1003: 2, 1006: 3, 1009: 3,
+                    1012: 45, 1015: 45, 1018: 45, 1021: 45,
+                    1024: 45, 1027: 45, 1030: 45, 1033: 45,
+                    1036: 45, 1039: 45, 1042: 45, 1045: 45,
+                    1048: 45, 1063: 61, 1066: 71, 1069: 71,
+                    1072: 56, 1087: 95, 1114: 75, 1117: 75,
+                    1135: 45, 1147: 48, 1150: 51, 1153: 51,
+                    1168: 56, 1171: 57, 1180: 61, 1183: 61,
+                    1186: 63, 1189: 63, 1192: 65, 1195: 65,
+                    1198: 66, 1201: 67, 1204: 71, 1207: 71,
+                    1210: 71, 1213: 71, 1216: 73, 1219: 73,
+                    1222: 75, 1225: 75, 1237: 77, 1240: 80,
+                    1243: 81, 1246: 82, 1249: 85, 1252: 85,
+                    1255: 85, 1258: 86, 1261: 86, 1264: 86,
+                    1273: 95, 1276: 95, 1279: 96, 1282: 96
+                }.get(api_code, 3)
 
                 def local_time(value):
                     try:
@@ -428,8 +450,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                         "relative_humidity_2m": current.get("humidity"),
                         "wind_speed_10m": current.get("wind_kph"),
                         "is_day": current.get("is_day"),
+                        "weather_code": wmo_code,
                         "condition_text": condition.get("text", ""),
-                        "condition_code": condition.get("code")
                     },
                     "daily": {
                         "sunrise": [date + "T" + sunrise if date and sunrise else ""],
