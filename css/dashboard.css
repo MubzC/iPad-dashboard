@@ -270,13 +270,6 @@ body {
     color: var(--accent);
 }
 
-#weather-icon svg {
-    display: block;
-    width: 110px;
-    height: 110px;
-    margin: 0 auto;
-}
-
 #temperature {
     font-size: 130px;
     font-weight: 200;
@@ -483,11 +476,6 @@ body:not(.day) .prayer-row.current {
 
     #weather-icon {
         font-size: 85px;
-    }
-
-    #weather-icon svg {
-        width: 85px;
-        height: 85px;
     }
 
     .weather-condition {
@@ -955,11 +943,6 @@ body:not(.day) .prayer-row.current {
 
     #weather-icon {
         font-size: clamp(48px, 13vw, 70px);
-    }
-
-    #weather-icon svg {
-        width: 70px;
-        height: 70px;
     }
 
     .weather-condition {
