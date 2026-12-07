@@ -133,6 +133,47 @@ function clearTrackStartTimer() {
 }
 
 // ---------------------------------------------------------
+// CONFIGURABLE SCHEDULE TIMES (set in Settings > Scheduled recordings)
+// ---------------------------------------------------------
+
+var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+var DEFAULT_TIMES = { baqarah: "02:00", yaseen: "05:00", kahf: "12:15" };
+
+function parseTime(value, fallback) {
+    var match = /^(\d{1,2}):(\d{2})/.exec(String(value || ""));
+
+    if (match) {
+        var hour = parseInt(match[1], 10);
+        var minute = parseInt(match[2], 10);
+
+        if (hour >= 0 && hour <= 23 && minute >= 0 && minute <= 59) {
+            return { hour: hour, minute: minute };
+        }
+    }
+
+    return parseTime(fallback, "00:00");
+}
+
+function getScheduleTime(type) {
+    var key = (type === "friday" ? "kahf" : type);
+    var settings = getSettings();
+
+    return parseTime(settings[key + "Time"], DEFAULT_TIMES[key]);
+}
+
+function getKahfDay() {
+    var day = parseInt(getSettings().kahfDay, 10);
+    return (day >= 0 && day <= 6) ? day : 5;
+}
+
+function formatTime(time) {
+    var suffix = time.hour >= 12 ? "PM" : "AM";
+    var hour12 = time.hour % 12 === 0 ? 12 : time.hour % 12;
+
+    return hour12 + ":" + padTwoDigits(time.minute) + " " + suffix;
+}
+
+// ---------------------------------------------------------
 // DATE HELPERS
 // ---------------------------------------------------------
 
@@ -671,26 +712,30 @@ function checkSchedule() {
                 test: true
             }];
         } else {
+            var tBaqarah = getScheduleTime("baqarah");
+            var tYaseen = getScheduleTime("yaseen");
+            var tKahf = getScheduleTime("friday");
+
             schedules = [
                 {
                     type: "baqarah",
-                    hour: 2,
-                    minute: 0,
+                    hour: tBaqarah.hour,
+                    minute: tBaqarah.minute,
                     appliesToday: true,
                     test: false
                 },
                 {
                     type: "yaseen",
-                    hour: 6,
-                    minute: 0,
+                    hour: tYaseen.hour,
+                    minute: tYaseen.minute,
                     appliesToday: true,
                     test: false
                 },
                 {
                     type: "friday",
-                    hour: 12,
-                    minute: 10,
-                    appliesToday: day === 5,
+                    hour: tKahf.hour,
+                    minute: tKahf.minute,
+                    appliesToday: day === getKahfDay(),
                     test: false
                 }
             ];
@@ -742,7 +787,9 @@ function checkSchedule() {
                 return;
             }
 
-            var scheduleId = dateKey + "-" + schedule.type;
+            // Include the time so changing it can trigger a fresh run today.
+            var scheduleId = dateKey + "-" + schedule.type + "-" +
+                padTwoDigits(schedule.hour) + padTwoDigits(schedule.minute);
             var history = getScheduleHistory();
 
             if (history[scheduleId]) {
@@ -761,14 +808,16 @@ function checkSchedule() {
                 return;
             }
 
+            var when = formatTime(schedule);
             var description;
 
             if (schedule.type === "baqarah") {
-                description = "Daily 2:00 AM Surah Al-Baqarah";
+                description = "Daily " + when + " Surah Al-Baqarah";
             } else if (schedule.type === "yaseen") {
-                description = "Daily 5:00 AM Surah Yaseen";
+                description = "Daily " + when + " Surah Yaseen";
             } else {
-                description = "Friday 12:15 PM Surah Al-Kahf";
+                description = DAY_NAMES[getKahfDay()] + " " + when +
+                    " Surah Al-Kahf";
             }
 
             playSequence(result.tracks, description, function () {

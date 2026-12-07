@@ -53,3 +53,24 @@ than `python -m http.server`. The audio player attempts up to three reconnects
 per track after 45 seconds without playback progress, seeking to the last
 position. Stop cancels recovery. Safari permission/decoding errors are shown
 under Settings > Audio Test. No silent audio loop or video wake-lock is used.
+
+## Deploying on Render
+
+Render's shared IPs are often blocked by weather/prayer APIs. The dashboard now
+retries from the iPad itself if the server proxy fails. Optional environment
+variables (Render > Environment):
+
+| Variable | Purpose |
+|---|---|
+| `DASH_LATITUDE`, `DASH_LONGITUDE` | Fixed location (skips browser geolocation and IP lookup) |
+| `DASH_TIMEZONE` | e.g. `Asia/Dubai` |
+| `DASH_COUNTRY_CODE` / `DASH_CITY` | Chooses prayer method (AE → 16, else 4) |
+| `DASH_PRAYER_METHOD` | Force `4` or `16` |
+| `OPEN_METEO_API_KEY` | Paid Open-Meteo key; most reliable on hosted servers |
+
+Start command: `python3 dashboard_server.py` (it honours Render's `PORT`).
+
+## Changing audio times
+
+Settings > Scheduled recordings has a start time for each recitation, plus the
+day for Al-Kahf. Settings are saved per device (Safari localStorage).

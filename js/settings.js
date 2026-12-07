@@ -11,7 +11,11 @@
         kahfEnabled: "on",
         baqarahNarrator: "mishary",
         yaseenNarrator: "mishary",
-        kahfNarrator: "mishary"
+        kahfNarrator: "mishary",
+        baqarahTime: "02:00",
+        yaseenTime: "05:00",
+        kahfTime: "12:15",
+        kahfDay: "5"
     };
 
     var PALETTES = {
@@ -97,7 +101,11 @@
         "audio-kahf-enabled": "kahfEnabled",
         "narrator-baqarah": "baqarahNarrator",
         "narrator-yaseen": "yaseenNarrator",
-        "narrator-kahf": "kahfNarrator"
+        "narrator-kahf": "kahfNarrator",
+        "time-baqarah": "baqarahTime",
+        "time-yaseen": "yaseenTime",
+        "time-kahf": "kahfTime",
+        "day-kahf": "kahfDay"
     };
 
     var settings = {};
@@ -243,6 +251,11 @@
         var key = SETTINGS_FIELDS[id];
 
         if (!key) {
+            return;
+        }
+
+        if (/Time$/.test(key) && !/^\d{1,2}:\d{2}/.test(event.target.value)) {
+            event.target.value = settings[key];
             return;
         }
 

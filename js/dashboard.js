@@ -57,7 +57,43 @@
             pad(date.getMonth() + 1) + "-" +
             date.getFullYear();
     }
+    /*
+     * Hosted servers (e.g. Render) share IP addresses that weather/prayer
+     * APIs often block. If our own /api/ proxy fails, retry once straight
+     * from this device, whose home IP is not blocked.
+     */
+    function directUrlFor(url) {
+        var query = url.indexOf("?") === -1 ? "" : url.substring(url.indexOf("?"));
+        if (url.indexOf("/api/weather") === 0) {
+            return "https://api.open-meteo.com/v1/forecast" + query +
+                "&current=temperature_2m,relative_humidity_2m," +
+                "apparent_temperature,weather_code,wind_speed_10m,is_day" +
+                "&daily=sunrise,sunset&temperature_unit=celsius" +
+                "&wind_speed_unit=kmh&timezone=auto";
+        }
+        if (url.indexOf("/api/prayer") === 0) {
+            var m = query.match(/[?&]date=([^&]+)/);
+            if (!m) { return null; }
+            var rest = query.replace(/[?&]date=[^&]+/, "").replace(/^&/, "")
+                .replace(/(^|&)timezone=/, "$1timezonestring=");
+            return "https://api.aladhan.com/v1/timings/" + m[1] + "?" +
+                (rest ? rest + "&" : "") + "iso8601=false";
+        }
+        return null;
+    }
     function requestJSON(url, callback) {
+        requestJSONOnce(url, function (error, data) {
+            var direct = error ? directUrlFor(url) : null;
+            if (!direct) {
+                callback(error, data);
+                return;
+            }
+            requestJSONOnce(direct, function (error2, data2) {
+                callback(error2, data2);
+            });
+        });
+    }
+    function requestJSONOnce(url, callback) {
         var xhr = new XMLHttpRequest();
         var completed = false;
         xhr.open("GET", url, true);
@@ -230,20 +266,25 @@
             loadPrayerTimes();
         }
     }
+    /* Prayer API URL for the current (client) location. Empty timezone or
+       method are omitted so Aladhan derives them from the coordinates. */
+    function prayerUrl(apiDate) {
+        var url = "/api/prayer?date=" + encodeURIComponent(apiDate) +
+            "&latitude=" + encodeURIComponent(locationData.latitude) +
+            "&longitude=" + encodeURIComponent(locationData.longitude);
+        if (locationData.timezone) {
+            url += "&timezone=" + encodeURIComponent(locationData.timezone);
+        }
+        if (locationData.method) {
+            url += "&method=" + encodeURIComponent(locationData.method);
+        }
+        return url;
+    }
     function loadPrayerTimes() {
         var now = new Date();
         var dateKey = getDateKey(now);
         var apiDate = getDateForAPI(now);
-        var url = "/api/prayer?date=" +
-            encodeURIComponent(apiDate) +
-            "&latitude=" +
-            encodeURIComponent(locationData.latitude) +
-            "&longitude=" +
-            encodeURIComponent(locationData.longitude) +
-            "&timezone=" +
-            encodeURIComponent(locationData.timezone) +
-            "&method=" +
-            encodeURIComponent(locationData.method);
+        var url = prayerUrl(apiDate);
         requestJSON(url, function (error, data) {
             if (error || !data || !data.data || !data.data.timings) {
                 byId("prayer-date").innerHTML = "Prayer times unavailable";
@@ -372,16 +413,7 @@
         tomorrowFajrLastAttemptKey = cacheKey;
         tomorrowFajrLastAttempt = Date.now();
         nextPrayerDisplay.innerHTML = "Fajr · Loading…";
-        var url = "/api/prayer?date=" +
-            encodeURIComponent(getDateForAPI(tomorrow)) +
-            "&latitude=" +
-            encodeURIComponent(locationData.latitude) +
-            "&longitude=" +
-            encodeURIComponent(locationData.longitude) +
-            "&timezone=" +
-            encodeURIComponent(locationData.timezone) +
-            "&method=" +
-            encodeURIComponent(locationData.method);
+        var url = prayerUrl(getDateForAPI(tomorrow));
         requestJSON(url, function (error, data) {
             tomorrowFajrLoadingKey = "";
             if (
@@ -673,44 +705,70 @@
         });
     }
     /* LOCATION */
+    function deviceTimezone() {
+        try {
+            if (window.Intl && Intl.DateTimeFormat) {
+                return Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+            }
+        } catch (error) { /* older Safari: let Aladhan infer it */ }
+        return "";
+    }
+    // Method 16 (Dubai) only inside the UAE; elsewhere let Aladhan choose
+    // the closest authority for the coordinates.
+    function methodFor(latitude, longitude) {
+        var inUAE = latitude >= 22.4 && latitude <= 26.2 &&
+            longitude >= 51.4 && longitude <= 56.5;
+        return inUAE ? "16" : "";
+    }
     function loadLocation(callback) {
-        function applyLocation(latitude, longitude, timezone) {
-            locationData.latitude = latitude;
-            locationData.longitude = longitude;
-            locationData.timezone = timezone;
-            locationData.method = String(locationData.method || "4");
+        function done() {
             if (callback) {
                 callback(null);
             }
         }
-        function useDefaultLocation() {
-            applyLocation(
-                25.2048,
-                55.2708,
-                "Asia/Dubai"
-            );
+        // Fallback when the device location is unavailable or denied:
+        // server-configured location (DASH_* env vars), else Dubai.
+        function useConfiguredLocation() {
+            requestJSONOnce("/api/config", function (error, cfg) {
+                if (!error && cfg && isFinite(cfg.latitude) && isFinite(cfg.longitude)) {
+                    locationData.latitude = cfg.latitude;
+                    locationData.longitude = cfg.longitude;
+                    locationData.timezone = cfg.timezone || "";
+                    locationData.method = String(cfg.method || "");
+                } else {
+                    locationData.latitude = 25.2048;
+                    locationData.longitude = 55.2708;
+                    locationData.timezone = "Asia/Dubai";
+                    locationData.method = "16";
+                }
+                done();
+            });
         }
-        if (!navigator.geolocation) {
-            useDefaultLocation();
-            return;
+        function useDeviceLocation(position) {
+            var latitude = position.coords.latitude;
+            var longitude = position.coords.longitude;
+            locationData.latitude = latitude;
+            locationData.longitude = longitude;
+            locationData.timezone = deviceTimezone();
+            locationData.method = methodFor(latitude, longitude);
+            done();
         }
-        navigator.geolocation.getCurrentPosition(
-            function (position) {
-                applyLocation(
-                    position.coords.latitude,
-                    position.coords.longitude,
-                    "Asia/Dubai"
-                );
-            },
-            function () {
-                useDefaultLocation();
-            },
-            {
-                enableHighAccuracy: false,
-                timeout: 10000,
-                maximumAge: 900000
+        requestJSONOnce("/api/config", function (error, cfg) {
+            // A fixed server location (DASH_LATITUDE/LONGITUDE) wins.
+            if ((!error && cfg && cfg.fixed) || !navigator.geolocation) {
+                useConfiguredLocation();
+                return;
             }
-        );
+            navigator.geolocation.getCurrentPosition(
+                useDeviceLocation,
+                useConfiguredLocation,
+                {
+                    enableHighAccuracy: false,
+                    timeout: 10000,
+                    maximumAge: 900000
+                }
+            );
+        });
     }
     /* START */
     function start() {

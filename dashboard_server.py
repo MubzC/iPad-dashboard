@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 import re
 import threading
 import time
@@ -15,10 +16,59 @@ DASHBOARD_DIR = os.path.dirname(os.path.abspath(__file__))
 PORT = int(os.environ.get("PORT", 8000))
 HOST = "0.0.0.0"
 
+# ---------------------------------------------------------
+# LOCATION CONFIG (set these as environment variables on Render)
+#   DASH_LATITUDE, DASH_LONGITUDE  -> fixed coordinates
+#   DASH_TIMEZONE                  -> e.g. Asia/Dubai
+#   DASH_CITY, DASH_COUNTRY_CODE   -> optional, picks prayer method
+#   DASH_PRAYER_METHOD             -> optional override: 4 or 16
+#   OPEN_METEO_API_KEY             -> optional paid key; avoids blocks
+#                                     on shared hosting IPs
+# ---------------------------------------------------------
+def _env_float(name):
+    try:
+        return float(os.environ[name])
+    except (KeyError, ValueError):
+        return None
+
+
+ENV_LATITUDE = _env_float("DASH_LATITUDE")
+ENV_LONGITUDE = _env_float("DASH_LONGITUDE")
+HAS_FIXED_LOCATION = (
+    ENV_LATITUDE is not None
+    and ENV_LONGITUDE is not None
+    and -90 <= ENV_LATITUDE <= 90
+    and -180 <= ENV_LONGITUDE <= 180
+)
+DEFAULT_LOCATION = {
+    "latitude": ENV_LATITUDE if HAS_FIXED_LOCATION else 25.2048,
+    "longitude": ENV_LONGITUDE if HAS_FIXED_LOCATION else 55.2708,
+    "city": os.environ.get("DASH_CITY", "Dubai"),
+    "country": os.environ.get("DASH_COUNTRY", "United Arab Emirates"),
+    "countryCode": os.environ.get("DASH_COUNTRY_CODE", "AE"),
+    "timezone": os.environ.get("DASH_TIMEZONE", "Asia/Dubai"),
+}
+_default_method = (
+    "16" if DEFAULT_LOCATION["countryCode"].upper() == "AE" else "4"
+)
+DEFAULT_LOCATION["method"] = os.environ.get(
+    "DASH_PRAYER_METHOD", _default_method
+)
+if DEFAULT_LOCATION["method"] not in ("4", "16"):
+    DEFAULT_LOCATION["method"] = _default_method
+
+OPEN_METEO_API_KEY = os.environ.get("OPEN_METEO_API_KEY", "").strip()
+
 # Shared cache for upstream API responses.
 API_CACHE = {}
 API_CACHE_LOCK = threading.Lock()
 API_RETRY_AFTER = {}
+
+
+def log_upstream(key, detail):
+    """Print upstream API problems (request logging itself stays off)."""
+    print("[upstream] %s: %s" % (key[0] if isinstance(key, tuple) else key, detail),
+          file=sys.stderr, flush=True)
 
 
 class DashboardHandler(SimpleHTTPRequestHandler):
@@ -172,6 +222,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             retry_after = API_RETRY_AFTER.get(cache_key, 0)
 
             if now < retry_after:
+                log_upstream(cache_key, "in 60s back-off after HTTP 429, no cache")
                 if entry and now - entry["fetched_at"] < stale_ttl:
                     self.send_json(200, entry["data"])
                 else:
@@ -194,6 +245,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 self.send_json(200, data)
 
             except HTTPError as exc:
+                log_upstream(cache_key, "HTTP %s from upstream" % exc.code)
                 if exc.code == 429:
                     API_RETRY_AFTER[cache_key] = time.time() + 60
 
@@ -209,7 +261,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                         "upstream_status": exc.code
                     })
 
-            except (URLError, TimeoutError, OSError):
+            except (URLError, TimeoutError, OSError) as exc:
+                log_upstream(cache_key, "connection error: %r" % (exc,))
                 if (
                     entry
                     and time.time() - entry["fetched_at"] < stale_ttl
@@ -236,6 +289,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         Detect the public IP location of the computer running
         this server.
         """
+
+        if HAS_FIXED_LOCATION:
+            return dict(DEFAULT_LOCATION)
 
         data = self.fetch_json("https://ipapi.co/json/")
 
@@ -283,6 +339,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         params = parse_qs(parsed.query)
+
+        # -----------------------------------------------------
+        # CONFIG (default location for the dashboard)
+        # -----------------------------------------------------
+        if path == "/api/config":
+            config = dict(DEFAULT_LOCATION)
+            config["fixed"] = HAS_FIXED_LOCATION
+            self.send_json(200, config)
+            return
 
         # -----------------------------------------------------
         # LOCATION
@@ -339,10 +404,18 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 "timezone": "auto"
             })
 
-            url = (
-                "https://api.open-meteo.com/v1/forecast?"
-                + query
-            )
+            if OPEN_METEO_API_KEY:
+                url = (
+                    "https://customer-api.open-meteo.com/v1/forecast?"
+                    + query
+                    + "&"
+                    + urlencode({"apikey": OPEN_METEO_API_KEY})
+                )
+            else:
+                url = (
+                    "https://api.open-meteo.com/v1/forecast?"
+                    + query
+                )
 
             self.cached_proxy_json(
                 url,
@@ -364,7 +437,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             latitude = params.get("latitude", [""])[0]
             longitude = params.get("longitude", [""])[0]
             timezone = params.get("timezone", [""])[0]
-            method = params.get("method", ["4"])[0]
+            method = params.get("method", [""])[0]
 
             # Validate date format.
             if not re.fullmatch(r"\d{2}-\d{2}-\d{4}", date):
@@ -390,7 +463,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 return
 
             # Only allow the supported calculation methods.
-            if method not in ("4", "16"):
+            if method and not (method.isdigit() and int(method) <= 23):
                 self.send_json(400, {
                     "error": "Unsupported calculation method"
                 })
@@ -409,9 +482,11 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             query_values = {
                 "latitude": lat,
                 "longitude": lon,
-                "method": method,
                 "iso8601": "false"
             }
+
+            if method:
+                query_values["method"] = method
 
             if timezone:
                 query_values["timezonestring"] = timezone

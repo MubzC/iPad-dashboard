@@ -652,10 +652,22 @@ body:not(.day) .prayer-row.current {
     font-size: 15px;
 }
 
-.setting-row select {
+.setting-row select,
+.setting-row input[type="time"] {
     display: table-cell;
     width: 35%;
     min-height: 38px;
+}
+
+.setting-row input[type="time"] {
+    padding: 6px 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
 }
 
 .settings-status {
