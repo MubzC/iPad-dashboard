@@ -194,8 +194,11 @@ function getLocalDateKey(date) {
 
 function getScheduleHistory() {
     try {
+        var stored = window.DashboardStorage
+            ? window.DashboardStorage.getItem(SCHEDULE_STORAGE_KEY)
+            : window.localStorage.getItem(SCHEDULE_STORAGE_KEY);
         return JSON.parse(
-            window.localStorage.getItem(SCHEDULE_STORAGE_KEY) || "{}"
+            stored || "{}"
         );
     } catch (error) {
         return {};
@@ -204,13 +207,32 @@ function getScheduleHistory() {
 
 function markScheduleRun(scheduleId) {
     var history = getScheduleHistory();
-    history[scheduleId] = new Date().toISOString();
+    var now = new Date();
+    var cutoff = now.getTime() - 7 * 24 * 60 * 60 * 1000;
+    for (var id in history) {
+        if (history.hasOwnProperty(id)) {
+            var dateParts = String(id).match(/^(\d{4})-(\d{2})-(\d{2})/);
+            var stamp = dateParts
+                ? new Date(
+                    parseInt(dateParts[1], 10),
+                    parseInt(dateParts[2], 10) - 1,
+                    parseInt(dateParts[3], 10)
+                ).getTime()
+                : NaN;
+            if (!isFinite(stamp) || stamp < cutoff) {
+                delete history[id];
+            }
+        }
+    }
+    history[scheduleId] = now.toISOString();
 
     try {
-        window.localStorage.setItem(
-            SCHEDULE_STORAGE_KEY,
-            JSON.stringify(history)
-        );
+        var serialized = JSON.stringify(history);
+        if (window.DashboardStorage) {
+            window.DashboardStorage.setItem(SCHEDULE_STORAGE_KEY, serialized);
+        } else {
+            window.localStorage.setItem(SCHEDULE_STORAGE_KEY, serialized);
+        }
     } catch (error) {
         // Playback can continue if schedule history cannot be saved.
     }

@@ -118,14 +118,62 @@
         return document.getElementById(id);
     }
 
+    function readCookie(key) {
+        var prefix = encodeURIComponent(key) + "=";
+        var parts = document.cookie ? document.cookie.split(";") : [];
+        for (var i = 0; i < parts.length; i++) {
+            var part = parts[i].replace(/^\s+/, "");
+            if (part.indexOf(prefix) === 0) {
+                try {
+                    return decodeURIComponent(part.substring(prefix.length));
+                } catch (error) {
+                    return null;
+                }
+            }
+        }
+        return null;
+    }
+
+    function getStoredValue(key) {
+        try {
+            var value = window.localStorage.getItem(key);
+            if (value !== null) {
+                return value;
+            }
+        } catch (error) { /* Safari private mode may block localStorage */ }
+        try {
+            return readCookie(key);
+        } catch (error) {
+            return null;
+        }
+    }
+
+    function setStoredValue(key, value) {
+        try {
+            window.localStorage.setItem(key, value);
+            return true;
+        } catch (error) { /* Try a first-party cookie fallback */ }
+        try {
+            var expires = new Date();
+            expires.setFullYear(expires.getFullYear() + 1);
+            document.cookie = encodeURIComponent(key) + "=" +
+                encodeURIComponent(value) + "; expires=" +
+                expires.toUTCString() + "; path=/; SameSite=Lax";
+            return readCookie(key) === value;
+        } catch (error) {
+            return false;
+        }
+    }
+
+    window.DashboardStorage = {
+        getItem: getStoredValue,
+        setItem: setStoredValue
+    };
+
     function loadSettings() {
         var saved = null;
 
-        try {
-            saved = window.localStorage.getItem(STORAGE_KEY);
-        } catch (error) {
-            saved = null;
-        }
+        saved = getStoredValue(STORAGE_KEY);
 
         settings = {};
 
@@ -152,19 +200,14 @@
     }
 
     function saveSettings() {
-        try {
-            window.localStorage.setItem(
-                STORAGE_KEY,
-                JSON.stringify(settings)
-            );
-
+        if (setStoredValue(STORAGE_KEY, JSON.stringify(settings))) {
             if (status) {
                 status.innerHTML = "Settings saved.";
             }
-        } catch (error) {
+        } else {
             if (status) {
                 status.innerHTML =
-                    "Unable to save settings in this browser.";
+                    "Browser storage is blocked. Enable cookies in Safari settings.";
             }
         }
 

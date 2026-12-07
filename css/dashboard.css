@@ -270,6 +270,13 @@ body {
     color: var(--accent);
 }
 
+#weather-icon svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+    margin: 0 auto;
+}
+
 #temperature {
     font-size: 130px;
     font-weight: 200;

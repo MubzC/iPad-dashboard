@@ -630,8 +630,25 @@
                     iconClass = isDaytime ? "bi-sun" : "bi-moon-stars";
             }
         }
-        iconEl.innerHTML =
-            '<i class="bi ' + iconClass + '" aria-hidden="true"></i>';
+        var shapes = {
+            "bi-sun": '<circle cx="8" cy="8" r="3"/><path d="M8 1v2m0 10v2M1 8h2m10 0h2M3.05 3.05l1.42 1.42m7.06 7.06 1.42 1.42m0-9.9-1.42 1.42m-7.06 7.06-1.42 1.42"/>',
+            "bi-moon-stars": '<path d="M13.5 10.5A5.5 5.5 0 0 1 5.5 2.5 5.8 5.8 0 1 0 13.5 10.5Z"/><path d="M10.8 2.2v2m-1-1h2M14 6.5v1m-.5-.5h1"/>',
+            "bi-cloud-sun": '<circle cx="5.5" cy="5" r="2.2"/><path d="M5.5 1v1m0 6v1M1.5 5h1m6 0h1M2.7 2.2l.7.7m4.2 4.2.7.7"/><path d="M5 13h7a2.5 2.5 0 0 0 .1-5 3.7 3.7 0 0 0-7.1 1.2A1.9 1.9 0 0 0 5 13Z"/>',
+            "bi-cloud-moon": '<path d="M10 2.2a3.3 3.3 0 0 0 3.8 4.4 4 4 0 0 1-6.3-3.4c.8-.6 1.6-.9 2.5-1Z"/><path d="M4.5 13h7a2.5 2.5 0 0 0 .1-5 3.7 3.7 0 0 0-7.1 1.2A1.9 1.9 0 0 0 4.5 13Z"/>',
+            "bi-cloud": '<path d="M4.2 12.5h7.1a2.7 2.7 0 0 0 0-5.4 3.8 3.8 0 0 0-7.3 1.2 2.1 2.1 0 0 0 .2 4.2Z"/>',
+            "bi-cloud-fog2": '<path d="M4.2 10h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 5.8 2.1 2.1 0 0 0 4.2 10Z"/><path d="M2 12h10m-8 2h9"/>',
+            "bi-cloud-drizzle": '<path d="M4.2 10h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 5.8 2.1 2.1 0 0 0 4.2 10Z"/><path d="m5 12-.5 1m3-1-.5 1m3-1-.5 1"/>',
+            "bi-cloud-rain": '<path d="M4.2 9.5h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 5.3a2.1 2.1 0 0 0 .2 4.2Z"/><path d="m5 11-.8 2m3.8-2-.8 2m3.8-2-.8 2"/>',
+            "bi-cloud-rain-heavy": '<path d="M4.2 8.8h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 4.6a2.1 2.1 0 0 0 .2 4.2Z"/><path d="m4.5 10-.8 2m3-2-.8 2m3-2-.8 2m3-2-.8 2"/>',
+            "bi-cloud-snow": '<path d="M4.2 8.5h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 4.3a2.1 2.1 0 0 0 .2 4.2Z"/><path d="M5.5 10v4m-1.3-3.3 2.6 2.6m0-2.6-2.6 2.6m5-3.3v4m-1.3-3.3 2.6 2.6m0-2.6-2.6 2.6"/>',
+            "bi-cloud-lightning-rain": '<path d="M4.2 8.5h7.1a2.7 2.7 0 0 0 0-5.4A3.8 3.8 0 0 0 4 4.3a2.1 2.1 0 0 0 .2 4.2Z"/><path d="m8 9-2 3h2l-1 3 3-4H8l1-2m3 1-.6 1.5"/>'
+        };
+        var shape = shapes[iconClass] || shapes["bi-sun"];
+        iconEl.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" ' +
+            'viewBox="0 0 16 16" aria-hidden="true" fill="none" ' +
+            'stroke="currentColor" stroke-width="1.2" ' +
+            'stroke-linecap="round" stroke-linejoin="round">' +
+            shape + '</svg>';
     }
     /* WEATHER */
     function loadWeather() {
