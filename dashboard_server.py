@@ -1,4 +1,5 @@
 import json
+import mimetypes
 import os
 import sys
 import re
@@ -10,6 +11,9 @@ from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse, parse_qs, urlencode
 from urllib.request import Request, urlopen
+
+mimetypes.add_type("font/woff2", ".woff2")
+mimetypes.add_type("font/woff", ".woff")
 
 
 DASHBOARD_DIR = os.path.dirname(os.path.abspath(__file__))
