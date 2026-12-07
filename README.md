@@ -56,10 +56,12 @@ under Settings > Audio Test. No silent audio loop or video wake-lock is used.
 
 ## Deploying on Render
 
-Weather is requested directly by the iPad from Open-Meteo using the device's
-GPS coordinates, avoiding Render's shared-IP rate limits. Prayer requests use
-the server with a direct-from-device retry if the server proxy fails. Optional
-environment variables (Render > Environment):
+Weather is requested by the server from WeatherAPI.com using the iPad's GPS
+coordinates. The server caches each location for 24 hours and serves stale
+weather for up to 7 days if the upstream request fails. Weather uses the Free
+plan's realtime/forecast endpoint for one day, with AQI and alerts disabled.
+Prayer requests use the server with a direct-from-device retry if the server
+proxy fails. Set these environment variables in Render:
 
 | Variable | Purpose |
 |---|---|
@@ -67,7 +69,7 @@ environment variables (Render > Environment):
 | `DASH_TIMEZONE` | e.g. `Asia/Dubai` |
 | `DASH_COUNTRY_CODE` / `DASH_CITY` | Chooses prayer method (AE → 16, else 4) |
 | `DASH_PRAYER_METHOD` | Force `4` or `16` |
-| `OPEN_METEO_API_KEY` | Paid Open-Meteo key for the unused server-side weather proxy |
+| `WEATHERAPI_KEY` | WeatherAPI.com API key; keep it in Render, not in client code |
 
 Start command: `python3 dashboard_server.py` (it honours Render's `PORT`).
 

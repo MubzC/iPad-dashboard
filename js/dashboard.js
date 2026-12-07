@@ -579,6 +579,20 @@
         };
         return map[code] || ["Current conditions", "clear"];
     }
+    function weatherCategoryFromText(text) {
+        var value = String(text || "").toLowerCase();
+        if (/thunder|storm/.test(value)) { return "storm"; }
+        if (/snow|sleet|ice|blizzard/.test(value)) { return "snow"; }
+        if (/drizzle/.test(value)) { return "drizzle"; }
+        if (/shower/.test(value)) { return "shower"; }
+        if (/rain/.test(value)) { return "rain"; }
+        if (/fog|mist/.test(value)) { return "fog"; }
+        if (/overcast|cloudy/.test(value)) {
+            return /partly|mostly/.test(value) ? "partly" : "cloud";
+        }
+        if (/clear|sunny/.test(value)) { return "clear"; }
+        return "clear";
+    }
     function updateWeatherSymbol() {
         var iconEl = byId("weather-icon");
         if (!iconEl) {
@@ -594,7 +608,9 @@
                 ? current.weather_code
                 : current.weathercode;
             var description = weatherDescription(code);
-            var category = description ? description[1] : "";
+            var category = current.condition_text
+                ? weatherCategoryFromText(current.condition_text)
+                : (description ? description[1] : "");
             switch (category) {
                 case "clear":
                     iconClass = isDaytime ? "bi-sun" : "bi-moon-stars";
@@ -637,71 +653,69 @@
     function loadWeather() {
         var latitude = locationData.latitude;
         var longitude = locationData.longitude;
-        // Use the public Open-Meteo endpoint directly from the iPad. This
-        // avoids Render's shared outbound IP and works with older Safari's
-        // XMLHttpRequest support (no fetch or URLSearchParams required).
-        var url = "https://api.open-meteo.com/v1/forecast?latitude=" +
+        // Keep the WeatherAPI key on the server and use the same GPS
+        // coordinates supplied by the device.
+        var url = "/api/weather?latitude=" +
             encodeURIComponent(latitude) +
-            "&longitude=" + encodeURIComponent(longitude) +
-            "&current=temperature_2m,relative_humidity_2m," +
-            "apparent_temperature,weather_code,wind_speed_10m,is_day" +
-            "&daily=sunrise,sunset&temperature_unit=celsius" +
-            "&wind_speed_unit=kmh&timezone=auto";
+            "&longitude=" + encodeURIComponent(longitude);
         requestJSONOnce(url, function (error, data) {
-            if (error || !data || !data.current) {
-                byId("weather-condition").innerHTML =
-                    "Weather unavailable";
-                return;
-            }
-            weatherData = data;
-            lastWeatherFetch = new Date().getTime();
-            var current = data.current;
-            var temp = current.temperature_2m;
-            var feels = current.apparent_temperature;
-            var humidity = current.relative_humidity_2m;
-            var wind = current.wind_speed_10m;
-            var code = current.weather_code;
-            if (temp !== undefined) {
-                byId("temperature").innerHTML =
-                    Math.round(temp) + "°";
-            }
-            if (feels !== undefined) {
-                byId("weather-feels").innerHTML =
-                    "Feels like " + Math.round(feels) + "°";
-            }
-            if (humidity !== undefined) {
-                byId("weather-humidity").innerHTML =
-                    humidity + "%";
-            }
-            if (wind !== undefined) {
-                byId("weather-wind").innerHTML =
-                    Math.round(wind) + " km/h";
-            }
-            var descPair = weatherDescription(code);
-            byId("weather-condition").innerHTML =
-                descPair[0] || "Current conditions";
-            if (data.daily &&
-                data.daily.sunrise &&
-                data.daily.sunset &&
-                data.daily.sunrise.length &&
-                data.daily.sunset.length) {
-                var sunriseStr = data.daily.sunrise[0].split("T")[1];
-                var sunsetStr = data.daily.sunset[0].split("T")[1];
-                byId("weather-sunrise").innerHTML =
-                    sunriseStr.substring(0, 5);
-                byId("weather-sunset").innerHTML =
-                    sunsetStr.substring(0, 5);
-                var srMins = timeStringToMinutes(sunriseStr);
-                var ssMins = timeStringToMinutes(sunsetStr);
-                if (srMins !== null) {
-                    sunriseMinutes = srMins;
-                }
-                if (ssMins !== null) {
-                    sunsetMinutes = ssMins;
-                }
-            }
-            updateTheme();
+            showWeather(error, data);
         });
+    }
+    function showWeather(error, data) {
+        if (error || !data || !data.current) {
+            byId("weather-condition").innerHTML =
+                "Weather unavailable";
+            return;
+        }
+        weatherData = data;
+        lastWeatherFetch = new Date().getTime();
+        var current = data.current;
+        var temp = current.temperature_2m;
+        var feels = current.apparent_temperature;
+        var humidity = current.relative_humidity_2m;
+        var wind = current.wind_speed_10m;
+        var code = current.weather_code;
+        if (temp !== undefined) {
+            byId("temperature").innerHTML =
+                Math.round(temp) + "°";
+        }
+        if (feels !== undefined) {
+            byId("weather-feels").innerHTML =
+                "Feels like " + Math.round(feels) + "°";
+        }
+        if (humidity !== undefined) {
+            byId("weather-humidity").innerHTML =
+                humidity + "%";
+        }
+        if (wind !== undefined) {
+            byId("weather-wind").innerHTML =
+                Math.round(wind) + " km/h";
+        }
+        byId("weather-condition").innerHTML =
+            current.condition_text ||
+            weatherDescription(code)[0] || "Current conditions";
+        if (data.daily &&
+            data.daily.sunrise &&
+            data.daily.sunset &&
+            data.daily.sunrise.length &&
+            data.daily.sunset.length) {
+            var sunriseStr = data.daily.sunrise[0].split("T").pop();
+            var sunsetStr = data.daily.sunset[0].split("T").pop();
+            byId("weather-sunrise").innerHTML =
+                sunriseStr.substring(0, 5);
+            byId("weather-sunset").innerHTML =
+                sunsetStr.substring(0, 5);
+            var srMins = timeStringToMinutes(sunriseStr);
+            var ssMins = timeStringToMinutes(sunsetStr);
+            if (srMins !== null) {
+                sunriseMinutes = srMins;
+            }
+            if (ssMins !== null) {
+                sunsetMinutes = ssMins;
+            }
+        }
+        updateTheme();
     }
     /* LOCATION */
     function deviceTimezone() {

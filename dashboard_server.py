@@ -4,6 +4,7 @@ import sys
 import re
 import threading
 import time
+from datetime import datetime
 
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from urllib.error import HTTPError, URLError
@@ -22,8 +23,7 @@ HOST = "0.0.0.0"
 #   DASH_TIMEZONE                  -> e.g. Asia/Dubai
 #   DASH_CITY, DASH_COUNTRY_CODE   -> optional, picks prayer method
 #   DASH_PRAYER_METHOD             -> optional override: 4 or 16
-#   OPEN_METEO_API_KEY             -> optional paid key; avoids blocks
-#                                     on shared hosting IPs
+#   WEATHERAPI_KEY                 -> WeatherAPI.com key (Free plan works)
 # ---------------------------------------------------------
 def _env_float(name):
     try:
@@ -57,7 +57,7 @@ DEFAULT_LOCATION["method"] = os.environ.get(
 if DEFAULT_LOCATION["method"] not in ("4", "16"):
     DEFAULT_LOCATION["method"] = _default_method
 
-OPEN_METEO_API_KEY = os.environ.get("OPEN_METEO_API_KEY", "").strip()
+WEATHERAPI_KEY = os.environ.get("WEATHERAPI_KEY", "").strip()
 
 # Shared cache for upstream API responses.
 API_CACHE = {}
@@ -194,7 +194,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         url,
         cache_key,
         ttl=900,
-        stale_ttl=172800
+        stale_ttl=172800,
+        transform=None
     ):
         """
         Cache successful API responses.
@@ -234,6 +235,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
 
             try:
                 data = self.fetch_json(url)
+                if transform:
+                    data = transform(data)
 
                 API_CACHE[cache_key] = {
                     "data": data,
@@ -387,35 +390,52 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 })
                 return
 
-            query = urlencode({
-                "latitude": lat,
-                "longitude": lon,
-                "current": (
-                    "temperature_2m,"
-                    "relative_humidity_2m,"
-                    "apparent_temperature,"
-                    "weather_code,"
-                    "wind_speed_10m,"
-                    "is_day"
-                ),
-                "daily": "sunrise,sunset",
-                "temperature_unit": "celsius",
-                "wind_speed_unit": "kmh",
-                "timezone": "auto"
-            })
+            if not WEATHERAPI_KEY:
+                self.send_json(503, {
+                    "error": "WeatherAPI key is not configured"
+                })
+                return
 
-            if OPEN_METEO_API_KEY:
-                url = (
-                    "https://customer-api.open-meteo.com/v1/forecast?"
-                    + query
-                    + "&"
-                    + urlencode({"apikey": OPEN_METEO_API_KEY})
-                )
-            else:
-                url = (
-                    "https://api.open-meteo.com/v1/forecast?"
-                    + query
-                )
+            query = urlencode({
+                "key": WEATHERAPI_KEY,
+                "q": "%s,%s" % (lat, lon),
+                "days": 1,
+                "aqi": "no",
+                "alerts": "no"
+            })
+            url = "https://api.weatherapi.com/v1/forecast.json?" + query
+
+            def normalize_weatherapi(data):
+                current = data.get("current") or {}
+                condition = current.get("condition") or {}
+                days = (data.get("forecast") or {}).get("forecastday") or []
+                first_day = days[0] if days else {}
+                astro = first_day.get("astro") or {}
+
+                def local_time(value):
+                    try:
+                        return datetime.strptime(value, "%I:%M %p").strftime("%H:%M")
+                    except (TypeError, ValueError):
+                        return ""
+
+                date = first_day.get("date", "")
+                sunrise = local_time(astro.get("sunrise", ""))
+                sunset = local_time(astro.get("sunset", ""))
+                return {
+                    "current": {
+                        "temperature_2m": current.get("temp_c"),
+                        "apparent_temperature": current.get("feelslike_c"),
+                        "relative_humidity_2m": current.get("humidity"),
+                        "wind_speed_10m": current.get("wind_kph"),
+                        "is_day": current.get("is_day"),
+                        "condition_text": condition.get("text", ""),
+                        "condition_code": condition.get("code")
+                    },
+                    "daily": {
+                        "sunrise": [date + "T" + sunrise if date and sunrise else ""],
+                        "sunset": [date + "T" + sunset if date and sunset else ""]
+                    }
+                }
 
             self.cached_proxy_json(
                 url,
@@ -424,8 +444,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     round(lat, 3),
                     round(lon, 3)
                 ),
-                ttl=900,
-                stale_ttl=172800
+                ttl=86400,
+                stale_ttl=604800,
+                transform=normalize_weatherapi
             )
             return
 
