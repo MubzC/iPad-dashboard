@@ -58,19 +58,12 @@
             date.getFullYear();
     }
     /*
-     * Hosted servers (e.g. Render) share IP addresses that weather/prayer
-     * APIs often block. If our own /api/ proxy fails, retry once straight
-     * from this device, whose home IP is not blocked.
+     * Prayer requests use our server first and retry from this device when
+     * the shared hosting IP is blocked. Weather always uses the device so
+     * Render's shared IP and its rate limits are out of the request path.
      */
     function directUrlFor(url) {
         var query = url.indexOf("?") === -1 ? "" : url.substring(url.indexOf("?"));
-        if (url.indexOf("/api/weather") === 0) {
-            return "https://api.open-meteo.com/v1/forecast" + query +
-                "&current=temperature_2m,relative_humidity_2m," +
-                "apparent_temperature,weather_code,wind_speed_10m,is_day" +
-                "&daily=sunrise,sunset&temperature_unit=celsius" +
-                "&wind_speed_unit=kmh&timezone=auto";
-        }
         if (url.indexOf("/api/prayer") === 0) {
             var m = query.match(/[?&]date=([^&]+)/);
             if (!m) { return null; }
@@ -644,11 +637,17 @@
     function loadWeather() {
         var latitude = locationData.latitude;
         var longitude = locationData.longitude;
-        var url = "/api/weather?latitude=" +
+        // Use the public Open-Meteo endpoint directly from the iPad. This
+        // avoids Render's shared outbound IP and works with older Safari's
+        // XMLHttpRequest support (no fetch or URLSearchParams required).
+        var url = "https://api.open-meteo.com/v1/forecast?latitude=" +
             encodeURIComponent(latitude) +
-            "&longitude=" +
-            encodeURIComponent(longitude);
-        requestJSON(url, function (error, data) {
+            "&longitude=" + encodeURIComponent(longitude) +
+            "&current=temperature_2m,relative_humidity_2m," +
+            "apparent_temperature,weather_code,wind_speed_10m,is_day" +
+            "&daily=sunrise,sunset&temperature_unit=celsius" +
+            "&wind_speed_unit=kmh&timezone=auto";
+        requestJSONOnce(url, function (error, data) {
             if (error || !data || !data.current) {
                 byId("weather-condition").innerHTML =
                     "Weather unavailable";
