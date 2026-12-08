@@ -181,6 +181,28 @@
                 quote.appendChild(paragraph);
             }
         }
+        fitHadithText();
+    }
+    function fitHadithText() {
+        var reading = byId("hadith-reading");
+        var quote = byId("hadith-quote");
+        if (!reading || !quote || reading.clientHeight <= 0) {
+            return;
+        }
+        var low = 20;
+        var high = 36;
+        var best = 20;
+        while (low <= high) {
+            var size = Math.floor((low + high) / 2);
+            quote.style.fontSize = size + "px";
+            if (reading.scrollHeight <= reading.clientHeight + 1) {
+                best = size;
+                low = size + 1;
+            } else {
+                high = size - 1;
+            }
+        }
+        quote.style.fontSize = best + "px";
     }
     /* PAGE NAVIGATION */
     function showPage(index) {
@@ -191,6 +213,7 @@
         }
         if (pages[currentPage].id === "daily-hadith-page") {
             byId("hadith-reading").scrollTop = 0;
+            fitHadithText();
             hadithAutoScrollStartsAt = Date.now() + 2500;
             hadithAutoScrollPauseUntil = 0;
         }
@@ -260,6 +283,7 @@
             "wheel", pauseHadithAutoScroll, false
         );
     }
+    window.addEventListener("resize", fitHadithText, false);
     var hadithSource = byId("hadith-source");
     if (hadithSource) {
         hadithSource.addEventListener("click", function (event) {
