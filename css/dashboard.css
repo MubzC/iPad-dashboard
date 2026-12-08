@@ -212,38 +212,45 @@ body {
     text-align: center;
 }
 
+#daily-hadith-page .topline {
+    text-align: left;
+}
+
 .hadith-page-heading {
     position: absolute;
-    top: 24px;
+    top: 88px;
     left: 5%;
     width: 90%;
 }
 
 .hadith-reading {
     position: absolute;
-    top: 145px;
-    right: 7%;
+    top: 205px;
+    right: 5%;
     bottom: 62px;
-    left: 7%;
+    left: 5%;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    padding: 22px 28px;
+    padding: 22px 20px;
     border-top: 1px solid var(--border);
     text-align: left;
 }
 
-.hadith-eyebrow {
-    color: var(--accent);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 3px;
+.hadith-main-title {
+    margin: 0;
+    color: var(--text);
+    font-size: 39px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 1.12;
+    text-transform: uppercase;
 }
 
 .hadith-title {
     max-width: 1080px;
-    margin: 7px auto 5px;
-    color: var(--text);
-    font-size: 34px;
+    margin: 6px auto 2px;
+    color: var(--accent);
+    font-size: 27px;
     font-weight: 300;
     line-height: 1.15;
     letter-spacing: 0.3px;
@@ -253,7 +260,7 @@ body {
     display: inline-block;
     margin-top: 0;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 16px;
     letter-spacing: 0.5px;
 }
 
@@ -261,9 +268,9 @@ body {
     max-width: 1050px;
     margin: 0 auto;
     color: var(--text);
-    font-size: 19px;
+    font-size: 25px;
     font-weight: 300;
-    line-height: 1.6;
+    line-height: 1.55;
     white-space: pre-line;
     text-align: left;
     -webkit-user-select: text;
@@ -547,28 +554,33 @@ body:not(.day) .prayer-row.current {
     }
 
     .hadith-page-heading {
-        top: 20px;
+        top: 78px;
     }
 
     .hadith-reading {
-        top: 132px;
+        top: 183px;
         right: 25px;
         bottom: 60px;
         left: 25px;
-        padding: 16px 20px;
+        padding: 18px 16px;
+    }
+
+    .hadith-main-title {
+        font-size: 34px;
+        letter-spacing: 4px;
     }
 
     .hadith-title {
-        font-size: 29px;
+        font-size: 25px;
     }
 
     .hadith-text {
-        font-size: 18px;
-        line-height: 1.55;
+        font-size: 23px;
+        line-height: 1.52;
     }
 
     .hadith-source {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .weather-content,
@@ -999,19 +1011,24 @@ body:not(.day) .prayer-row.current {
     }
 
     .hadith-page-heading {
-        top: 16px;
+        top: 65px;
     }
 
     .hadith-reading {
-        top: 116px;
+        top: 157px;
         right: 14px;
         bottom: 58px;
         left: 14px;
-        padding: 12px 13px;
+        padding: 14px 13px;
+    }
+
+    .hadith-main-title {
+        font-size: 27px;
+        letter-spacing: 2.5px;
     }
 
     .hadith-title {
-        font-size: 24px;
+        font-size: 21px;
         line-height: 1.12;
         letter-spacing: 0.2px;
     }
@@ -1022,8 +1039,8 @@ body:not(.day) .prayer-row.current {
     }
 
     .hadith-text {
-        font-size: 16px;
-        line-height: 1.5;
+        font-size: 20px;
+        line-height: 1.48;
     }
 
     /* Keep the next-prayer information clear */
