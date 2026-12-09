@@ -293,6 +293,29 @@ body {
     margin-bottom: 0;
 }
 
+.hadith-arabic {
+    margin: 20px 0 0;
+    color: var(--accent);
+    font-family: "Geeza Pro", "Al Bayan", serif;
+    font-size: 1.18em;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.hadith-english {
+    text-align: left;
+}
+
+.hadith-reflection {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.78em;
+    line-height: 1.4;
+    text-align: center;
+}
+
 .hadith-salawat {
     font-family: "Geeza Pro", "Al Bayan", serif;
     font-size: 0.92em;

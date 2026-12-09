@@ -19,6 +19,29 @@ mimetypes.add_type("font/woff", ".woff")
 
 DASHBOARD_DIR = os.path.dirname(os.path.abspath(__file__))
 
+
+def load_local_env():
+    """Load ignored local .env values without overriding real environment."""
+    env_path = os.path.join(DASHBOARD_DIR, ".env")
+    try:
+        with open(env_path, "r", encoding="utf-8") as env_file:
+            for line in env_file:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                name, value = line.split("=", 1)
+                name = name.strip()
+                value = value.strip()
+                if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+                    value = value[1:-1]
+                if name and value:
+                    os.environ.setdefault(name, value)
+    except OSError:
+        pass
+
+
+load_local_env()
+
 PORT = int(os.environ.get("PORT", 8000))
 HOST = "0.0.0.0"
 
@@ -61,8 +84,6 @@ DEFAULT_LOCATION["method"] = os.environ.get(
 )
 if DEFAULT_LOCATION["method"] not in ("4", "16"):
     DEFAULT_LOCATION["method"] = _default_method
-
-WEATHERAPI_KEY = os.environ.get("WEATHERAPI_KEY", "").strip()
 
 # Shared cache for upstream API responses.
 API_CACHE = {}
@@ -432,14 +453,16 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 })
                 return
 
-            if not WEATHERAPI_KEY:
+            load_local_env()
+            weatherapi_key = os.environ.get("WEATHERAPI_KEY", "").strip()
+            if not weatherapi_key:
                 self.send_json(503, {
                     "error": "WeatherAPI key is not configured"
                 })
                 return
 
             query = urlencode({
-                "key": WEATHERAPI_KEY,
+                "key": weatherapi_key,
                 "q": "%s,%s" % (lat, lon),
                 "days": 1,
                 "aqi": "no",
@@ -523,6 +546,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             longitude = params.get("longitude", [""])[0]
             timezone = params.get("timezone", [""])[0]
             method = params.get("method", [""])[0]
+            # Keep every request on the Hanafi juristic school. AlAdhan uses
+            # this setting for the Asr shadow factor (Mithl-II).
+            school = "1"
 
             # Validate date format.
             if not re.fullmatch(r"\d{2}-\d{2}-\d{4}", date):
@@ -567,7 +593,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             query_values = {
                 "latitude": lat,
                 "longitude": lon,
-                "iso8601": "false"
+                "iso8601": "false",
+                "school": school
             }
 
             if method:
@@ -593,7 +620,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     round(lat, 5),
                     round(lon, 5),
                     timezone,
-                    method
+                    method,
+                    school
                 ),
                 ttl=86400,
                 stale_ttl=604800

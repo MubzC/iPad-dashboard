@@ -28,13 +28,11 @@ Actual playback depends on the host server, network availability, and iPadOS/Saf
 
 ## Daily Hadith
 
-The dashboard uses a local pool of 366 short English narrations from Sahih
-al-Bukhari in `data/daily-hadith.json`. Entries are shuffled once in the data
-file and assigned by month and day; February 29 has its own entry. This keeps
-the same narration on the same calendar date each year and does not require an
-upstream request when the dashboard starts. Each entry links to its Bukhari
-reference on Sunnah.com. The source collection is the `eng-bukhari` edition
-from [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api).
+The dashboard uses the supplied `366_Daily_Hadiths_Calendar.csv`, imported as
+a local 366-entry calendar in `data/daily-hadith.json`. It displays the theme,
+English translation, Arabic text, source reference, and daily reflection.
+Entries are assigned by month and day, including a dedicated February 29 entry,
+with no upstream request when the dashboard starts.
 
 ## Project Structure
 
@@ -71,7 +69,10 @@ coordinates. The server caches each location for 24 hours and serves stale
 weather for up to 7 days if the upstream request fails. Weather uses the Free
 plan's realtime/forecast endpoint for one day, with AQI and alerts disabled.
 Prayer requests use the server with a direct-from-device retry if the server
-proxy fails. Set these environment variables in Render:
+proxy fails. Prayer requests always set AlAdhan's Hanafi school (`school=1`),
+which applies the Mithl-II shadow factor to Asr. The calculation method still
+sets the solar angles used for Fajr, Maghrib, and Isha. Set these environment
+variables in Render:
 
 | Variable | Purpose |
 |---|---|
@@ -82,6 +83,14 @@ proxy fails. Set these environment variables in Render:
 | `WEATHERAPI_KEY` | WeatherAPI.com API key; keep it in Render, not in client code |
 
 Start command: `python3 dashboard_server.py` (it honours Render's `PORT`).
+
+For local weather testing, add your WeatherAPI.com key to the ignored `.env`
+file (see `.env.example`). The local server reads `.env` when a weather request
+arrives, so you do not need to put the key in client code. Restart the local
+server after pulling server-code changes.
+To preview Dundee locally, open `http://127.0.0.1:8000/?testLocation=dundee`.
+This local-only override uses Dundee coordinates and UK local time; normal
+browser geolocation remains unchanged on other URLs and on Render.
 
 ## Changing audio times
 

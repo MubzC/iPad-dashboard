@@ -146,21 +146,28 @@
                 lastHadithDate = date;
                 byId("hadith-title").textContent =
                     data.title || data.section || "Daily Hadith";
-                renderHadithText(data.hadith);
+                renderHadithText(data.hadith, data.arabic, data.reflection);
                 var source = byId("hadith-source");
                 source.textContent = data.source || "Sahih al-Bukhari";
                 if (data.source_url) {
                     source.href = data.source_url;
+                } else {
+                    source.removeAttribute("href");
+                    source.removeAttribute("target");
+                    source.removeAttribute("rel");
                 }
             }
         );
     }
-    function renderHadithText(text) {
+    function renderHadithText(text, arabic, reflection) {
         var quote = byId("hadith-quote");
+        var englishEl = byId("hadith-english");
+        var arabicEl = byId("hadith-arabic");
+        var reflectionEl = byId("hadith-reflection");
         var paragraphs = String(text || "")
             .replace(/([.!?][\"'”)]?)\s+(?=[A-Z])/g, "$1\n\n")
             .split(/\n{2,}/);
-        quote.innerHTML = "";
+        englishEl.innerHTML = "";
         for (var i = 0; i < paragraphs.length; i++) {
             var paragraph = document.createElement("p");
             var parts = paragraphs[i].split("ﷺ");
@@ -178,9 +185,13 @@
                 }
             }
             if (paragraph.childNodes.length) {
-                quote.appendChild(paragraph);
+                englishEl.appendChild(paragraph);
             }
         }
+        arabicEl.textContent = arabic || "";
+        arabicEl.style.display = arabic ? "block" : "none";
+        reflectionEl.textContent = reflection || "";
+        reflectionEl.style.display = reflection ? "block" : "none";
         fitHadithText();
     }
     function fitHadithText() {
@@ -382,6 +393,8 @@
         if (locationData.method) {
             url += "&method=" + encodeURIComponent(locationData.method);
         }
+        // Use the Hanafi school for every prayer request (Mithl-II Asr).
+        url += "&school=1";
         return url;
     }
     function loadPrayerTimes() {
@@ -828,11 +841,52 @@
             longitude >= 51.4 && longitude <= 56.5;
         return inUAE ? "16" : "";
     }
+    function localTestLocation() {
+        if (!/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname)) {
+            return null;
+        }
+        var match = /(?:\?|&)testLocation=([^&]*)/i.exec(
+            window.location.search || ""
+        );
+        if (!match) {
+            return null;
+        }
+        var name = decodeURIComponent(match[1].replace(/\+/g, " "))
+            .toLowerCase();
+        if (name === "dundee") {
+            return {
+                latitude: 56.4620,
+                longitude: -2.9707,
+                city: "Dundee",
+                country: "United Kingdom",
+                countryCode: "GB",
+                timezone: "Europe/London",
+                method: ""
+            };
+        }
+        return null;
+    }
     function loadLocation(callback) {
         function done() {
             if (callback) {
                 callback(null);
             }
+        }
+        var testLocation = localTestLocation();
+        if (testLocation) {
+            locationData.latitude = testLocation.latitude;
+            locationData.longitude = testLocation.longitude;
+            locationData.city = testLocation.city;
+            locationData.country = testLocation.country;
+            locationData.countryCode = testLocation.countryCode;
+            locationData.timezone = testLocation.timezone;
+            locationData.method = testLocation.method;
+            var labels = document.getElementsByClassName("location");
+            for (var i = 0; i < labels.length; i++) {
+                labels[i].textContent = "DUNDEE, UK";
+            }
+            done();
+            return;
         }
         // Fallback when the device location is unavailable or denied:
         // server-configured location (DASH_* env vars), else Dubai.
