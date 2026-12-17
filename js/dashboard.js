@@ -393,8 +393,8 @@
         if (locationData.method) {
             url += "&method=" + encodeURIComponent(locationData.method);
         }
-        // Use the Hanafi school for every prayer request (Mithl-II Asr).
-        url += "&school=1";
+        // Dundee/UK uses Hanafi Mithl-II Asr; Dubai uses standard Asr.
+        url += "&school=" + encodeURIComponent(prayerSchoolForLocation());
         return url;
     }
     function loadPrayerTimes() {
@@ -836,10 +836,27 @@
     }
     // Method 16 (Dubai) only inside the UAE; elsewhere let Aladhan choose
     // the closest authority for the coordinates.
-    function methodFor(latitude, longitude) {
-        var inUAE = latitude >= 22.4 && latitude <= 26.2 &&
+    function isUAECoordinates(latitude, longitude) {
+        return latitude >= 22.4 && latitude <= 26.2 &&
             longitude >= 51.4 && longitude <= 56.5;
-        return inUAE ? "16" : "";
+    }
+    function countryCodeForCoordinates(latitude, longitude) {
+        if (isUAECoordinates(latitude, longitude)) {
+            return "AE";
+        }
+        if (latitude >= 49.8 && latitude <= 60.9 &&
+            longitude >= -8.6 && longitude <= 1.8) {
+            return "GB";
+        }
+        return "";
+    }
+    function prayerSchoolForLocation() {
+        return String(locationData.countryCode || "").toUpperCase() === "AE"
+            ? "0"
+            : "1";
+    }
+    function methodFor(latitude, longitude) {
+        return isUAECoordinates(latitude, longitude) ? "16" : "";
     }
     function localTestLocation() {
         if (!/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname)) {
@@ -895,11 +912,14 @@
                 if (!error && cfg && isFinite(cfg.latitude) && isFinite(cfg.longitude)) {
                     locationData.latitude = cfg.latitude;
                     locationData.longitude = cfg.longitude;
+                    locationData.countryCode =
+                        String(cfg.countryCode || "").toUpperCase();
                     locationData.timezone = cfg.timezone || "";
                     locationData.method = String(cfg.method || "");
                 } else {
                     locationData.latitude = 25.2048;
                     locationData.longitude = 55.2708;
+                    locationData.countryCode = "AE";
                     locationData.timezone = "Asia/Dubai";
                     locationData.method = "16";
                 }
@@ -911,6 +931,8 @@
             var longitude = position.coords.longitude;
             locationData.latitude = latitude;
             locationData.longitude = longitude;
+            locationData.countryCode =
+                countryCodeForCoordinates(latitude, longitude);
             locationData.timezone = deviceTimezone();
             locationData.method = methodFor(latitude, longitude);
             done();

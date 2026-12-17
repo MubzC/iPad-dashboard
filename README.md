@@ -69,10 +69,10 @@ coordinates. The server caches each location for 24 hours and serves stale
 weather for up to 7 days if the upstream request fails. Weather uses the Free
 plan's realtime/forecast endpoint for one day, with AQI and alerts disabled.
 Prayer requests use the server with a direct-from-device retry if the server
-proxy fails. Prayer requests always set AlAdhan's Hanafi school (`school=1`),
-which applies the Mithl-II shadow factor to Asr. The calculation method still
-sets the solar angles used for Fajr, Maghrib, and Isha. Set these environment
-variables in Render:
+proxy fails. Dundee/UK uses AlAdhan's Hanafi Asr setting (`school=1`, Mithl-II);
+the UAE uses standard Asr (`school=0`). AlAdhan's school option affects Asr;
+the calculation method sets the solar angles used for Fajr, Maghrib, and Isha.
+Set these environment variables in Render:
 
 | Variable | Purpose |
 |---|---|

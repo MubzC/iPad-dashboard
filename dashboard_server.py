@@ -546,9 +546,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             longitude = params.get("longitude", [""])[0]
             timezone = params.get("timezone", [""])[0]
             method = params.get("method", [""])[0]
-            # Keep every request on the Hanafi juristic school. AlAdhan uses
-            # this setting for the Asr shadow factor (Mithl-II).
-            school = "1"
+            # The client selects Hanafi (1) or standard (0) Asr by location.
+            school = params.get("school", ["0"])[0]
 
             # Validate date format.
             if not re.fullmatch(r"\d{2}-\d{2}-\d{4}", date):
@@ -578,6 +577,10 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 self.send_json(400, {
                     "error": "Unsupported calculation method"
                 })
+                return
+
+            if school not in ("0", "1"):
+                self.send_json(400, {"error": "Unsupported Asr school"})
                 return
 
             # Validate timezone before passing it to the API.
