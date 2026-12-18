@@ -50,7 +50,7 @@ HOST = "0.0.0.0"
 #   DASH_LATITUDE, DASH_LONGITUDE  -> fixed coordinates
 #   DASH_TIMEZONE                  -> e.g. Asia/Dubai
 #   DASH_CITY, DASH_COUNTRY_CODE   -> optional, picks prayer method
-#   DASH_PRAYER_METHOD             -> optional override: 4 or 16
+#   DASH_PRAYER_METHOD             -> optional AlAdhan method override (0-23)
 #   WEATHERAPI_KEY                 -> WeatherAPI.com key (Free plan works)
 # ---------------------------------------------------------
 def _env_float(name):
@@ -58,6 +58,51 @@ def _env_float(name):
         return float(os.environ[name])
     except (KeyError, ValueError):
         return None
+
+
+# WeatherAPI returns the country name for the requested GPS coordinates. Keep
+# this small mapping here so the legacy client can select a local prayer
+# timetable without needing a modern browser geolocation database.
+PRAYER_COUNTRY_CODES = {
+    "algeria": "DZ",
+    "bahrain": "BH",
+    "comoros": "KM",
+    "djibouti": "DJ",
+    "egypt": "EG",
+    "iraq": "IQ",
+    "jordan": "JO",
+    "kuwait": "KW",
+    "lebanon": "LB",
+    "libya": "LY",
+    "mauritania": "MR",
+    "morocco": "MA",
+    "oman": "OM",
+    "palestine": "PS",
+    "qatar": "QA",
+    "saudi arabia": "SA",
+    "somalia": "SO",
+    "sudan": "SD",
+    "syria": "SY",
+    "tunisia": "TN",
+    "united arab emirates": "AE",
+    "yemen": "YE",
+    "indonesia": "ID",
+    "malaysia": "MY",
+    "singapore": "SG",
+    "turkey": "TR",
+    "türkiye": "TR",
+}
+
+
+def prayer_country_code(country_name):
+    return PRAYER_COUNTRY_CODES.get(str(country_name or "").strip().lower(), "")
+
+
+PRAYER_METHODS_BY_COUNTRY = {
+    "AE": "16", "BH": "8", "DZ": "19", "EG": "5", "JO": "23",
+    "KW": "9", "MA": "21", "QA": "10", "SA": "4", "TN": "18",
+    "ID": "20", "MY": "17", "SG": "11", "TR": "13"
+}
 
 
 ENV_LATITUDE = _env_float("DASH_LATITUDE")
@@ -76,13 +121,16 @@ DEFAULT_LOCATION = {
     "countryCode": os.environ.get("DASH_COUNTRY_CODE", "AE"),
     "timezone": os.environ.get("DASH_TIMEZONE", "Asia/Dubai"),
 }
-_default_method = (
-    "16" if DEFAULT_LOCATION["countryCode"].upper() == "AE" else "4"
+_default_method = PRAYER_METHODS_BY_COUNTRY.get(
+    DEFAULT_LOCATION["countryCode"].upper(), ""
 )
 DEFAULT_LOCATION["method"] = os.environ.get(
     "DASH_PRAYER_METHOD", _default_method
 )
-if DEFAULT_LOCATION["method"] not in ("4", "16"):
+if DEFAULT_LOCATION["method"] and not (
+    DEFAULT_LOCATION["method"].isdigit()
+    and int(DEFAULT_LOCATION["method"]) <= 23
+):
     DEFAULT_LOCATION["method"] = _default_method
 
 # Shared cache for upstream API responses.
@@ -341,14 +389,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if not (-180 <= longitude <= 180):
             raise ValueError("Invalid longitude")
 
-        # Use method 16 for Dubai, UAE; method 4 elsewhere.
-        if (
-            city.lower() == "dubai"
-            and country_code.upper() == "AE"
-        ):
-            method = "16"
-        else:
-            method = "4"
+        method = PRAYER_METHODS_BY_COUNTRY.get(
+            country_code.upper(), ""
+        )
 
         return {
             "latitude": latitude,
@@ -375,6 +418,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if path == "/api/config":
             config = dict(DEFAULT_LOCATION)
             config["fixed"] = HAS_FIXED_LOCATION
+            config["methodOverride"] = bool(
+                os.environ.get("DASH_PRAYER_METHOD", "").strip()
+            )
             self.send_json(200, config)
             return
 
@@ -471,6 +517,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             url = "https://api.weatherapi.com/v1/forecast.json?" + query
 
             def normalize_weatherapi(data):
+                location = data.get("location") or {}
                 current = data.get("current") or {}
                 condition = current.get("condition") or {}
                 days = (data.get("forecast") or {}).get("forecastday") or []
@@ -509,6 +556,14 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 sunrise = local_time(astro.get("sunrise", ""))
                 sunset = local_time(astro.get("sunset", ""))
                 return {
+                    "location": {
+                        "name": location.get("name", ""),
+                        "country": location.get("country", ""),
+                        "country_code": prayer_country_code(
+                            location.get("country", "")
+                        ),
+                        "timezone": location.get("tz_id", "")
+                    },
                     "current": {
                         "temperature_2m": current.get("temp_c"),
                         "apparent_temperature": current.get("feelslike_c"),

@@ -69,17 +69,25 @@ coordinates. The server caches each location for 24 hours and serves stale
 weather for up to 7 days if the upstream request fails. Weather uses the Free
 plan's realtime/forecast endpoint for one day, with AQI and alerts disabled.
 Prayer requests use the server with a direct-from-device retry if the server
-proxy fails. Dundee/UK uses AlAdhan's Hanafi Asr setting (`school=1`, Mithl-II);
-the UAE uses standard Asr (`school=0`). AlAdhan's school option affects Asr;
-the calculation method sets the solar angles used for Fajr, Maghrib, and Isha.
+proxy fails. Countries in `CENTRAL_PRAYER_AREAS` use the centrally published
+local Asr convention and a named AlAdhan method when available. Other places,
+including the UK and USA, default to Hanafi Asr (`school=1`, Mithl-II).
+AlAdhan's school option affects Asr; its calculation method sets the solar
+angles used for Fajr, Maghrib, and Isha. Country identification comes from the
+server's cached WeatherAPI location response, using the same client GPS
+coordinates as weather.
+The centralized set currently covers the Arab League countries, plus
+Indonesia, Malaysia, Singapore, and Turkey. This uses the regional calculation
+as an approximation; it is not a direct feed from every country's government
+timetable, so a local mosque's published time can differ.
 Set these environment variables in Render:
 
 | Variable | Purpose |
 |---|---|
 | `DASH_LATITUDE`, `DASH_LONGITUDE` | Fixed location (skips browser geolocation and IP lookup) |
 | `DASH_TIMEZONE` | e.g. `Asia/Dubai` |
-| `DASH_COUNTRY_CODE` / `DASH_CITY` | Chooses prayer method (AE → 16, else 4) |
-| `DASH_PRAYER_METHOD` | Force `4` or `16` |
+| `DASH_COUNTRY_CODE` / `DASH_CITY` | Sets fallback location and its regional prayer method |
+| `DASH_PRAYER_METHOD` | Force an AlAdhan calculation method (`0`–`23`) |
 | `WEATHERAPI_KEY` | WeatherAPI.com API key; keep it in Render, not in client code |
 
 Start command: `python3 dashboard_server.py` (it honours Render's `PORT`).

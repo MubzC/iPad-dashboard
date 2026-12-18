@@ -31,7 +31,41 @@
         country: "United Arab Emirates",
         countryCode: "AE",
         timezone: "Asia/Dubai",
-        method: "16"
+        method: "16",
+        methodOverride: false
+    };
+    /*
+     * Areas with a known, centralized prayer timetable use its Asr convention.
+     * Everywhere else follows the household's Hanafi default. AlAdhan method
+     * IDs are used only where it provides that authority's named calculation.
+     */
+    var CENTRAL_PRAYER_AREAS = {
+        AE: { school: "0", method: "16" },
+        BH: { school: "0", method: "8" },
+        DZ: { school: "0", method: "19" },
+        DJ: { school: "0", method: "" },
+        EG: { school: "0", method: "5" },
+        IQ: { school: "0", method: "" },
+        JO: { school: "0", method: "23" },
+        KM: { school: "0", method: "" },
+        KW: { school: "0", method: "9" },
+        LB: { school: "0", method: "" },
+        LY: { school: "0", method: "" },
+        MA: { school: "0", method: "21" },
+        MR: { school: "0", method: "" },
+        OM: { school: "0", method: "8" },
+        PS: { school: "0", method: "" },
+        QA: { school: "0", method: "10" },
+        SA: { school: "0", method: "4" },
+        SD: { school: "0", method: "" },
+        SO: { school: "0", method: "" },
+        SY: { school: "0", method: "" },
+        TN: { school: "0", method: "18" },
+        YE: { school: "0", method: "" },
+        ID: { school: "0", method: "20" },
+        MY: { school: "0", method: "17" },
+        SG: { school: "0", method: "11" },
+        TR: { school: "0", method: "13" }
     };
     var prayerData = null;
     var weatherData = null;
@@ -758,7 +792,7 @@
             '<i class="bi ' + iconClass + '" aria-hidden="true"></i>';
     }
     /* WEATHER */
-    function loadWeather() {
+    function loadWeather(callback) {
         var latitude = locationData.latitude;
         var longitude = locationData.longitude;
         // Keep the WeatherAPI key on the server and use the same GPS
@@ -767,7 +801,25 @@
             encodeURIComponent(latitude) +
             "&longitude=" + encodeURIComponent(longitude);
         requestJSONOnce(url, function (error, data) {
+            if (data && data.location && data.location.country_code) {
+                locationData.countryCode = String(
+                    data.location.country_code
+                ).toUpperCase();
+                locationData.country = data.location.country ||
+                    locationData.country;
+                locationData.city = data.location.name || locationData.city;
+                locationData.timezone = data.location.timezone ||
+                    locationData.timezone;
+                if (!locationData.methodOverride) {
+                    locationData.method = methodForCountry(
+                        locationData.countryCode
+                    );
+                }
+            }
             showWeather(error, data);
+            if (callback) {
+                callback();
+            }
         });
     }
     function showWeather(error, data) {
@@ -834,8 +886,8 @@
         } catch (error) { /* older Safari: let Aladhan infer it */ }
         return "";
     }
-    // Method 16 (Dubai) only inside the UAE; elsewhere let Aladhan choose
-    // the closest authority for the coordinates.
+    // Coordinates identify the UAE only as a pre-weather fallback. The
+    // server's WeatherAPI response supplies the country for all other places.
     function isUAECoordinates(latitude, longitude) {
         return latitude >= 22.4 && latitude <= 26.2 &&
             longitude >= 51.4 && longitude <= 56.5;
@@ -844,19 +896,19 @@
         if (isUAECoordinates(latitude, longitude)) {
             return "AE";
         }
-        if (latitude >= 49.8 && latitude <= 60.9 &&
-            longitude >= -8.6 && longitude <= 1.8) {
-            return "GB";
-        }
         return "";
     }
     function prayerSchoolForLocation() {
-        return String(locationData.countryCode || "").toUpperCase() === "AE"
-            ? "0"
-            : "1";
+        var settings = CENTRAL_PRAYER_AREAS[
+            String(locationData.countryCode || "").toUpperCase()
+        ];
+        return settings ? settings.school : "1";
     }
-    function methodFor(latitude, longitude) {
-        return isUAECoordinates(latitude, longitude) ? "16" : "";
+    function methodForCountry(countryCode) {
+        var settings = CENTRAL_PRAYER_AREAS[
+            String(countryCode || "").toUpperCase()
+        ];
+        return settings ? settings.method : "";
     }
     function localTestLocation() {
         if (!/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname)) {
@@ -916,6 +968,8 @@
                         String(cfg.countryCode || "").toUpperCase();
                     locationData.timezone = cfg.timezone || "";
                     locationData.method = String(cfg.method || "");
+                    locationData.methodOverride =
+                        cfg.methodOverride === true;
                 } else {
                     locationData.latitude = 25.2048;
                     locationData.longitude = 55.2708;
@@ -934,7 +988,9 @@
             locationData.countryCode =
                 countryCodeForCoordinates(latitude, longitude);
             locationData.timezone = deviceTimezone();
-            locationData.method = methodFor(latitude, longitude);
+            locationData.method = methodForCountry(
+                locationData.countryCode
+            );
             done();
         }
         requestJSONOnce("/api/config", function (error, cfg) {
@@ -1018,8 +1074,11 @@
                     "Location unavailable";
                 return;
             }
-            loadWeather();
-            loadPrayerTimes();
+            // Resolve the GPS coordinates to a country before choosing its
+            // official Asr convention. On failure the Hanafi fallback applies.
+            loadWeather(function () {
+                loadPrayerTimes();
+            });
             window.setInterval(function () {
                 var now = new Date().getTime();
                 if (now - lastWeatherFetch >= CONFIG.weatherInterval) {
